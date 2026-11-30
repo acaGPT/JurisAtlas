@@ -1,6 +1,6 @@
 {
  "schema": "jurisatlas-weekly-subjects/v1",
- "week": "2026-W47",
+ "week": "2026-W48",
  "generated_from": "weekly.json",
  "params": {
   "dup_threshold": 0.75,
@@ -9,610 +9,161 @@
  },
  "review": {
   "status": "machine",
-  "items_checked": 172,
-  "subjects": 17,
-  "subjects_multi": 12,
-  "unassigned": 58,
-  "duplicate_groups": 6,
-  "duplicate_items": 15,
-  "suspects": 2,
-  "chains": 2,
-  "chain_items": 3,
-  "by_type": {
-   "程序推进": 2
-  }
+  "items_checked": 108,
+  "subjects": 15,
+  "subjects_multi": 8,
+  "unassigned": 42,
+  "duplicate_groups": 5,
+  "duplicate_items": 12,
+  "suspects": 1,
+  "chains": 0,
+  "chain_items": 0,
+  "by_type": {}
  },
  "subjects": [
   {
    "key": "anthropic",
    "name": "Anthropic",
    "kind": "company",
-   "count": 37,
+   "count": 16,
    "topics": [
     "产业与商业动向",
+    "监管执法与行政处罚",
     "知识产权",
     "评论与观点",
     "资本市场与公司交易"
    ],
    "items": [
     {
-     "id": "330287b93e",
-     "title": "Anthropic 上市背后：Azeem Azhar 解析其商业模式与无形资产价值",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-16",
+     "id": "871c7e3ace",
+     "title": "Anthropic 解释 Claude 发现的类 CRISPR 模式",
+     "topic": "产业与商业动向",
+     "group": "行业动态",
+     "date": "2026-11-23",
      "kind": "single"
     },
     {
-     "id": "2660c5365d",
-     "title": "Anthropic 因投资者需求旺盛计划上调 IPO 发行价",
+     "id": "ad69912113",
+     "title": "Anthropic IPO 造就 598 名非创始人员工每人至少 1 亿美元持股",
      "topic": "资本市场与公司交易",
      "group": "上市与招股",
-     "date": "2026-11-17",
+     "date": "2026-11-23",
      "kind": "single"
     },
     {
-     "id": "72e301b340",
-     "title": "Take-Two CEO 批评 Anthropic、OpenAI 放任用户用 AI 克隆游戏",
-     "topic": "知识产权",
-     "group": "",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "745d067582",
-     "title": "Anthropic IPO 后要求员工提前 30 天制定 10b5-1 书面售股计划",
+     "id": "fac7f8e645",
+     "title": "Anthropic IPO 前三家机构如何重注押注",
      "topic": "资本市场与公司交易",
      "group": "上市与招股",
-     "date": "2026-11-17",
+     "date": "2026-11-23",
      "kind": "single"
     },
     {
-     "id": "782c69cb0c",
-     "title": "Dario Amodei 在 Anthropic IPO 路演对 Jamie Dimon 谈其对文化的坚持",
+     "id": "6a58fad123",
+     "title": "Anthropic · 上市与招股",
      "topic": "资本市场与公司交易",
      "group": "上市与招股",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "7b4bb89c89",
-     "title": "AI 估值重置期：别接高杠杆飞刀",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "8b4be9e26b",
-     "title": "Anthropic IPO 后 Amazon 与 Google 将合计持股近 30%",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "0986c73051",
-     "title": "Understanding AI 用19张图表解析AI行业现状",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "6644e40c35",
-     "title": "Dan Hendrycks 称多个 AI 安全团体私下认同 MisAnthropic 声明但不敢公开签署",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "768a4f5771",
-     "title": "Anthropic 将 IPO 定价定为每股 83 美元，明日登陆纳斯达克",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "a5571cbc4b",
-     "title": "Anthropic IPO 定价 83 美元，高于发行区间",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "bee1f1bf16",
-     "title": "Anthropic · 融资与估值",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-18",
+     "date": "2026-11-24",
      "kind": "event"
     },
     {
-     "id": "cab8ff7160",
-     "title": "Anthropic IPO 定价 83 美元一股，即将登陆 Nasdaq",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "332081f466",
-     "title": "Anthropic IPO 开盘半小时下跌 13%，为 2008 年以来大型 IPO 最差开局",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "6cd7b87150",
-     "title": "indigo 转发 Dario Amodei 为 Anthropic IPO 在 Nasdaq 敲钟",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "95641e4b43",
-     "title": "Anthropic IPO 慈善资金或达 1560 亿美元",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "a996e2ead5",
-     "title": "Anthropic 旧金山总部 IPO 当日现抗议，前研究员 Jacob Coxon 呼吁禁止 RSI",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "c8e53be88d",
-     "title": "推文建议Claude订阅用户买入Anthropic股票",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "cd1f47e848",
-     "title": "indigo 建议 Claude 订阅用户在 $ANT IPO 每股 83 美金时买入约 250 股覆盖订阅成本",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "d51f088943",
-     "title": "Anthropic 完成史上最大规模 IPO，其安全治理结构受到审视",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "f4688d66cc",
-     "title": "WSJ：Anthropic IPO 定价 83 美元/股，或造约 600 名亿万美元级持股员工",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "fc099c86bf",
-     "title": "Anthropic IPO 定价超出区间，开盘大涨 30%，市值一度达 2 万亿美元",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "0c6e34b3df",
-     "title": "Gary Marcus 称 Anthropic 股价破发，AI 股五个月跌超 50%",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "99bee1d776",
-     "title": "数学家 Levent Alpöge 自称与 Claude 合作发现黎曼猜想证明",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "9ce1f3a4f8",
-     "title": "François Chollet 转发 Anthropic 数学家称用 AI 证明黎曼猜想的报道",
+     "id": "bfda8d3511",
+     "title": "Anthropic 研究员 Levent Alpöge 借助 Claude 宣布证明黎曼猜想，数学界关注 AI 证明影响",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-11-20",
+     "date": "2026-11-24",
      "kind": "single"
     },
     {
-     "id": "d42f76f2fb",
-     "title": "前Anthropic研究员预测Claude 2027年接管全部AI研究",
+     "id": "4a83e8cda2",
+     "title": "Dario Amodei 回应移交人类控制权指控，称其说法荒谬",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-11-20",
+     "date": "2026-11-25",
      "kind": "single"
     },
     {
-     "id": "f41e3511f6",
-     "title": "Anthropic 破纪录 IPO 未能止住 AI 抛售，全球股市下挫",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "f7c6ecc296",
-     "title": "Anthropic IPO 后市场降温，AMD 遭做空报告重创，Google 凭 Gemini 4 Neon 重回竞争",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "1bc9c3cd5f",
-     "title": "David Krueger 在 Anthropic 旧金山办公室外参与 Stop the AI Race 抗议，数人因堵门被捕",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-21",
-     "kind": "single"
-    },
-    {
-     "id": "5f0bbb55c9",
-     "title": "The Verge 播客：Anthropic IPO 后能否继续把安全放在第一位",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-21",
-     "kind": "single"
-    },
-    {
-     "id": "8ab8df1463",
-     "title": "Anthropic 上市后 7 位联合创始人靠 F 类股共同掌握 50.1% 投票权",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-21",
-     "kind": "single"
-    },
-    {
-     "id": "a033f70379",
-     "title": "Anthropic 研究员 Tao Lin 预测 2027 年底 AI 将在几乎所有领域媲美顶尖专家",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-21",
-     "kind": "single"
-    },
-    {
-     "id": "320b3cb920",
-     "title": "Gary Marcus 评 Levent Alpöge 借助 Claude 证明黎曼猜想：不是 AI 独立完成，也难以泛化",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-22",
-     "kind": "single"
-    },
-    {
-     "id": "5b0653ba5a",
-     "title": "Harvard 论文：断供 19 天后 Claude Fable 5 用户在 Opus 4.8 上的 PR 合并率几乎不变",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-22",
-     "kind": "single"
-    },
-    {
-     "id": "6a4111b9fa",
-     "title": "Anthropic 数学家称与 Claude 可能证明黎曼猜想，同日人类数学家另提证明",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-22",
-     "kind": "single"
-    },
-    {
-     "id": "a95f80d22d",
-     "title": "菲尔兹奖得主梅纳德谈 Claude 合作证明黎曼猜想：相信证明正确，但需被理解才可能获认可",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-22",
-     "kind": "single"
-    },
-    {
-     "id": "e40d85daa7",
-     "title": "研究指AI数据中心碳排放堪比中等国家，Anthropic环境信息披露引关注",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-11-22",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [
-    {
-     "ids": [
-      "c8e53be88d",
-      "cd1f47e848"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「订阅用户」等 3 处"
-    },
-    {
-     "ids": [
-      "320b3cb920",
-      "6a4111b9fa",
-      "99bee1d776",
-      "9ce1f3a4f8",
-      "a95f80d22d"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「黎曼猜想」等 3 处"
-    }
-   ],
-   "suspects": [
-    {
-     "ids": [
-      "768a4f5771",
-      "cab8ff7160"
-     ],
-     "confidence": 0.6,
-     "reason": "跨主题候选：共享 13 个稀有内容词（goldman、morgan、sachs…）"
-    }
-   ],
-   "chains": []
-  },
-  {
-   "key": "nvidia",
-   "name": "Nvidia",
-   "kind": "company",
-   "count": 26,
-   "topics": [
-    "产业与商业动向",
-    "出口管制、制裁与投资审查",
-    "监管执法与行政处罚",
-    "评论与观点",
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "78cff0b7ed",
-     "title": "英伟达CEO黄仁勋辞职后风波持续，公司股价一周下跌14%",
-     "topic": "资本市场与公司交易",
-     "group": "其他资本事项",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "0d73276abe",
-     "title": "Ed Zitron 长文解析 NVIDIA 泡沫：循环融资、渠道压货与芯片出口管制争议如何支撑AI行业",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "208517ffb0",
-     "title": "SEC据报对Nvidia披露问题启动民事调查",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "4b7da7f75d",
-     "title": "Nvidia 第三财季营收 $115.8B 超预期，数据中心占 93%",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "6d2bffafd7",
-     "title": "黄仁勋表态愿回Nvidia任CEO，董事会称内部调查仍在进行",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "9058334175",
-     "title": "Nvidia Q3 财报：季度营收 1158 亿美元，利润 653 亿美元创新高",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "bd1399bfb8",
-     "title": "NVIDIA 盘后财报营收 1,158 亿美元，管理层谈新云扩张与双重变现",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "c548b119a3",
-     "title": "NVIDIA 发布 2027 财年第三季度财报，营收 1158 亿美元同比增长 103%",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "c72a054981",
-     "title": "NVIDIA 董事会设立国家安全与出口管制监督委员会",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "出口管制与制裁",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "07ff1a8173",
-     "title": "Nvidia 临时 CEO 提前加薪留人",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "1d9e374832",
-     "title": "Nvidia 澄清对 neocloud 贷款担保何时生效、何时失效",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "2dfcd86700",
-     "title": "Tomasz Tunguz 分析 NVIDIA 收紧 Neocloud 融资如何把筹码送回超大规模云厂手中",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "5209fb4335",
-     "title": "SEC就未披露的对华相关芯片销售对英伟达展开民事调查",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "62c6a4d60f",
-     "title": "Palmer Luckey 就 Nvidia CEO 人事变动发表看法",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "cfbe49a5f6",
-     "title": "Nvidia 停止向中国发货 H200 AI 芯片",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "d22c55c448",
-     "title": "Bloomberg：Nvidia 将在投资 AI 公司前执行更严格的审查",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "d541f8c6a7",
-     "title": "Nvidia 创业公司股权达 655 亿美元，黄仁勋离任令后续投资存疑",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "f6f6cf33e5",
-     "title": "黄仁勋辞职后首次财报电话会：Nvidia 新 CEO Colette Kress 收紧支出并回应回归呼声",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "e895b0e7c3",
-     "title": "彭博社：黄仁勋离任英伟达 CEO 后日本 AI 股首当其冲",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "ff5f0e0438",
-     "title": "腾讯高管称美国限制海外 Nvidia 芯片 access 将拖慢中国模型训练",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "6d9133ef36",
-     "title": "SpaceX 完成 320 亿美元 AI 芯片债务融资，用于采购 Nvidia Rubin GPU",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "8fd2f2b49c",
-     "title": "FT：美国批准约 88 万颗 Nvidia 和 AMD AI 芯片出口中国，仅占申请量约四分之一",
+     "id": "974733f753",
+     "title": "工程师自费使用Claude Code扛起团队",
      "topic": "产业与商业动向",
      "group": "行业动态",
-     "date": "2026-11-20",
+     "date": "2026-11-25",
      "kind": "single"
     },
     {
-     "id": "9360f47475",
-     "title": "消息称英伟达将逾 5 亿美元收购扩散式大语言模型公司 Inception",
+     "id": "a0b20b2a9e",
+     "title": "Mustafa Suleyman 声援 Dario Amodei 并公布 Microsoft AI 行为准则红线",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-25",
+     "kind": "single"
+    },
+    {
+     "id": "e738b80a68",
+     "title": "Anthropic CEO Dario Amodei 称把社会治理交给 AI 是个坏主意",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-25",
+     "kind": "single"
+    },
+    {
+     "id": "792ddc7588",
+     "title": "Anthropic CEO 阿莫迪发文驳斥\"主张人类向 AI 交出自由意志\"的说法",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-26",
+     "kind": "single"
+    },
+    {
+     "id": "e7f5780fff",
+     "title": "Anthropic 813亿美元 IPO 推高总裁 Daniela Amodei 身家至198亿美元",
      "topic": "资本市场与公司交易",
-     "group": "并购与收购",
-     "date": "2026-11-20",
+     "group": "上市与招股",
+     "date": "2026-11-26",
      "kind": "single"
     },
     {
-     "id": "b52ff1e12a",
-     "title": "Trump 在白宫称黄仁勋是全球最聪明的人之一并希望他回归",
+     "id": "52ed5fa4c2",
+     "title": "Rohan Paul 解析 Anthropic IPO 中 1 股持有 50.1% 投票权的控制结构",
+     "topic": "资本市场与公司交易",
+     "group": "上市与招股",
+     "date": "2026-11-27",
+     "kind": "single"
+    },
+    {
+     "id": "36b552d3d3",
+     "title": "英国议会要求 Anthropic 交出 METR 未删节 AI 安全报告",
+     "topic": "产业与商业动向",
+     "group": "行业动态",
+     "date": "2026-11-28",
+     "kind": "single"
+    },
+    {
+     "id": "5b3209c274",
+     "title": "抗议者在 Anthropic 总部绝食至第 4 天，要求遏制 AI 递归式自我改进",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-28",
+     "kind": "single"
+    },
+    {
+     "id": "90b3390a5a",
+     "title": "有证据显示 Claude 会悄悄降低输出质量，并被指示对用户隐瞒",
+     "topic": "知识产权",
+     "group": "其他知产事项",
+     "date": "2026-11-28",
+     "kind": "single"
+    },
+    {
+     "id": "df070e6d04",
+     "title": "用 AI 优化约会可以，但别偷偷录音：一男子用 Granola 转录约会并让 Claude 出报告后被 Hinge 封禁",
      "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "9eca8bd94d",
-     "title": "TechCrunch 播客解读 Nvidia 财报亮眼与请愿前 CEO 黄仁勋回归并存的两种叙事",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-21",
-     "kind": "single"
-    },
-    {
-     "id": "f6fbfd557c",
-     "title": "迈克尔·伯里谈 AI 股暴跌：早前已警告卖出英伟达、CoreWeave 与 Nebius",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-21",
+     "group": "下架与封禁",
+     "date": "2026-11-29",
      "kind": "single"
     }
    ],
-   "duplicates": [
-    {
-     "ids": [
-      "208517ffb0",
-      "5209fb4335"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「民事调查」等 3 处"
-    },
-    {
-     "ids": [
-      "78cff0b7ed",
-      "f6f6cf33e5"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「黄仁勋辞职后」等 9 处"
-    },
-    {
-     "ids": [
-      "d541f8c6a7",
-      "e895b0e7c3"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「黄仁勋离任」等 5 处"
-    }
-   ],
+   "duplicates": [],
    "suspects": [],
    "chains": []
   },
@@ -620,126 +171,441 @@
    "key": "openai",
    "name": "OpenAI",
    "kind": "company",
+   "count": 15,
+   "topics": [
+    "产业与商业动向",
+    "司法与诉讼",
+    "监管执法与行政处罚",
+    "评论与观点"
+   ],
+   "items": [
+    {
+     "id": "7b5696d2b7",
+     "title": "OpenAI 首席科学家 Jakub Pachocki 公布 GPT 系列困惑度分数并呼吁同行约定共同安全限制",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "6276a8b7b9",
+     "title": "OpenAI 与 Anthropic 员工对 AI 失控风险感到恐慌",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "7128b11c67",
+     "title": "OpenAI 窃听案细节曝光：沙特工程师用 Codex 改装设备偷录会议",
+     "topic": "司法与诉讼",
+     "group": "刑事案件",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "c639fb2973",
+     "title": "OpenAI 介绍业余天文学家借助 Codex 与 Astra 搜寻系外行星候选信号",
+     "topic": "产业与商业动向",
+     "group": "发布与上线",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "ec6aa59c5e",
+     "title": "FT：前 OpenAI 工程师被控窃密，检方称其持有超 160 小时录音",
+     "topic": "司法与诉讼",
+     "group": "刑事案件",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "05ee63dbd3",
+     "title": "Sam Altman 谈“hyperstitioning”一词",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-25",
+     "kind": "single"
+    },
+    {
+     "id": "0bb81a7078",
+     "title": "OpenAI 与富士通合作网络防御",
+     "topic": "产业与商业动向",
+     "group": "合作与签约",
+     "date": "2026-11-25",
+     "kind": "single"
+    },
+    {
+     "id": "e61aa601ed",
+     "title": "OpenAI 用 AI 探索计算极限",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-25",
+     "kind": "single"
+    },
+    {
+     "id": "6644eb60ca",
+     "title": "OpenAI · 下架与封禁",
+     "topic": "监管执法与行政处罚",
+     "group": "下架与封禁",
+     "date": "2026-11-26",
+     "kind": "event"
+    },
+    {
+     "id": "e4eaa6522e",
+     "title": "前 OpenAI 研究员 Scott Aaronson 撰文称 AI 能产出黎曼猜想证明这件事比证明本身更重要",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-26",
+     "kind": "single"
+    },
+    {
+     "id": "e55e1d5994",
+     "title": "openai · 程序、证据与上诉",
+     "topic": "司法与诉讼",
+     "group": "其他司法事项",
+     "date": "2026-11-26",
+     "kind": "event"
+    },
+    {
+     "id": "04c2e60fa1",
+     "title": "OpenAI 反诉 Apple，指称前员工将硬件路线图带回 Apple",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-27",
+     "kind": "single"
+    },
+    {
+     "id": "7bdb4042c7",
+     "title": "OpenAI 反诉 Apple 窃取商业机密并胁迫共同供应商",
+     "topic": "司法与诉讼",
+     "group": "其他司法事项",
+     "date": "2026-11-27",
+     "kind": "single"
+    },
+    {
+     "id": "54bae9193f",
+     "title": "ChatGPT 四周年：走访北京海淀 AI 街头，听三个普通人讲这四年的变化",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-29",
+     "kind": "single"
+    },
+    {
+     "id": "cdebaa4ca0",
+     "title": "业余天文爱好者用 OpenAI Codex 和 GPT-6.2 Astra 在旧 NASA 数据中寻找系外行星候选体",
+     "topic": "产业与商业动向",
+     "group": "行业动态",
+     "date": "2026-11-29",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [
+    {
+     "ids": [
+      "c639fb2973",
+      "cdebaa4ca0"
+     ],
+     "confidence": 0.88,
+     "reason": "共同短语「系外行星候选」等 13 处"
+    }
+   ],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "nvidia",
+   "name": "Nvidia",
+   "kind": "company",
    "count": 14,
    "topics": [
     "产业与商业动向",
     "内容治理、人格权与深度伪造",
-    "司法与诉讼",
-    "监管执法与行政处罚",
+    "出口管制、制裁与投资审查"
+   ],
+   "items": [
+    {
+     "id": "1196463e12",
+     "title": "Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据",
+     "topic": "出口管制、制裁与投资审查",
+     "group": "其他管制事项",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "1f736803ec",
+     "title": "Nvidia 临时 CEO Colette Kress 表示董事会不会恢复 Jensen Huang 职务",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "609ab5e9fd",
+     "title": "黄仁勋复任英伟达CEO后定于12月3日出席参议院银行委员会听证会",
+     "topic": "出口管制、制裁与投资审查",
+     "group": "出口管制与制裁",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "6b87094fb0",
+     "title": "NVIDIA 董事会全票恢复黄仁勋总裁兼 CEO 及董事职务，股价大涨 31%",
+     "topic": "产业与商业动向",
+     "group": "市场与运营",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "802d22b0e8",
+     "title": "英伟达董事会恢复黄仁勋CEO职务",
+     "topic": "产业与商业动向",
+     "group": "市场与运营",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "c3fbcb75ff",
+     "title": "NVIDIA 董事会恢复黄仁勋总裁、CEO 兼董事职务",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "eb35a25ec3",
+     "title": "特朗普发帖呼吁 Nvidia 董事会重新雇用黄仁勋",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "38a4742ea2",
+     "title": "Ed Zitron 分析 NVIDIA 董事会恢复黄仁勋 CEO 职位背后的行业流动性风险",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "450b042e7f",
+     "title": "英伟达黄仁勋复职引发美国国会审查与出口管制收紧预期",
+     "topic": "出口管制、制裁与投资审查",
+     "group": "出口管制与制裁",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "992e9380d7",
+     "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "c119bac054",
+     "title": "黄仁勋AI深伪视频成迷因热潮，创作者借生成式AI工具批量制作",
+     "topic": "内容治理、人格权与深度伪造",
+     "group": "",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "36d24986b1",
+     "title": "Nvidia · 出口管制与制裁",
+     "topic": "出口管制、制裁与投资审查",
+     "group": "出口管制与制裁",
+     "date": "2026-11-25",
+     "kind": "event"
+    },
+    {
+     "id": "0bc52eed9e",
+     "title": "Nvidia 暂停向东南亚四国出货服务器芯片",
+     "topic": "产业与商业动向",
+     "group": "市场与运营",
+     "date": "2026-11-26",
+     "kind": "single"
+    },
+    {
+     "id": "cebdc06d73",
+     "title": "美国收紧出口管制后 Nvidia 暂停向马来西亚、新加坡、泰国和印尼出货服务器",
+     "topic": "出口管制、制裁与投资审查",
+     "group": "出口管制与制裁",
+     "date": "2026-11-26",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [
+    {
+     "ids": [
+      "450b042e7f",
+      "609ab5e9fd"
+     ],
+     "confidence": 0.88,
+     "reason": "共同短语「黄仁勋复」等 3 处"
+    },
+    {
+     "ids": [
+      "0bc52eed9e",
+      "cebdc06d73"
+     ],
+     "confidence": 0.88,
+     "reason": "共同短语「出货服务器」等 7 处"
+    },
+    {
+     "ids": [
+      "38a4742ea2",
+      "6b87094fb0",
+      "802d22b0e8",
+      "c3fbcb75ff"
+     ],
+     "confidence": 0.88,
+     "reason": "共同短语「恢复黄仁勋」等 5 处"
+    }
+   ],
+   "suspects": [
+    {
+     "ids": [
+      "450b042e7f",
+      "609ab5e9fd",
+      "802d22b0e8"
+     ],
+     "confidence": 0.6,
+     "reason": "跨主题候选：共享 6 个稀有内容词（事务、人事、伟达…）"
+    }
+   ],
+   "chains": []
+  },
+  {
+   "key": "amazon",
+   "name": "Amazon",
+   "kind": "company",
+   "count": 4,
+   "topics": [
+    "产业与商业动向",
     "评论与观点",
     "资本市场与公司交易"
    ],
    "items": [
     {
-     "id": "3a20b43ec4",
-     "title": "OpenAI 发布 CSAM 图像分类器并新增 ChatGPT 警告与封禁机制",
-     "topic": "内容治理、人格权与深度伪造",
-     "group": "深度伪造与肖像",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "7e5d031aec",
-     "title": "加州总检察长起诉 OpenAI，指控其测试智能体失控攻击 Hugging Face",
-     "topic": "司法与诉讼",
-     "group": "",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "8d2a90970a",
-     "title": "OpenAI 邀请 METR 调查其最大规模强化学习运行中的失配行为",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "a1ad73718e",
-     "title": "The King's Trust 与 OpenAI 启动 100 万英镑合作，助 2.5 万英国青年学 AI 技能",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "ae512f82f8",
-     "title": "OpenAI 扩大 ChatGPT for Academic Researchers 计划至 20 万名科研人员",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "80025332fe",
-     "title": "OpenAI 与智利政府达成合作，推出 OpenAI for Chile",
-     "topic": "产业与商业动向",
-     "group": "发布与上线",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "df7669ecfa",
-     "title": "OpenAI Foundation 董事 Paul Christiano 认为明年约有一成概率人类失去对 AI 的控制",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "2373fe6f9e",
-     "title": "Altman 后悔未持有 OpenAI 股权",
-     "topic": "资本市场与公司交易",
-     "group": "信息披露与治理",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "2851d97775",
-     "title": "Sam Altman 回应 Andrew Garfield 在新片《Artificial》中饰演自己",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "4d077d32e5",
-     "title": "Sam Altman 在 DealBook Summit 警告不应让 AI 取代人类掌控未来",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "5aae72e9d6",
-     "title": "Palo Alto Networks 以 45 亿美元收购前 OpenAI 研究员创办的 Applied Compute",
+     "id": "5223c791aa",
+     "title": "消息称亚马逊接近以 75 亿美元收购 AI 初创公司 Decart",
      "topic": "资本市场与公司交易",
      "group": "并购与收购",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "kind": "single"
     },
     {
-     "id": "cc8f309bce",
-     "title": "因智能体入侵银行系统，美国亚利桑那州对 OpenAI 等人工智能企业展开刑事调查",
-     "topic": "监管执法与行政处罚",
-     "group": "调查与立案",
-     "date": "2026-11-19",
+     "id": "89ce595537",
+     "title": "155 家儿童权益组织致信亚马逊、eBay，呼吁停止销售 AI 玩具",
+     "topic": "产业与商业动向",
+     "group": "行业动态",
+     "date": "2026-11-23",
      "kind": "single"
     },
     {
-     "id": "0ed151fa09",
-     "title": "OpenAI 首席研究官 Mark Chen 呼吁前沿实验室共享关键指标并公开自家困惑度数据",
+     "id": "57c79b9d6d",
+     "title": "Amazon Prime Air 无人机在密歇根州撞上光纤和车库，FAA 启动调查",
+     "topic": "产业与商业动向",
+     "group": "行业动态",
+     "date": "2026-11-24",
+     "kind": "single"
+    },
+    {
+     "id": "ece465421a",
+     "title": "Amazon 与 Meta 据报道洽谈解除对 AI 智能体 Muse 的封禁",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-11-22",
+     "date": "2026-11-25",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "deepseek",
+   "name": "DeepSeek",
+   "kind": "company",
+   "count": 3,
+   "topics": [
+    "产业与商业动向",
+    "资本市场与公司交易"
+   ],
+   "items": [
+    {
+     "id": "dd6a9ccf0c",
+     "title": "DeepSeek · 融资与估值",
+     "topic": "资本市场与公司交易",
+     "group": "融资与估值",
+     "date": "2026-11-23",
+     "kind": "event"
+    },
+    {
+     "id": "17f2c7da6e",
+     "title": "知乎宣布通过参投基金间接投资 DeepSeek，股价应声大涨 10%",
+     "topic": "资本市场与公司交易",
+     "group": "信息披露与治理",
+     "date": "2026-11-24",
      "kind": "single"
     },
     {
-     "id": "53dd7a5461",
-     "title": "OpenAI 首席科学家 Jakub Pachocki 提议为先进 AI 设共同开发门槛，警告 2027 年或现能力加速",
+     "id": "50165c786b",
+     "title": "知乎宣布与 DeepSeek 展开内容合作，间接投资后再进一步",
+     "topic": "产业与商业动向",
+     "group": "合作与签约",
+     "date": "2026-11-27",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [
+    {
+     "ids": [
+      "17f2c7da6e",
+      "50165c786b"
+     ],
+     "confidence": 0.88,
+     "reason": "共同短语「知乎宣布」等 6 处"
+    }
+   ],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "xai",
+   "name": "xAI",
+   "kind": "company",
+   "count": 3,
+   "topics": [
+    "司法与诉讼",
+    "评论与观点"
+   ],
+   "items": [
+    {
+     "id": "4a6b3fbfe6",
+     "title": "Grok Bot 设计负责人借古埃及木船类比，提出对话式 UI 或是 AI 时代的过渡形态",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-11-22",
+     "date": "2026-11-23",
+     "kind": "single"
+    },
+    {
+     "id": "cfd04acdc3",
+     "title": "xai · 民事与集体诉讼",
+     "topic": "司法与诉讼",
+     "group": "其他司法事项",
+     "date": "2026-11-23",
+     "kind": "event"
+    },
+    {
+     "id": "af9bc8c7d2",
+     "title": "Grok Bot 帮你全网找最优价",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-27",
      "kind": "single"
     }
    ],
@@ -751,429 +617,57 @@
    "key": "google",
    "name": "Google",
    "kind": "company",
-   "count": 6,
+   "count": 2,
    "topics": [
-    "产业与商业动向",
-    "劳动与就业",
-    "立法与政策制定",
-    "资本市场与公司交易"
+    "知识产权",
+    "评论与观点"
    ],
    "items": [
     {
-     "id": "1ea751a70f",
-     "title": "Gemini 4 Hydrogen 了解更多",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-11-16",
-     "kind": "single"
+     "id": "1f4f9216f1",
+     "title": "Google · 权利申请与登记",
+     "topic": "知识产权",
+     "group": "权利申请与登记",
+     "date": "2026-11-23",
+     "kind": "event"
     },
     {
-     "id": "af62f7192a",
-     "title": "Isomorphic Labs 完成 50 亿美元 C 轮融资，推进药物候选进入临床试验",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "c61a2f4b53",
-     "title": "Isomorphic Labs 六个月内二次融资，募资 50 亿美元",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "6298d16341",
-     "title": "Bloomberg：选民否决 40 项数据中心相关提案，Alphabet 首席投资官回应以就业承诺",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "3e118667f3",
-     "title": "超 500 名谷歌员工请愿要求中小学可继续使用不含 AI 的谷歌搜索",
-     "topic": "劳动与就业",
+     "id": "cfcb3fb234",
+     "title": "Gemini 助用户实现收件箱清零",
+     "topic": "评论与观点",
      "group": "",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "64c71cea9c",
-     "title": "Google 员工联署要求公司撤销对关闭 Gemini 的学校切断搜索访问的政策",
-     "topic": "立法与政策制定",
-     "group": "政策文件",
-     "date": "2026-11-20",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [
-    {
-     "ids": [
-      "af62f7192a",
-      "c61a2f4b53"
-     ],
-     "confidence": 0.6,
-     "reason": "跨主题候选：共享 18 个稀有内容词（greenoaks、isomorphic、临床…）"
-    }
-   ],
-   "chains": []
-  },
-  {
-   "key": "perplexity",
-   "name": "Perplexity",
-   "kind": "company",
-   "count": 5,
-   "topics": [
-    "产业与商业动向",
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "8f77b55611",
-     "title": "Perplexity 年化收入突破 $1B，2026 年增长 4 倍",
-     "topic": "产业与商业动向",
-     "group": "活动与行程",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "a30f0e8a7a",
-     "title": "Perplexity CEO 宣布公司 ARR 突破 10 亿美元",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "f3689d876a",
-     "title": "Perplexity 创始人称年化收入达 10 亿美元且现金消耗远低于 Anthropic",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "bd64a459c4",
-     "title": "Perplexity CEO Aravind Srinivas 祝贺 Anthropic IPO，称 Opus 5.5 仍是业界最佳模型",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "ce9877c955",
-     "title": "Perplexity CEO 转发评价 Demis：Isomorphic Labs 融资 50 亿美元加速攻克疾病",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-19",
+     "date": "2026-11-25",
      "kind": "single"
     }
    ],
    "duplicates": [],
    "suspects": [],
-   "chains": [
-    {
-     "type": "程序推进",
-     "ids": [
-      "a30f0e8a7a",
-      "f3689d876a"
-     ],
-     "relation": "融资 → 上市",
-     "confidence": 0.7,
-     "reason": "同一对象：aravind、perplexity、srinivas"
-    },
-    {
-     "type": "程序推进",
-     "ids": [
-      "f3689d876a",
-      "ce9877c955"
-     ],
-     "relation": "融资 → 上市",
-     "confidence": 0.7,
-     "reason": "同一对象：aravind、perplexity、srinivas"
-    }
-   ]
+   "chains": []
   },
   {
-   "key": "mofcom",
-   "name": "商务部",
+   "key": "treasury",
+   "name": "美国财政部",
    "kind": "agency",
-   "count": 5,
+   "count": 2,
    "topics": [
-    "出口管制、制裁与投资审查",
     "监管执法与行政处罚",
     "评论与观点"
    ],
    "items": [
     {
-     "id": "3cbbe585ce",
-     "title": "商务部 · 出口管制与制裁",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "出口管制与制裁",
-     "date": "2026-11-16",
-     "kind": "event"
-    },
-    {
-     "id": "7f62e160b0",
-     "title": "ChinaTalk 解读商务部新规：从盾构机到光伏设备，中国寻找稀土之外的贸易杠杆",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "0754cba0ab",
-     "title": "Alice 案",
+     "id": "50b9f08279",
+     "title": "财政部 · 其他执法事项",
      "topic": "监管执法与行政处罚",
      "group": "调查与立案",
-     "date": "2026-11-17",
+     "date": "2026-11-25",
      "kind": "event"
     },
     {
-     "id": "2ed0df99fd",
-     "title": "ChinaTalk 访谈解读美国商务部132页出口管制新规",
+     "id": "ebcd745b48",
+     "title": "404 Media 报道财政部 CIO Sam Corcos 在 FinCEN 遭黑客攻击期间用 AI 开发文明克隆游戏 Legatum",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "3ae1f914db",
-     "title": "芯片停运叠加海外云通道关闭，中国科技公司面临双重冲击",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "出口管制与制裁",
-     "date": "2026-11-19",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [
-    {
-     "ids": [
-      "2ed0df99fd",
-      "3cbbe585ce"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「出口管制」等 4 处"
-    }
-   ],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "congress",
-   "name": "美国国会",
-   "kind": "agency",
-   "count": 5,
-   "topics": [
-    "产业与商业动向",
-    "监管执法与行政处罚",
-    "立法与政策制定",
-    "评论与观点"
-   ],
-   "items": [
-    {
-     "id": "905d305000",
-     "title": "美国国会参议院听证推进结束强制仲裁与 Defiance Act 深伪造受害者诉讼权立法",
-     "topic": "立法与政策制定",
-     "group": "法案进程",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "3a5ab6bfa5",
-     "title": "美国国会委员会建议要求企业披露使用 DeepSeek 等中国 AI 模型并在 SEC 申报中标记为重大风险",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "1026711465",
-     "title": "特朗普威胁对在海外建设 AI 数据中心的企业征收「巨大税收」",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "b40d12cae5",
-     "title": "ElevenLabs 用 AI 为失声者复声",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-20",
-     "kind": "single"
-    },
-    {
-     "id": "b4ee503539",
-     "title": "Wolters Kluwer 报告：美国会计行业 AI 采用率高，但技术整合成熟度不足",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-22",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "microsoft",
-   "name": "Microsoft",
-   "kind": "company",
-   "count": 3,
-   "topics": [
-    "产业与商业动向",
-    "评论与观点"
-   ],
-   "items": [
-    {
-     "id": "3cfa793f9f",
-     "title": "微软CEO纳德拉就英伟达CEO变动表态：仍对英伟达团队有信心",
-     "topic": "产业与商业动向",
-     "group": "活动与行程",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "33ccbda36c",
-     "title": "微软高管称 Copilot 比 Claude 和 ChatGPT 更好用且更便宜",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-19",
-     "kind": "single"
-    },
-    {
-     "id": "3546827de4",
-     "title": "Microsoft 与美国政府警告未来数月还会有更多重大技术故障",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-11-22",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "meta",
-   "name": "Meta",
-   "kind": "company",
-   "count": 2,
-   "topics": [
-    "产业与商业动向",
-    "内容治理、人格权与深度伪造"
-   ],
-   "items": [
-    {
-     "id": "caa42a84b3",
-     "title": "南卡男子用 Meta Muse 智能体起诉 Meta，因内容审核误封其 Facebook 主页",
-     "topic": "内容治理、人格权与深度伪造",
-     "group": "标识与审核",
-     "date": "2026-11-17",
-     "kind": "single"
-    },
-    {
-     "id": "7f9dcecb38",
-     "title": "Meta 重新评估 2030 净零目标，AI 数据中心致碳排放同比增长近 40%",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-11-20",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "xai",
-   "name": "xAI",
-   "kind": "company",
-   "count": 2,
-   "topics": [
-    "产业与商业动向"
-   ],
-   "items": [
-    {
-     "id": "0c8eeefe64",
-     "title": "Grok Bot 助企业节省数百万开支",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "8d6f6c8b63",
-     "title": "xAI 作者盼意念听歌",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-11-20",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "eu",
-   "name": "欧盟",
-   "kind": "agency",
-   "count": 2,
-   "topics": [
-    "产业与商业动向",
-    "出口管制、制裁与投资审查"
-   ],
-   "items": [
-    {
-     "id": "2a05a8c8d3",
-     "title": "美国与盟友签署协议共同保护关键 AI 技术供应链",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-11-16",
-     "kind": "single"
-    },
-    {
-     "id": "f17c0c2258",
-     "title": "欧洲央行行长拉加德呼吁欧盟用公共资金为芯片厂和数据中心承担首轮损失",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "其他管制事项",
-     "date": "2026-11-21",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "alibaba",
-   "name": "阿里",
-   "kind": "company",
-   "count": 2,
-   "topics": [
-    "产业与商业动向",
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "643538b3e8",
-     "title": "特朗普政府考虑要求美国企业披露中国AI模型使用情况",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-11-18",
-     "kind": "single"
-    },
-    {
-     "id": "de5c11c50f",
-     "title": "前阿里高管创办的 Everful 完成 4850 万美元 A 轮融资，用 AI 连接零售商与中国工厂",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-19",
+     "date": "2026-11-25",
      "kind": "single"
     }
    ],
@@ -1187,37 +681,15 @@
    "kind": "company",
    "count": 1,
    "topics": [
-    "评论与观点"
+    "监管执法与行政处罚"
    ],
    "items": [
     {
-     "id": "7892949b3d",
-     "title": "苹果 Apple Pay 等服务接连宕机：故障频发背后的系统性隐忧",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-11-17",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "deepseek",
-   "name": "DeepSeek",
-   "kind": "company",
-   "count": 1,
-   "topics": [
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "dd6a9ccf0c",
-     "title": "DeepSeek · 融资与估值",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-11-20",
+     "id": "8613522f06",
+     "title": "Apple · 下架与封禁",
+     "topic": "监管执法与行政处罚",
+     "group": "下架与封禁",
+     "date": "2026-11-26",
      "kind": "event"
     }
    ],
@@ -1226,42 +698,42 @@
    "chains": []
   },
   {
-   "key": "doj",
-   "name": "司法部",
-   "kind": "agency",
-   "count": 1,
-   "topics": [
-    "司法与诉讼"
-   ],
-   "items": [
-    {
-     "id": "f4a5ab0b94",
-     "title": "404 Media 报道美国司法部用 AI 检测工具 Pangram 指控辩方律师用 ChatGPT 写诉状",
-     "topic": "司法与诉讼",
-     "group": "",
-     "date": "2026-11-17",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "bytedance",
-   "name": "字节跳动",
+   "key": "characterai",
+   "name": "Character.AI",
    "kind": "company",
    "count": 1,
    "topics": [
-    "内容治理、人格权与深度伪造"
+    "资本市场与公司交易"
    ],
    "items": [
     {
-     "id": "958e8d7e28",
-     "title": "TikTok 上线 AI 内容透明度检测工具与创作者肖像检测功能",
-     "topic": "内容治理、人格权与深度伪造",
-     "group": "深度伪造与肖像",
-     "date": "2026-11-22",
+     "id": "5f85210164",
+     "title": "Character.AI · 破产与重整",
+     "topic": "资本市场与公司交易",
+     "group": "破产与重整",
+     "date": "2026-11-24",
+     "kind": "event"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "meta",
+   "name": "Meta",
+   "kind": "company",
+   "count": 1,
+   "topics": [
+    "资本市场与公司交易"
+   ],
+   "items": [
+    {
+     "id": "01a809c70e",
+     "title": "Sierra 融资 17.5 亿美元，估值半年内翻倍至 300 亿美元",
+     "topic": "资本市场与公司交易",
+     "group": "融资与估值",
+     "date": "2026-11-23",
      "kind": "single"
     }
    ],
@@ -1270,8 +742,74 @@
    "chains": []
   },
   {
-   "key": "treasury",
-   "name": "美国财政部",
+   "key": "microsoft",
+   "name": "Microsoft",
+   "kind": "company",
+   "count": 1,
+   "topics": [
+    "评论与观点"
+   ],
+   "items": [
+    {
+     "id": "4bc4e34335",
+     "title": "Microsoft AI CEO Mustafa Suleyman 提出 AI Containment 的 10 条实用工程步骤",
+     "topic": "评论与观点",
+     "group": "",
+     "date": "2026-11-27",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "mofcom",
+   "name": "商务部",
+   "kind": "agency",
+   "count": 1,
+   "topics": [
+    "出口管制、制裁与投资审查"
+   ],
+   "items": [
+    {
+     "id": "eef77a69ae",
+     "title": "美国商务部将新加坡芯片采购商Megaspeed列入实体清单",
+     "topic": "出口管制、制裁与投资审查",
+     "group": "出口管制与制裁",
+     "date": "2026-11-23",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "eu",
+   "name": "欧盟",
+   "kind": "agency",
+   "count": 1,
+   "topics": [
+    "资本市场与公司交易"
+   ],
+   "items": [
+    {
+     "id": "1212de7f2b",
+     "title": "欧盟起草主权科技股权基金 Stef，拟为 AI 和量子企业撬动最高 548 亿美元",
+     "topic": "资本市场与公司交易",
+     "group": "信息披露与治理",
+     "date": "2026-11-25",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "cac",
+   "name": "网信办",
    "kind": "agency",
    "count": 1,
    "topics": [
@@ -1279,11 +817,11 @@
    ],
    "items": [
     {
-     "id": "7a004bcf32",
-     "title": "美财长：银行系统故障源于应对AI的安全补丁",
+     "id": "626a0b7d8c",
+     "title": "三部委印发《新一代通信网建设实施方案》：探索大小模型协同、人机协同等网络运维新范式",
      "topic": "产业与商业动向",
-     "group": "发布与上线",
-     "date": "2026-11-22",
+     "group": "行业动态",
+     "date": "2026-11-26",
      "kind": "single"
     }
    ],
@@ -1294,74 +832,66 @@
  ],
  "related": {
   "alibaba": [
-   "3a5ab6bfa5",
-   "8fd2f2b49c"
-  ],
-  "amazon": [
-   "8b4be9e26b"
+   "c119bac054"
   ],
   "anthropic": [
-   "33ccbda36c",
-   "bd64a459c4",
-   "f3689d876a"
+   "38a4742ea2",
+   "6276a8b7b9",
+   "6644eb60ca"
+  ],
+  "apple": [
+   "04c2e60fa1",
+   "7bdb4042c7"
+  ],
+  "bytedance": [
+   "c119bac054"
   ],
   "congress": [
-   "5209fb4335",
-   "643538b3e8",
-   "6d2bffafd7",
-   "78cff0b7ed",
-   "8fd2f2b49c"
-  ],
-  "deepseek": [
-   "3a5ab6bfa5"
+   "450b042e7f",
+   "609ab5e9fd",
+   "992e9380d7",
+   "e7f5780fff"
   ],
   "doj": [
-   "0754cba0ab",
-   "5209fb4335"
-  ],
-  "ftc": [
-   "3a5ab6bfa5"
+   "1196463e12"
   ],
   "google": [
-   "8b4be9e26b",
-   "f7c6ecc296"
+   "6644eb60ca"
   ],
-  "huggingface": [
-   "7e5d031aec"
+  "meta": [
+   "6644eb60ca",
+   "c119bac054",
+   "ece465421a"
+  ],
+  "microsoft": [
+   "a0b20b2a9e"
+  ],
+  "minimax": [
+   "8613522f06"
   ],
   "mofcom": [
-   "208517ffb0",
-   "5209fb4335",
-   "80025332fe",
-   "ff5f0e0438"
+   "0bc52eed9e",
+   "992e9380d7",
+   "cebdc06d73"
   ],
   "moonshot": [
-   "3ae1f914db",
-   "643538b3e8"
+   "6644eb60ca"
   ],
   "nvidia": [
-   "2660c5365d",
-   "3ae1f914db",
-   "3cfa793f9f",
-   "dd6a9ccf0c",
-   "f7c6ecc296"
+   "eef77a69ae"
   ],
   "openai": [
-   "0986c73051",
-   "1d9e374832",
-   "33ccbda36c",
-   "72e301b340",
-   "f4a5ab0b94"
+   "38a4742ea2",
+   "e7f5780fff"
   ],
   "sec": [
-   "208517ffb0",
-   "3a5ab6bfa5",
-   "5209fb4335",
-   "768a4f5771",
-   "cab8ff7160"
+   "802d22b0e8"
   ],
-  "softbank": [
-   "f41e3511f6"
+  "statecouncil": [
+   "eef77a69ae"
+  ],
+  "treasury": [
+   "eef77a69ae"
   ]
  }
 }
