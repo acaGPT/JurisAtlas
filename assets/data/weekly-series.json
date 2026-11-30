@@ -1,25 +1,66 @@
 {
  "schema": "jurisatlas-weekly-series/v1",
- "week": "2026-W47",
+ "week": "2026-W48",
  "generated_from": "weekly.json",
  "params": {
   "min_phrase_len": 4,
   "max_phrase_df": 6
  },
  "counts": {
-  "series": 4,
-  "progression": 0,
-  "event": 4,
-  "items": 4
+  "series": 8,
+  "progression": 3,
+  "event": 5,
+  "items": 12
  },
  "series": [
   {
-   "id": "srb4a15d6b",
-   "name": "Anthropic · 融资与估值",
+   "id": "sre0b2c799",
+   "name": "Google · 权利申请与登记",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "bee1f1bf16"
+    "1f4f9216f1"
+   ],
+   "topics": [
+    "知识产权"
+   ],
+   "subjects": [
+    "google"
+   ],
+   "nodes": [
+    {
+     "date": "11-23",
+     "ids": [
+      "1f4f9216f1"
+     ],
+     "count": 1,
+     "title": "Google 申请个性化 AI 电视频道专利，用户将成为主角"
+    },
+    {
+     "date": "11-24",
+     "ids": [
+      "1f4f9216f1"
+     ],
+     "count": 1,
+     "title": "Google 申请个性化 AI 电视频道专利，用户将成视频主角"
+    },
+    {
+     "date": "11-25",
+     "ids": [
+      "1f4f9216f1"
+     ],
+     "count": 1,
+     "title": "谷歌专利获批：用 AI 生成 24 小时全天候个人电视频道"
+    }
+   ]
+  },
+  {
+   "id": "srd8184018",
+   "name": "Anthropic · 上市与招股",
+   "kind": "event",
+   "confidence": 1.0,
+   "ids": [
+    "6a58fad123"
    ],
    "topics": [
     "资本市场与公司交易"
@@ -29,159 +70,226 @@
    ],
    "nodes": [
     {
-     "date": "11-18",
+     "date": "11-24",
      "ids": [
-      "bee1f1bf16"
+      "6a58fad123"
      ],
      "count": 1,
-     "title": "Jeff Dean 祝贺前实习生、Anthropic 联合创始人 Chris Olah"
+     "title": "Anthropic 股价跌破 83 美元 IPO 发行价，上市不到一周最低跌至 76 美元"
     },
     {
-     "date": "11-19",
+     "date": "11-25",
      "ids": [
-      "bee1f1bf16"
+      "6a58fad123"
      ],
      "count": 1,
-     "title": "Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33%"
-    },
-    {
-     "date": "11-19",
-     "ids": [
-      "bee1f1bf16"
-     ],
-     "count": 1,
-     "title": "Anthropic IPO 融资 810 亿美元后，八个思考看后续挑战"
-    },
-    {
-     "date": "11-19",
-     "ids": [
-      "bee1f1bf16"
-     ],
-     "count": 1,
-     "title": "Anthropic CEO Dario Amodei 与联合创始人 Daniela Amodei 参与 Nasdaq 开市敲钟"
-    },
-    {
-     "date": "11-20",
-     "ids": [
-      "bee1f1bf16"
-     ],
-     "count": 1,
-     "title": "Anthropic 纳斯达克上市首日收涨 17%，市值约 1.76 万亿美元"
-    },
-    {
-     "date": "11-20",
-     "ids": [
-      "bee1f1bf16"
-     ],
-     "count": 1,
-     "title": "Tomasz Tunguz 分析 Anthropic 与 SpaceX 的 10x 估值之墙"
+     "title": "Anthropic 跌破 83 美元 IPO 发行价，市值蒸发近 2000 亿美元"
     }
    ]
   },
   {
-   "id": "sra158ffd5",
-   "name": "商务部 · 出口管制与制裁",
+   "id": "srca49e082",
+   "name": "Apple · 下架与封禁",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "3cbbe585ce"
-   ],
-   "topics": [
-    "出口管制、制裁与投资审查"
-   ],
-   "subjects": [
-    "mofcom"
-   ],
-   "nodes": [
-    {
-     "date": "11-16",
-     "ids": [
-      "3cbbe585ce"
-     ],
-     "count": 1,
-     "title": "美国拟收紧规则，限制中国远程租用数据中心AI芯片"
-    },
-    {
-     "date": "11-17",
-     "ids": [
-      "3cbbe585ce"
-     ],
-     "count": 1,
-     "title": "美国拟收紧远程算力出口管制，路透社揭示中国模型蒸馏产业应对芯片短缺"
-    },
-    {
-     "date": "11-18",
-     "ids": [
-      "3cbbe585ce"
-     ],
-     "count": 1,
-     "title": "美国商务部新规管制AI芯片远程访问，马来西亚等五国需申领出口许可"
-    }
-   ]
-  },
-  {
-   "id": "sre0b925b4",
-   "name": "Alice 案",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "0754cba0ab"
+    "8613522f06"
    ],
    "topics": [
     "监管执法与行政处罚"
    ],
    "subjects": [
-    "mofcom"
+    "apple"
    ],
    "nodes": [
     {
-     "date": "11-17",
+     "date": "11-26",
      "ids": [
-      "0754cba0ab"
+      "8613522f06"
      ],
      "count": 1,
-     "title": "美国商务部和司法部就 Megaspeed 调查发布联合声明"
+     "title": "曝苹果因色情内容下架 MiniMax AI 聊天应用 Talkie"
     },
     {
-     "date": "11-18",
+     "date": "11-27",
      "ids": [
-      "0754cba0ab"
+      "8613522f06"
      ],
      "count": 1,
-     "title": "黄仁勋相关传闻核查：美商务部与司法部就Megaspeed发联合声明，未认定违规芯片销售"
+     "title": "Apple 以性内容为由全球下架 MiniMax 的 AI 伴聊应用 Talkie"
     }
    ]
   },
   {
-   "id": "sr2278f851",
-   "name": "DeepSeek · 融资与估值",
+   "id": "srce9c1f99",
+   "name": "Character.AI · 破产与重整",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "dd6a9ccf0c"
+    "5f85210164"
    ],
    "topics": [
     "资本市场与公司交易"
    ],
    "subjects": [
-    "deepseek"
+    "characterai"
    ],
    "nodes": [
     {
-     "date": "11-20",
+     "date": "11-24",
      "ids": [
-      "dd6a9ccf0c"
+      "5f85210164"
      ],
      "count": 1,
-     "title": "DeepSeek 完成第二轮融资 融资 140-150 亿美元 投后估值约 860 亿美元"
+     "title": "美国 41 州总检察长质疑 Character.AI 破产出售中的儿童数据安全"
     },
     {
-     "date": "11-22",
+     "date": "11-25",
      "ids": [
-      "dd6a9ccf0c"
+      "5f85210164"
      ],
      "count": 1,
-     "title": "美国扩大芯片管制、DeepSeek 融资股权结构曝光、腾讯 AI 投入成本揭晓"
+     "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录"
+    }
+   ]
+  },
+  {
+   "id": "sr3888661f",
+   "name": "xai · 民事与集体诉讼",
+   "kind": "event",
+   "confidence": 1.0,
+   "ids": [
+    "cfd04acdc3"
+   ],
+   "topics": [
+    "司法与诉讼"
+   ],
+   "subjects": [
+    "xai"
+   ],
+   "nodes": [
+    {
+     "date": "11-23",
+     "ids": [
+      "cfd04acdc3"
+     ],
+     "count": 1,
+     "title": "俄勒冈州和弗吉尼亚州起诉 SpaceX 指控 Grok 生成色情深伪防护不足"
+    },
+    {
+     "date": "11-24",
+     "ids": [
+      "cfd04acdc3"
+     ],
+     "count": 1,
+     "title": "美国弗吉尼亚州和俄勒冈州起诉 SpaceX，指控 Grok 生成儿童性虐待图像"
+    }
+   ]
+  },
+  {
+   "id": "srbb7eb0e0",
+   "name": "Nvidia · 黄仁勋复",
+   "kind": "progression",
+   "confidence": 0.72,
+   "evidence": "围绕「黄仁勋复」，2 个时间点依次推进",
+   "ids": [
+    "450b042e7f",
+    "609ab5e9fd",
+    "cebdc06d73"
+   ],
+   "topics": [
+    "出口管制、制裁与投资审查"
+   ],
+   "subjects": [
+    "nvidia"
+   ],
+   "nodes": [
+    {
+     "date": "2026-11-23",
+     "ids": [
+      "609ab5e9fd",
+      "450b042e7f"
+     ],
+     "count": 2,
+     "title": "黄仁勋复任英伟达CEO后定于12月3日出席参议院银行委员会听证会"
+    },
+    {
+     "date": "2026-11-26",
+     "ids": [
+      "cebdc06d73"
+     ],
+     "count": 1,
+     "title": "美国收紧出口管制后 Nvidia 暂停向马来西亚、新加坡、泰国和印尼出货服务器"
+    }
+   ]
+  },
+  {
+   "id": "sr3cc4e6cc",
+   "name": "人工智能",
+   "kind": "progression",
+   "confidence": 0.72,
+   "evidence": "围绕「人工智能」，2 个时间点依次推进",
+   "ids": [
+    "5cd249108f",
+    "be55ff64a1"
+   ],
+   "topics": [
+    "立法与政策制定"
+   ],
+   "subjects": [],
+   "nodes": [
+    {
+     "date": "2026-11-26",
+     "ids": [
+      "be55ff64a1"
+     ],
+     "count": 1,
+     "title": "国家数据局就完善数据规则赋能人工智能创新发展公开征求意见"
+    },
+    {
+     "date": "2026-11-29",
+     "ids": [
+      "5cd249108f"
+     ],
+     "count": 1,
+     "title": "日本拟修改《人工智能法》：要求企业防范 AI 失控，违者将受处罚"
+    }
+   ]
+  },
+  {
+   "id": "srde5860e1",
+   "name": "商务部 · 列入实体",
+   "kind": "progression",
+   "confidence": 0.72,
+   "evidence": "围绕「列入实体」，2 个时间点依次推进",
+   "ids": [
+    "992e9380d7",
+    "eef77a69ae"
+   ],
+   "topics": [
+    "产业与商业动向",
+    "出口管制、制裁与投资审查"
+   ],
+   "subjects": [
+    "mofcom",
+    "nvidia"
+   ],
+   "nodes": [
+    {
+     "date": "2026-11-23",
+     "ids": [
+      "eef77a69ae"
+     ],
+     "count": 1,
+     "title": "美国商务部将新加坡芯片采购商Megaspeed列入实体清单"
+    },
+    {
+     "date": "2026-11-24",
+     "ids": [
+      "992e9380d7"
+     ],
+     "count": 1,
+     "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单"
     }
    ]
   }
