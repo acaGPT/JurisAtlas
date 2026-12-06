@@ -510,8 +510,24 @@
    "syllabus_url": "https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus",
    "refs_count": 6,
    "further_count": 4,
-   "preclass": null,
-   "preclass_list": []
+   "preclass": {
+    "title": "PVI.3.a. 韦伯与法律社会学（Weber and the Sociology of Law）",
+    "url": "https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law"
+   },
+   "preclass_list": [
+    {
+     "title": "PVI.3.a. 韦伯与法律社会学（Weber and the Sociology of Law）",
+     "url": "https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law"
+    },
+    {
+     "title": "PVI.3.b. 韦伯与《新教伦理》（Weber and The Protestant Ethic）",
+     "url": "https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.b.-Weber-and-The-Protestant-Ethic"
+    },
+    {
+     "title": "PVI.3.c. 新教伦理与现代法律（The Protestant Ethic and Modern Law）",
+     "url": "https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.c.-The-Protestant-Ethic-and-Modern-Law"
+    }
+   ]
   },
   {
    "code": "PVI.4",
