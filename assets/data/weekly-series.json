@@ -1,201 +1,138 @@
 {
  "schema": "jurisatlas-weekly-series/v1",
- "week": "2026-W48",
+ "week": "2026-W49",
  "generated_from": "weekly.json",
  "params": {
   "min_phrase_len": 4,
   "max_phrase_df": 6
  },
  "counts": {
-  "series": 8,
-  "progression": 3,
-  "event": 5,
-  "items": 12
+  "series": 7,
+  "progression": 1,
+  "event": 6,
+  "items": 8
  },
  "series": [
   {
-   "id": "sre0b2c799",
-   "name": "Google · 权利申请与登记",
+   "id": "sr7a19d63b",
+   "name": "Cognition · 融资与估值",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "1f4f9216f1"
-   ],
-   "topics": [
-    "知识产权"
-   ],
-   "subjects": [
-    "google"
-   ],
-   "nodes": [
-    {
-     "date": "11-23",
-     "ids": [
-      "1f4f9216f1"
-     ],
-     "count": 1,
-     "title": "Google 申请个性化 AI 电视频道专利，用户将成为主角"
-    },
-    {
-     "date": "11-24",
-     "ids": [
-      "1f4f9216f1"
-     ],
-     "count": 1,
-     "title": "Google 申请个性化 AI 电视频道专利，用户将成视频主角"
-    },
-    {
-     "date": "11-25",
-     "ids": [
-      "1f4f9216f1"
-     ],
-     "count": 1,
-     "title": "谷歌专利获批：用 AI 生成 24 小时全天候个人电视频道"
-    }
-   ]
-  },
-  {
-   "id": "srd8184018",
-   "name": "Anthropic · 上市与招股",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "6a58fad123"
+    "3a377a746c"
    ],
    "topics": [
     "资本市场与公司交易"
    ],
-   "subjects": [
-    "anthropic"
-   ],
+   "subjects": [],
    "nodes": [
     {
-     "date": "11-24",
+     "date": "12-04",
      "ids": [
-      "6a58fad123"
+      "3a377a746c"
      ],
      "count": 1,
-     "title": "Anthropic 股价跌破 83 美元 IPO 发行价，上市不到一周最低跌至 76 美元"
+     "title": "Cognition 以 780 亿美元估值融资超 30 亿美元，Baseten 估值 300 亿美元"
     },
     {
-     "date": "11-25",
+     "date": "12-02",
      "ids": [
-      "6a58fad123"
+      "3a377a746c"
      ],
      "count": 1,
-     "title": "Anthropic 跌破 83 美元 IPO 发行价，市值蒸发近 2000 亿美元"
+     "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元"
+    },
+    {
+     "date": "12-03",
+     "ids": [
+      "3a377a746c"
+     ],
+     "count": 1,
+     "title": "Cognition 以 780 亿美元估值融资超 30 亿美元"
     }
    ]
   },
   {
-   "id": "srca49e082",
-   "name": "Apple · 下架与封禁",
+   "id": "sr5112cb82",
+   "name": "Nvidia · 其他管制事项",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "8613522f06"
+    "6fc67d7559"
    ],
    "topics": [
-    "监管执法与行政处罚"
+    "出口管制、制裁与投资审查"
+   ],
+   "subjects": [
+    "nvidia"
+   ],
+   "nodes": [
+    {
+     "date": "12-02",
+     "ids": [
+      "6fc67d7559"
+     ],
+     "count": 1,
+     "title": "英伟达 CEO 黄仁勋出席美众议院闭门听证会，再度呼吁支持开源 AI 模型"
+    },
+    {
+     "date": "12-03",
+     "ids": [
+      "6fc67d7559"
+     ],
+     "count": 1,
+     "title": "众议院情报委员会主席要求 Nvidia CEO 黄仁勋出席涉密听证会"
+    },
+    {
+     "date": "12-04",
+     "ids": [
+      "6fc67d7559"
+     ],
+     "count": 1,
+     "title": "黄仁勋出席美参议院听证会接受质询，Nvidia面临华盛顿持续审查"
+    }
+   ]
+  },
+  {
+   "id": "sra9037beb",
+   "name": "Applewhite 案",
+   "kind": "event",
+   "confidence": 1.0,
+   "ids": [
+    "4a035f7bcc"
+   ],
+   "topics": [
+    "司法与诉讼"
    ],
    "subjects": [
     "apple"
    ],
    "nodes": [
     {
-     "date": "11-26",
+     "date": "12-01",
      "ids": [
-      "8613522f06"
+      "4a035f7bcc"
      ],
      "count": 1,
-     "title": "曝苹果因色情内容下架 MiniMax AI 聊天应用 Talkie"
+     "title": "美国法官训诫在庭审中几乎全程依赖 AI 应答的律师"
     },
     {
-     "date": "11-27",
+     "date": "12-02",
      "ids": [
-      "8613522f06"
+      "4a035f7bcc"
      ],
      "count": 1,
-     "title": "Apple 以性内容为由全球下架 MiniMax 的 AI 伴聊应用 Talkie"
+     "title": "美国律师当庭依赖 AI 辩护，法官修改法庭准则禁止庭上用 AI"
     }
    ]
   },
   {
-   "id": "srce9c1f99",
-   "name": "Character.AI · 破产与重整",
+   "id": "srcc247663",
+   "name": "Nvidia · 出口管制与制裁",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "5f85210164"
-   ],
-   "topics": [
-    "资本市场与公司交易"
-   ],
-   "subjects": [
-    "characterai"
-   ],
-   "nodes": [
-    {
-     "date": "11-24",
-     "ids": [
-      "5f85210164"
-     ],
-     "count": 1,
-     "title": "美国 41 州总检察长质疑 Character.AI 破产出售中的儿童数据安全"
-    },
-    {
-     "date": "11-25",
-     "ids": [
-      "5f85210164"
-     ],
-     "count": 1,
-     "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录"
-    }
-   ]
-  },
-  {
-   "id": "sr3888661f",
-   "name": "xai · 民事与集体诉讼",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "cfd04acdc3"
-   ],
-   "topics": [
-    "司法与诉讼"
-   ],
-   "subjects": [
-    "xai"
-   ],
-   "nodes": [
-    {
-     "date": "11-23",
-     "ids": [
-      "cfd04acdc3"
-     ],
-     "count": 1,
-     "title": "俄勒冈州和弗吉尼亚州起诉 SpaceX 指控 Grok 生成色情深伪防护不足"
-    },
-    {
-     "date": "11-24",
-     "ids": [
-      "cfd04acdc3"
-     ],
-     "count": 1,
-     "title": "美国弗吉尼亚州和俄勒冈州起诉 SpaceX，指控 Grok 生成儿童性虐待图像"
-    }
-   ]
-  },
-  {
-   "id": "srbb7eb0e0",
-   "name": "Nvidia · 黄仁勋复",
-   "kind": "progression",
-   "confidence": 0.72,
-   "evidence": "围绕「黄仁勋复」，2 个时间点依次推进",
-   "ids": [
-    "450b042e7f",
-    "609ab5e9fd",
-    "cebdc06d73"
+    "36d24986b1"
    ],
    "topics": [
     "出口管制、制裁与投资审查"
@@ -205,91 +142,122 @@
    ],
    "nodes": [
     {
-     "date": "2026-11-23",
+     "date": "11-30",
      "ids": [
-      "609ab5e9fd",
-      "450b042e7f"
-     ],
-     "count": 2,
-     "title": "黄仁勋复任英伟达CEO后定于12月3日出席参议院银行委员会听证会"
-    },
-    {
-     "date": "2026-11-26",
-     "ids": [
-      "cebdc06d73"
+      "36d24986b1"
      ],
      "count": 1,
-     "title": "美国收紧出口管制后 Nvidia 暂停向马来西亚、新加坡、泰国和印尼出货服务器"
+     "title": "技嘉称疑似流入上海的英伟达服务器原交付马来西亚买家"
+    },
+    {
+     "date": "12-03",
+     "ids": [
+      "36d24986b1"
+     ],
+     "count": 1,
+     "title": "美参议员沃伦在听证会上就Nvidia对华芯片销售提出质疑"
     }
    ]
   },
   {
-   "id": "sr3cc4e6cc",
-   "name": "人工智能",
-   "kind": "progression",
-   "confidence": 0.72,
-   "evidence": "围绕「人工智能」，2 个时间点依次推进",
+   "id": "sra158ffd5",
+   "name": "商务部 · 出口管制与制裁",
+   "kind": "event",
+   "confidence": 1.0,
    "ids": [
-    "5cd249108f",
-    "be55ff64a1"
+    "3cbbe585ce"
+   ],
+   "topics": [
+    "出口管制、制裁与投资审查"
+   ],
+   "subjects": [
+    "mofcom"
+   ],
+   "nodes": [
+    {
+     "date": "11-30",
+     "ids": [
+      "3cbbe585ce"
+     ],
+     "count": 1,
+     "title": "中国出台机器人及相关技术出口管制新规"
+    },
+    {
+     "date": "12-01",
+     "ids": [
+      "3cbbe585ce"
+     ],
+     "count": 1,
+     "title": "中国商务部新规：12月29日起限制部分足式机器人及相关技术出口"
+    }
+   ]
+  },
+  {
+   "id": "sr23357040",
+   "name": "美国国会 · 政策文件",
+   "kind": "event",
+   "confidence": 1.0,
+   "ids": [
+    "74c9c37d2c"
    ],
    "topics": [
     "立法与政策制定"
    ],
-   "subjects": [],
+   "subjects": [
+    "congress"
+   ],
    "nodes": [
     {
-     "date": "2026-11-26",
+     "date": "12-04",
      "ids": [
-      "be55ff64a1"
+      "74c9c37d2c"
      ],
      "count": 1,
-     "title": "国家数据局就完善数据规则赋能人工智能创新发展公开征求意见"
+     "title": "比尔·盖茨致信美国国会，呼吁将 AI 列为最高优先事项"
     },
     {
-     "date": "2026-11-29",
+     "date": "12-05",
      "ids": [
-      "5cd249108f"
+      "74c9c37d2c"
      ],
      "count": 1,
-     "title": "日本拟修改《人工智能法》：要求企业防范 AI 失控，违者将受处罚"
+     "title": "比尔·盖茨致信美国国会，警告 AI 或使大规模生物恐怖袭击成为可能"
     }
    ]
   },
   {
-   "id": "srde5860e1",
-   "name": "商务部 · 列入实体",
+   "id": "srd55609bf",
+   "name": "欧盟 · 正式调查",
    "kind": "progression",
    "confidence": 0.72,
-   "evidence": "围绕「列入实体」，2 个时间点依次推进",
+   "evidence": "围绕「正式调查」，2 个时间点依次推进",
    "ids": [
-    "992e9380d7",
-    "eef77a69ae"
+    "0db680eb60",
+    "db6733f3f6"
    ],
    "topics": [
-    "产业与商业动向",
-    "出口管制、制裁与投资审查"
+    "监管执法与行政处罚"
    ],
    "subjects": [
-    "mofcom",
-    "nvidia"
+    "anthropic",
+    "eu"
    ],
    "nodes": [
     {
-     "date": "2026-11-23",
+     "date": "2026-12-04",
      "ids": [
-      "eef77a69ae"
+      "0db680eb60"
      ],
      "count": 1,
-     "title": "美国商务部将新加坡芯片采购商Megaspeed列入实体清单"
+     "title": "欧盟委员会拟依据 AI Act 对 Anthropic 和 OpenAI 发起正式调查"
     },
     {
-     "date": "2026-11-24",
+     "date": "2026-12-05",
      "ids": [
-      "992e9380d7"
+      "db6733f3f6"
      ],
      "count": 1,
-     "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单"
+     "title": "因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查"
     }
    ]
   }
