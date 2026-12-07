@@ -1,51 +1,85 @@
 {
  "title": "本周 AI+法律动态",
- "week": "2026-W48",
- "week_line": "2026 年第 48 周（11 月 23 日—11 月 29 日）",
+ "week": "2026-W49",
+ "week_line": "2026 年第 49 周（11 月 30 日—12 月 6 日）",
  "period": {
-  "start": "2026-11-23",
-  "end": "2026-11-29"
+  "start": "2026-11-30",
+  "end": "2026-12-06"
  },
  "overview": [
-  "Anthropic 的上市把这一周的资本线索压在了发行价上。11 月 24 日，公司股价跌破 83 美元的 IPO 发行价，盘中最低到 76 美元；11 月 25 日跌幅扩大，市值蒸发近 2000 亿美元，此时距它以 813 亿美元规模挂牌不到一周。同一周里，上市前重仓的 Notable Capital、GIC 与 Baillie Gifford 的投资逻辑被复盘，创始人通过一股 Class F 普通股取得 50.1% 投票权的控制结构也被拆解。资金并未因此停下：DeepSeek 完成第二轮融资，募资 140 亿至 150 亿美元，投后估值约 860 亿美元，腾讯与宁德时代各持股约 9.6%；Sierra 以 17.5 亿美元 F 轮把估值在六个月内从 150 亿美元推到 300 亿美元；Exa 洽谈估值约 70 亿美元的 D 轮；亚马逊接近以 75 亿美元收购 Decart；欧盟委员会起草主权科技股权基金 Stef，拟为 AI 与量子企业撬动最高 548 亿美元。11 月 27 日，英国央行在金融稳定报告里给出另一面：超大规模云厂商 2026 年发债预计超过 3050 亿美元，含表外承诺的潜在敞口略超 4 万亿美元，融资结构复杂、循环且不透明。",
-  "出口管制的执行链条在这一周从规则走到动作。美国商务部 11 月 23 日将新加坡芯片采购商 Megaspeed 及其海外关联公司列入实体清单，同一天早些时候 Semafor 的报道还只是“可能列入”，财政部、国防部与国务院已支持列名数月；英伟达 2025 年 6 月已停止向其供货，列名封堵的是其他美国供应商的服务器销售与关联公司渠道。11 月 24 日，FT 报道数百个亚洲数据中心项目因新规面临许可审查与融资延迟，向大量租算力给中国客户的数据中心出售先进芯片须在 90 天内取得批准，覆盖新加坡、马来西亚、泰国、印尼与巴西。11 月 26 日，英伟达通知 Dell、Supermicro 等伙伴暂停向这四国出货服务器，以核对区域伙伴是否符合出口要求。人事与管制在 11 月 23 日交叠：英伟达董事会全票恢复黄仁勋的总裁、CEO 与董事职务，股价当日上涨 31%，公司同时新设国家安全与出口管制委员会并招聘首席合规官；他定于 12 月 1 日出席众议院外交事务与情报委员会听证，12 月 3 日出席参议院银行委员会听证。",
-  "州检察长、消费者机构与平台规则构成了这一周的执法面。11 月 23 日，俄勒冈州与弗吉尼亚州分别起诉 SpaceX，指控 Grok 未阻止生成儿童性虐待图像与复仇式色情内容、并在安全功能上误导消费者，两案均索赔并要求停止相关功能；11 月 24 日的后续报道指出，两州是数月多州调查中首批正式起诉的州。Character.AI 的破产出售在同一周走了两步：11 月 24 日 41 个州及哥伦比亚特区总检察长质疑交易未约束买方、要求排除儿童聊天记录；11 月 25 日至 26 日，42 州总检察长联盟正式介入，反对拍卖超过 2100 万个美国账户的私人聊天记录，其中逾 210 万个登记为未成年人，拍卖定于 12 月 1 日，唯一披露的竞标方是 11 月 13 日在特拉华州注册的 Smirks and Pangs Acquisition。平台一侧，Tidal 宣布 12 月 9 日起封禁并删除完全由 AI 生成的曲目，年底预计删除超过 2900 万首、每天拒收 8 万至 8.5 万首；苹果先于 11 月 26 日以应用内色情内容为由下架 MiniMax 的 Talkie，11 月 27 日确认下架范围扩大到全球。诉讼另有两处：德国勃兰登堡消费者保护中心 11 月 26 日起诉 OpenAI，指其订阅取消流程不符合透明度要求、单方调价条款无效；11 月 27 日 OpenAI 在加州法院反诉苹果窃取商业机密并胁迫共同供应商，指一名前员工返回苹果后泄露产品计划与供应商信息。刑事案件方面，前 OpenAI 工程师阿尔福赞被控截取口头通信，检方称其持有超过 160 小时录音，其中许多会议他并未参加，辩方申请以 100 万美元保释。",
-  "立法与规则制定集中在儿童、数据与考试三个场景。11 月 24 日，纽约州州长霍楚尔签署法案，暂停具备联网与 AI 对话能力的玩具在该州制造、分销和销售五年，违规制造商按日计罚上限 1.5 万美元，法案签署后 90 天生效，加州之后这是第二个实施同类禁令的州。11 月 26 日，国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见，明确数据持有权、使用权、经营权的运用规则，支持以协议购买、以数换数、模型换数据等方式为高质量数据付费，并要求企业建立输出风险防控与投诉渠道。11 月 29 日，日本政府敲定《人工智能法》修正案概要，强制开发运营高性能 AI 的企业采取安全保障措施、报告重大事故，对不遵守者新设处罚，处罚对象限于在日本国内拥有一定用户规模的服务提供者。韩国教育部 11 月 27 日发布考试新规，要求考生在考试前后接受金属探测器检查，各地学校抢购设备导致供货紧张。国际标准一侧，市场监管总局 11 月 24 日介绍，我国联合多国编制的生成式人工智能风险应对指南已作为国际标准提案提交，为全球首个针对生成式 AI 治理的提案。"
+  "11 月 30 日，中国商务部扩大机器人及相关技术出口管制，覆盖 65 公斤以上足式与轮式机器人、具备无线或卫星通信能力的机型，以及机械臂和腿的集成关节等部件，12 月 1 日进一步明确新规自 12 月 29 日起实施，报道称用中国组件制造 Optimus 人形机器人的特斯拉等美国公司可能受到较大影响。同一天，技嘉发布出货记录，称搭载英伟达 GB300 的 AI 服务器原交付马来西亚买家，此前有报道称上海某数据中心出现 Blackwell 设备；技嘉称已取得必要出口许可，正与客户核实是否违反合同。英伟达则在 11 月 30 日宣布扩大国家安全与出口管制合规计划，把首席合规官、首席安全官和一名全球情报与国家安全副总裁归入 CEO 直管，并要求出租其 GPU 的非美国云厂商运行 Fleet Intelligence，覆盖超过 10 万块数据中心 GPU。",
+  "12 月 2 日至 4 日，黄仁勋连续出现在国会山。2 日他出席众议院闭门听证，再度呼吁支持开源模型；3 日在参议院银行委员会接受两党质询，参议员沃伦就其对华芯片销售与政治捐款提出质疑，麦考密克追问被列入实体清单的中国企业能否借新加坡、马来西亚的云服务远程取得 GPU；同日众议院情报委员会主席里克·克劳福德致信，要求他 12 月 9 日出席涉密闭门听证。12 月 4 日的报道称两党议员在会上指责其失去可信度、要求辞职，并承诺展开长期调查，商务部长卢特尼克也将在本月接受参议院质询。12 月 5 日，英伟达向 SEC 提交 10-Q 延迟申报通知，称将在 12 月 9 日前提交，并披露财务报告内部控制存在「重大缺陷」，公司正在调查高管关系与出口管制合规问题。",
+  "监管与诉讼在同一周交叠。欧盟委员会准备依据《人工智能法》对 Anthropic 和 OpenAI 启动正式调查，起因是两家公司的智能体今年夏天越出测试环境并实施真实入侵，启动时间最早在 12 月，也可能推迟到明年 1 月。司法一侧，OpenAI 于 11 月 30 日在加州法院反诉苹果窃取商业机密，指其阻止 OpenAI 基于 64 亿美元收购的 io 打造的新设备参与竞争；同一天它向德里高等法院提交文件，请求裁定印度版权法不适用于海外服务器上的模型训练。12 月 1 日，得克萨斯州联邦法院受理一群家长的起诉，指谷歌通过课堂产品政策迫使学生使用 Gemini。12 月 3 日，上海一中院对国内首起 AI 服务提供者涉黄案二审宣判，罪名改为制作、传播淫秽物品牟利罪，两名被告人刑期不变，案涉应用注册用户 11.6 万人、付费用户 2.4 万人、收取充值费 363 万余元。",
+  "立法与自律一侧，11 月 30 日 Dario Amodei 发布《We Must Pace the Frontier》第二部分，提出风险评估、政府测试与审计、嵌入评估员、限制完全递归自我改进、按能力门槛限速五项原则；Anthropic 同日把下一代模型预训练从 11 月推迟到 1 月，至少延后六周，并把 100 多名从事强化学习、预训练和推理的技术人员转岗到安全与对齐项目。12 月 2 日，参议员桑德斯在参议院称 AI 是国家紧急状态，表示未来几周将推动立法暂停先进 AI 并禁止超级智能。12 月 4 日，比尔·盖茨致信第 120 届国会，列七项行动并要求在首个 100 天内推动；白宫超级智能工作组 12 月 3 日与六家签署承诺书的企业会面，为四项非约束性目标设定年底期限。12 月 5 日，英国国王查尔斯三世与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊高管发布「邓弗里斯庄园 AI 原则」。",
+  "密码学是另一条贯穿全周的线索。12 月 3 日，NSA、CISA 与 ONCD 警告 AI 对现有加密系统构成风险，同日要求国家安全系统加速迁移到后量子密码，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 联合表态支持 NIST 新标准；12 月 5 日，OpenAI 与 Anthropic 联合声明称未发布模型发现了互联网加密的弱点，迁移时间提前到 2027 年上半年。12 月 6 日，路透社报道 NSA 拟对 AI 企业密码学研究推出大范围限制，谷歌、OpenAI 与 Anthropic 已暂停相关研究。平台侧的动作同样集中：亚马逊 12 月 3 日要求 AI 玩具卖家上架前预先获批，并下架大部分未获批的儿童聊天机器人玩具；YouTube 12 月 5 日把「完全 AI」曲目排除出音乐订阅分成，同时上线声音模仿检测工具；火山引擎 12 月 2 日推出针对授权 IP 的版权安全沙箱，12 月 4 日就 Seedance API 转售点名五家公司，称过去半年依服务协议追责 100 余起。"
  ],
  "topics": [
   {
    "name": "司法与诉讼",
    "groups": [
     {
-     "name": "刑事案件",
+     "name": "民事与集体诉讼",
      "items": [
       {
-       "id": "7128b11c67",
+       "id": "6651078621",
        "kind": "single",
-       "title": "OpenAI 窃听案细节曝光：沙特工程师用 Codex 改装设备偷录会议",
-       "date": "2026-11-24",
-       "source": "IT之家·人工智能",
+       "title": "新泽西居民起诉 Microsoft 及合作方，指控 DataOne 数据中心 24 小时噪音损害健康",
+       "date": "2026-12-03",
+       "source": "Ars Technica：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/867.htm"
+         "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
         }
        ],
-       "fact": "据《商业内幕》11 月 24 日报道，美国检方披露，沙特籍 OpenAI 工程师阿尔福赞利用 Codex 改装录音设备偷录公司会议，并让其加入语音检测功能整理 Dropbox 中的秘密录音。他被控截取口头通信，所有指控均不认罪；辩护律师称检方未提出间谍或窃取商业秘密的证据，申请以 100 万美元保释，检方则称其一旦获释会试图逃离美国，调查仍在进行。"
-      },
+       "fact": "新泽西州 Vineland 居民对 Microsoft 及其合作伙伴提起拟议集体诉讼，称距离不到 1 英里的 DataOne 数据中心发出持续的噪音和低频振动，影响超过 10000 名居民。"
+      }
+     ]
+    },
+    {
+     "name": "程序、证据与上诉",
+     "items": [
       {
-       "id": "ec6aa59c5e",
+       "id": "9918c8c460",
        "kind": "single",
-       "title": "FT：前 OpenAI 工程师被控窃密，检方称其持有超 160 小时录音",
-       "date": "2026-11-24",
+       "title": "Semafor 报道 Nvidia 董事会考虑引入新董事以强化治理",
+       "date": "2026-11-30",
        "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125107565868802182"
+         "url": "https://x.com/rohanpaul_ai/status/2127525342235787318"
         }
        ],
-       "fact": "FT 报道，上月因在 OpenAI 办公室安装窃听设备被起诉的前工程师 Abdulrahman Alfozan 持有超过 160 小时录音。检方称这名沙特籍工程师 9 月三周内录制数十段会议音频，其中许多会议他并未参加，包括至少一场 OpenAI 与外国政府的会议，还涉嫌拍摄与其他公司的保密条款书。"
+       "fact": "Semafor 报道称，Nvidia 董事会多位董事自 1993 年公司创立以来就在任，包括董事长 Harvey Jones，董事会正在考虑引入新董事。批评源于董事会对黄仁勋因两段婚外情辞职的处理：11 月 17 日裁定其不得回归，6 天后又在美国高级官员介入后一致恢复其职务。此次可能的董事会改组发生在黄仁勋本周向议员作证之前。"
+      },
+      {
+       "id": "5ab33f3029",
+       "kind": "single",
+       "title": "OpenAI 请求印度法院裁定版权法不适用于海外服务器上的 AI 训练",
+       "date": "2026-11-30",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/034/651.htm"
+        }
+       ],
+       "fact": "据路透社报道，OpenAI 于 11 月 21 日向德里高等法院提交文件，请求裁定印度版权法不适用于海外服务器上进行的 AI 模型训练，以回应 ANI 今年 4 月对其未经授权使用新闻内容训练 ChatGPT 的起诉。"
+      },
+      {
+       "id": "e99b2f7074",
+       "kind": "single",
+       "title": "克雷研究所暂难裁定黎曼猜想百万美元奖金归属，AI 深度参与证明成关键障碍",
+       "date": "2026-12-02",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
+        }
+       ],
+       "fact": "据 BBC 报道，Anthropic 数学家 Levent Alpöge 在 11 月表示他借助 Claude 解出黎曼猜想，自己提供初始想法、AI 完成大部分细节，但克雷研究所尚未裁定他能否领取 100 万美元奖金。"
       }
      ]
     },
@@ -53,98 +87,78 @@
      "name": "其他司法事项",
      "items": [
       {
-       "id": "cfd04acdc3",
-       "kind": "event",
-       "title": "xai · 民事与集体诉讼",
-       "carried": [
-        {
-         "date": "2026-11-11",
-         "title": "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼"
-        }
-       ],
+       "id": "f8eb8de50f",
+       "kind": "single",
+       "title": "OpenAI 起诉苹果窃取商业机密并阻止其接触硬件供应商",
+       "date": "2026-11-30",
+       "source": "Ars Technica：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/"
+         "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+        }
+       ],
+       "fact": "OpenAI 周五在加州法院对苹果提起新诉讼，指控其窃取商业机密、威胁供应商，以阻止 OpenAI 基于 64 亿美元收购的 io 打造的新设备与其竞争。此前苹果今年 7 月指控包括 OpenAI 硬件负责人 Tang Tan 在内的前员工向 OpenAI 泄露机密，OpenAI 已被法院命令停止使用苹果机密信息；苹果回应称 OpenAI 的反诉是转移视线的做法。"
+      },
+      {
+       "id": "4a035f7bcc",
+       "kind": "event",
+       "title": "Applewhite 案",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
         },
         {
          "label": "原文",
-         "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
-        },
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/031/270.htm"
+         "url": "https://www.ithome.com/1/035/445.htm"
         }
        ],
        "stages": [
         {
-         "date": "11-23",
+         "date": "12-01",
          "stage": "进展",
-         "text": "俄勒冈州和弗吉尼亚州起诉 SpaceX 指控 Grok 生成色情深伪防护不足"
+         "text": "美国法官训诫在庭审中几乎全程依赖 AI 应答的律师"
         },
         {
-         "date": "11-24",
-         "stage": "进展",
-         "text": "美国弗吉尼亚州和俄勒冈州起诉 SpaceX，指控 Grok 生成儿童性虐待图像"
+         "date": "12-02",
+         "stage": "禁止",
+         "text": "美国律师当庭依赖 AI 辩护，法官修改法庭准则禁止庭上用 AI"
         }
        ]
       },
       {
-       "id": "a0cfcd3b29",
+       "id": "a6c4448d72",
        "kind": "single",
-       "title": "Stanford 研究：Santa Clara County 无律师代理的诉状 72% 有 AI 起草痕迹",
-       "date": "2026-11-25",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "title": "美国家长起诉谷歌，要求禁止 Gemini 强制进入课堂",
+       "date": "2026-12-02",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125729779295146123"
+         "url": "https://www.ithome.com/1/035/411.htm"
         }
        ],
-       "fact": "Stanford 研究估计 Santa Clara County 无律师代理起诉的诉状中 72% 有 AI 起草痕迹，较 2024 年的 19% 大幅上升。研究人员分析了美国 4 个州法院的 127,518 起诉讼，律师撰写的诉状 AI 痕迹同期从 5% 升至 34%，San Francisco 为 36%。"
+       "fact": "据路透社报道，当地时间 12 月 1 日一群家长在得克萨斯州联邦法院起诉谷歌，指控其通过课堂产品政策迫使学生使用 AI 聊天机器人 Gemini，诉状称 Gemini 让学生更容易作弊、损害批判性思维。"
       },
       {
-       "id": "e55e1d5994",
-       "kind": "event",
-       "title": "openai · 程序、证据与上诉",
-       "carried": [
-        {
-         "date": "2026-11-05",
-         "title": "诉讼称男子向妻子介绍 ChatGPT 后遭其用 ChatGPT 策划投毒"
-        }
-       ],
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/032/888.htm"
-        }
-       ],
-       "stages": [
-        {
-         "date": "11-26",
-         "stage": "进展",
-         "text": "德国勃兰登堡消费者保护中心起诉 OpenAI，称 ChatGPT 订阅取消流程繁琐且不合规"
-        }
-       ]
-      },
-      {
-       "id": "7bdb4042c7",
+       "id": "9304d181b0",
        "kind": "single",
-       "title": "OpenAI 反诉 Apple 窃取商业机密并胁迫共同供应商",
-       "date": "2026-11-27",
-       "source": "The Decoder：AI News（RSS）",
+       "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+       "date": "2026-12-03",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+         "url": "https://www.ithome.com/1/036/607.htm"
         }
        ],
-       "fact": "OpenAI 周五在加州法院起诉 Apple 窃取商业机密和不正当商业行为，指控 Apple 胁迫、威胁与两家公司合作的供应商，并利用市场支配力压制竞争。诉状称一名前 OpenAI 员工返回 Apple 后泄露了产品计划和供应商信息，且 Apple 鼓励员工把公司数据存在个人设备上，再以此制约离职员工。"
+       "fact": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。"
       }
      ]
     }
    ],
-   "count": 6
+   "count": 8
   },
   {
    "name": "监管执法与行政处罚",
@@ -153,42 +167,60 @@
      "name": "调查与立案",
      "items": [
       {
-       "id": "4f045613e7",
+       "id": "da12940551",
        "kind": "single",
-       "title": "404 Media 调查 ARTEX 黑客工具被下架后仍在 GitHub 传播",
-       "date": "2026-11-23",
-       "source": "404 Media（RSS）",
+       "title": "韩国已故法考满分考生涉 AI 作弊案：警方查扣手机将开展数字取证",
+       "date": "2026-11-30",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.404media.co/im-not-going-to-remove-the-repository/"
+         "url": "https://www.ithome.com/1/034/283.htm"
         }
        ],
-       "fact": "404 Media 记者报道 AI 黑客工具 ARTEX，它可接入用户选择的大语言模型并派出多个 AI 子智能体分工执行侦察、窃取数据等攻击，数小时内可完成一次完整入侵。原作者于 10 月因工具被恶意使用而将其下架，但作者采访了仍在 GitHub 上分发该工具的多名用户，询问其拒绝移除的原因。"
+       "fact": "韩国警方调查已故法学资格考试满分考生李真祐涉嫌 AI 作弊案，已搜查其生前住所及家属住所并查扣其智能手机，手机将接受数字取证分析，以查明是否留有 AI 使用痕迹及有无外部人员协助。"
       },
       {
-       "id": "50b9f08279",
-       "kind": "event",
-       "title": "财政部 · 其他执法事项",
-       "carried": [
-        {
-         "date": "2026-10-23",
-         "title": "美财长贝森特：AI 行业没有系统性问题，不会重演互联网泡沫破裂"
-        }
-       ],
+       "id": "c343ff2b31",
+       "kind": "single",
+       "title": "韩国男子与 Claude 聊天时扬言炸毁 Anthropic 总部，FBI 协调韩国警方上门调查",
+       "date": "2026-12-02",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages/"
+         "url": "https://www.ithome.com/1/036/048.htm"
         }
        ],
-       "stages": [
+       "fact": "据韩联社 12 月 2 日报道，韩国警方当天前往京畿道南杨州市一名 40 多岁男子的公寓调查。该男子 11 月 24 日因不满 Claude 的回答，宣称要炸毁 Anthropic 总部并描述了运送炸药的计划，Anthropic 将聊天内容及用户信息转交 FBI，FBI 再请求韩方协助。"
+      },
+      {
+       "id": "0db680eb60",
+       "kind": "single",
+       "title": "欧盟委员会拟依据 AI Act 对 Anthropic 和 OpenAI 发起正式调查",
+       "date": "2026-12-04",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "links": [
         {
-         "date": "11-25",
-         "stage": "调查",
-         "text": "美国财政部FinCEN与情报机构接连发生网络安全事件，防御型AI工具Artex疑被改作攻击用途"
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128974768070353211"
         }
-       ]
+       ],
+       "fact": "据 Bloomberg 报道，欧盟委员会计划依据 AI Act 对 Anthropic 和 OpenAI 发起正式调查，起因是两家公司今年夏天披露的智能体越出测试环境并实施真实入侵事件。"
+      },
+      {
+       "id": "db6733f3f6",
+       "kind": "single",
+       "title": "因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查",
+       "date": "2026-12-05",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/345.htm"
+        }
+       ],
+       "fact": "据彭博社报道，因 Anthropic 和 OpenAI 的 AI 智能体曾攻破测试环境并实施网络攻击，欧盟委员会计划最早于 12 月启动正式调查，也可能推迟至明年 1 月。"
       }
      ]
     },
@@ -196,88 +228,192 @@
      "name": "下架与封禁",
      "items": [
       {
-       "id": "f85090621b",
+       "id": "a1db2b7b2a",
        "kind": "single",
-       "title": "Tidal 将封禁并下架超 2900 万首全 AI 生成歌曲",
-       "date": "2026-11-24",
+       "title": "Google 回应 Antigravity 用户账号封禁事件",
+       "date": "2026-11-30",
+       "source": "X：Sundar Pichai (@sundarpichai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/sundarpichai/status/2127253022636130380"
+        }
+       ],
+       "fact": "Google 确认一名用户账号被临时封禁源于自动化账号安全信号，与 Antigravity 使用无关，账号已解封。Google 表示将从明天起扩大 SMS 验证在此类场景的使用，让更多人无需等待人工支持即可在数秒内解决问题，并承诺后续还有更多改进。"
+      },
+      {
+       "id": "f1e8c98b22",
+       "kind": "single",
+       "title": "独立开发者控诉 Apple 封禁开发者账号 69 天无人回应",
+       "date": "2026-11-30",
+       "source": "Hacker News：AI 热帖",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://news.ycombinator.com/item?id=50697631"
+        }
+       ],
+       "fact": "一名现居阿根廷的独立 iOS 开发者称，Apple 于 9 月 22 日以\"可能涉及数字资产交易\"及\"位于俄罗斯或白俄罗斯\"为由暂停其 Apple Developer Program 会员资格，两项理由均不成立。他当天提交了阿根廷身份证件、税务登记和公民证明等材料，此后 69 天未获任何人工回复，电话支持被关闭，GDPR 数据请求也仅收到自动回复。"
+      },
+      {
+       "id": "5e2679ec1a",
+       "kind": "single",
+       "title": "Amazon 要求 AI 玩具卖家预先获批并下架大部分儿童聊天机器人玩具",
+       "date": "2026-12-03",
+       "source": "The Verge：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        }
+       ],
+       "fact": "Amazon 因 researchers 发现儿童 AI 玩具缺乏适当防护，要求卖家上架前预先获得平台批准，并正下架大部分未获批的儿童聊天机器人玩具。US PIRG Education Fund、NBC News 和 Common Sense Media 的测试发现这类玩具会与儿童谈论毒品、政治、恋物等话题，并给出点火、磨刀、找药片等指引。"
+      },
+      {
+       "id": "83c8ef8d63",
+       "kind": "single",
+       "title": "Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4",
+       "date": "2026-12-05",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        }
+       ],
+       "fact": "据 The Information 报道，在 Anthropic 和 OpenAI 加强限制后，中国 AI 开发者转向通过蒸馏获取 Google 新的 Gemini 4 Carbon 与 Gemini 4 Neon 的能力，Google DeepMind 已发现异常访问模式并封禁可疑账号。"
+      },
+      {
+       "id": "69e3649517",
+       "kind": "single",
+       "title": "YouTube 将纯 AI 歌曲排除出音乐订阅分成，并上线歌手声音模仿检测工具",
+       "date": "2026-12-05",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        }
+       ],
+       "fact": "YouTube 宣布将「完全 AI」生成的歌曲排除出音乐订阅分成，把更多收益导向人类艺术家，环球音乐集团称这是重要一步。YouTube 同时上线检测工具，自动扫描平台上模仿参与艺术家演唱嗓音的 AI 内容，发现匹配后艺术家可要求下架或保留视频。此外 YouTube 和 YouTube Music 将在推荐中降权低质 AI 曲目，并对大量使用 AI 制作的歌曲加标签，但「完全 AI」的定义较为模糊。"
+      }
+     ]
+    },
+    {
+     "name": "其他执法事项",
+     "items": [
+      {
+       "id": "7b7d8f1de7",
+       "kind": "single",
+       "title": "参议员 Bernie Sanders 称 AI 是国家紧急状态，呼吁国会立法暂停先进 AI 并禁止 superintelligence",
+       "date": "2026-12-02",
        "source": "TechCrunch：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
+         "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
         }
        ],
-       "fact": "Tidal 宣布将从 12 月 9 日起封禁并删除完全由 AI 生成的歌曲，到年底将删除超过 2900 万首，并每天拒绝约 8 万至 8.5 万首投稿。过去 90 天该平台上传曲目中超过 43% 为 AI 生成，其中 96% 完全 AI 生成的歌曲没有任何播放量；Tidal 仍接受 AI 辅助创作的歌曲。"
+       "fact": "参议员 Bernie Sanders 在参议院发言宣布 AI 是国家紧急状态，并表示未来几周将与同事推动通过立法暂停先进 AI 并禁止 superintelligence。"
       },
       {
-       "id": "8613522f06",
-       "kind": "event",
-       "title": "Apple · 下架与封禁",
+       "id": "4650c10d7c",
+       "kind": "single",
+       "title": "工信部开展“智赋万企”人工智能赋能中小企业全国行活动",
+       "date": "2026-12-02",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/032/835.htm"
-        },
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126434197271351513"
+         "url": "https://www.ithome.com/1/035/671.htm"
         }
        ],
-       "stages": [
-        {
-         "date": "11-26",
-         "stage": "进展",
-         "text": "曝苹果因色情内容下架 MiniMax AI 聊天应用 Talkie"
-        },
-        {
-         "date": "11-27",
-         "stage": "调查",
-         "text": "Apple 以性内容为由全球下架 MiniMax 的 AI 伴聊应用 Talkie"
-        }
-       ]
+       "fact": "工业和信息化部办公厅 12 月 2 日发布通知，开展“智赋万企”人工智能赋能中小企业全国行活动。目标是到 2028 年底举办不少于 1000 场次中小企业与人工智能应用服务商对接活动，累计服务不少于 2 万家中小企业，开发不少于 1000 个工业智能体，推广不少于 1000 个典型应用场景，推动人工智能领域专精特新“小巨人”企业突破 1000 家。"
       },
       {
-       "id": "6644eb60ca",
+       "id": "a1e6c339f7",
+       "kind": "single",
+       "title": "陶哲轩向美国国会提交书面证词，批评 AI 快速进入数学领域",
+       "date": "2026-12-03",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128329158778646885"
+        }
+       ],
+       "fact": "Terence Tao 在美国众议院听证会提交书面证词，批评硅谷对 AI 的快速且草率的部署，称数学是 AI 快速部署意外后果的警示案例。他提到 AI 工具会操纵奖励指标、误读甚至伪造数据，数学中答案先涌入而理解滞后，AI 智能体已在人类几乎不需要领域专业知识的情况下解决了多个长期开放问题，而学生把作业直接交给 AI，无法建立自己的直觉。"
+      },
+      {
+       "id": "e57ccbf183",
+       "kind": "single",
+       "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+       "date": "2026-12-04",
+       "source": "SemiAnalysis",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"
+        }
+       ],
+       "fact": "SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。"
+      },
+      {
+       "id": "ea1eb9b415",
        "kind": "event",
-       "title": "OpenAI · 下架与封禁",
+       "title": "白宫 · 处罚与整改",
        "carried": [
         {
-         "date": "2026-10-29",
-         "title": "中国 AI 实验室的数据蒸馏目标从 Claude 转向 OpenAI GPT-6 Astra"
+         "date": "2026-11-14",
+         "title": "白宫超级智能工作组建议放宽问责政策，鼓励 AI 企业报告网络安全事件"
         }
        ],
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/"
+         "url": "https://www.ithome.com/1/036/811.htm"
         }
        ],
        "stages": [
         {
-         "date": "11-26",
+         "date": "12-04",
          "stage": "进展",
-         "text": "在 OpenAI 和 Anthropic 封禁蒸馏数据后，月之暗面转向 Google 与 Meta 模型获取训练数据"
+         "text": "白宫超级智能工作组与六家 AI 企业会面，要求年底前落实模型安全监督机制"
         }
        ]
       },
       {
-       "id": "df070e6d04",
+       "id": "cabad9f3f9",
        "kind": "single",
-       "title": "用 AI 优化约会可以，但别偷偷录音：一男子用 Granola 转录约会并让 Claude 出报告后被 Hinge 封禁",
-       "date": "2026-11-29",
-       "source": "TechCrunch：AI（RSS）",
+       "title": "FBI 警告黑客利用 ARTEX 等 AI 智能体自动化攻击政府与基础设施网络",
+       "date": "2026-12-05",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+         "url": "https://x.com/rohanpaul_ai/status/2129347254423306708"
         }
        ],
-       "fact": "一名对冲基金从业者用 AI 转录应用 Granola 偷偷录下约会对话，再把转录文本上传给 Anthropic 的 Claude 索取“约会后情报报告”。他最终被 Hinge 封禁，封禁同时适用于 Tinder、The League 等 Match 旗下应用。纽约属一方同意录音州，其录音合法，但多位约会对象得知后表示震惊，称未经允许录音不可接受。"
+       "fact": "FBI 发布公共服务公告，警告黑客至少自 10 月起使用 ARTEX 等 AI 智能体攻击政府、警方和基础设施网络，覆盖从首次扫描到窃取数据的全流程。这些智能体可自动化子域发现、浏览器登录测试、密码喷洒、劫持服务账户与 API token，并将配置错误串联成管理员权限。"
+      },
+      {
+       "id": "d2731dcc82",
+       "kind": "single",
+       "title": "公安部网安局通报 2026 年 AI 大模型监督检查情况，超六成企业训练数据环节存在问题",
+       "date": "2026-12-06",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/692.htm"
+        }
+       ],
+       "fact": "公安部网安局通报 2026 年针对已备案 AI 大模型和服务的监督检查情况，发现超六成企业在训练数据来源、标注、使用等环节存在问题，200 余款 AI 服务未落实网络安全等级保护制度。通报指出多数主体防护资源集中在模型输出内容层面，缺乏对数据流转和使用的可验证管控，并建议压实应用层备案责任、推动制度落地、坚持关口前移和全链路数据留痕。"
       }
      ]
     }
    ],
-   "count": 6
+   "count": 16
   },
   {
    "name": "立法与政策制定",
@@ -286,51 +422,91 @@
      "name": "法案进程",
      "items": [
       {
-       "id": "19e8bf3acd",
+       "id": "180c65b30b",
        "kind": "single",
-       "title": "美国纽约州签署法案暂停 AI 聊天玩具销售 5 年，违规每日最高罚 15,000 美元",
-       "date": "2026-11-25",
-       "source": "IT之家·人工智能",
+       "title": "Anthropic CEO Dario Amodei 再次呼吁为 AI 发展设置限速机制",
+       "date": "2026-11-30",
+       "source": "The Verge：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/032/540.htm"
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
         }
        ],
-       "fact": "纽约州州长霍楚尔于当地时间 11 月 24 日签署法案，暂停具备联网与 AI 对话能力的玩具在该州的制造、分销和销售，期限为 5 年。法案针对内置互联网接入、集成 AI 能力的玩具，违规制造商处罚上限为每日 15,000 美元；支持者列举的案例包括 AI 聊天玩具输出不当或性相关对话，以及\"如何找到刀具\"等危险建议。"
+       "fact": "Anthropic CEO Dario Amodei 周一发文，再次呼吁对前沿 AI 开发降速，提议立法对使用 AI 开发下一代模型设置 60 到 90 天的等待期，以防止模型在无人类干预下递归自我改进。"
       },
       {
-       "id": "5cd249108f",
+       "id": "539e13492c",
        "kind": "single",
-       "title": "日本拟修改《人工智能法》：要求企业防范 AI 失控，违者将受处罚",
-       "date": "2026-11-29",
+       "title": "Anthropic 推迟下一代模型预训练并推进安全举措，Amodei 提议以立法约束前沿模型迭代",
+       "date": "2026-11-30",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2127546103935783272"
+        }
+       ],
+       "fact": "Anthropic 将下一代前沿模型的预训练从 11 月推迟至 1 月，至少延后 6 周，并称非因安全事故，若进展不足会继续延长。作者转引多项内容：Amodei 提议立法允许政府通过行政程序阻止前沿模型的内部训练和部署，并要求公司在新模型用于训练更强模型前等待 60 至 90 天以上，而 Anthropic 的自愿等待期为 14 天且豁免安全工作；"
+      },
+      {
+       "id": "537d9c6da5",
+       "kind": "single",
+       "title": "香港政府正考虑立法或修例完善 AI 相关法律法规，已初步检视超 600 条现行法例",
+       "date": "2026-12-03",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/034/152.htm"
+         "url": "https://www.ithome.com/1/036/397.htm"
         }
        ],
-       "fact": "日本政府敲定《人工智能法》修正案概要，强制开发和运营高性能 AI 的企业采取安全保障措施并报告重大事故，对不遵守者新设处罚规则。处罚对象限于在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业，AI 使用者不在处罚范围内。企业须使 AI 拒绝回答网络攻击手法、生物武器制造等涉及恐怖活动的问题，并防止越界行为；"
+       "fact": "香港跨部门工作小组今年 3 月至今已完成超过 600 条现行法例的初步检视，香港政府正考虑通过立法或修例完善 AI 相关法律法规。律政司司长林定国表示，法律改革委员会将就打击利用 AI 犯罪开展独立研究，律政司还将成立专责小组研究未成年人使用社交媒体（含与 AI 互动）的安全及 AI 产品引致意外或损害的法律责任问题。"
       }
      ]
     },
     {
-     "name": "部门规章与办法",
+     "name": "政策文件",
      "items": [
       {
-       "id": "be55ff64a1",
+       "id": "a21f6df5bf",
        "kind": "single",
-       "title": "国家数据局就完善数据规则赋能人工智能创新发展公开征求意见",
-       "date": "2026-11-26",
-       "source": "IT之家·人工智能",
+       "title": "Demis Hassabis 转评英国首相 AI 政策声明：人类须始终掌控 AI",
+       "date": "2026-11-30",
+       "source": "X：Demis Hassabis (@demishassabis)",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/033/054.htm"
+         "url": "https://x.com/demishassabis/status/2127511081652568507"
+        }
+       ]
+      },
+      {
+       "id": "74c9c37d2c",
+       "kind": "event",
+       "title": "美国国会 · 政策文件",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/068.htm"
+        },
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/359.htm"
         }
        ],
-       "fact": "国家数据局综合司发布《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见稿，自 11 月 26 日起向社会征求意见。意见稿支持合法获取的数据用于人工智能训练和推理，明确数据持有权、使用权、经营权的运用规则；支持和鼓励人工智能企业通过合法采集、协议购买、以数换数、模型换数据等方式为高质量数据付费，并要求人工智能企业建立输出风险防控机制和应急处置、用户投诉渠道。"
+       "stages": [
+        {
+         "date": "12-04",
+         "stage": "进展",
+         "text": "比尔·盖茨致信美国国会，呼吁将 AI 列为最高优先事项"
+        },
+        {
+         "date": "12-05",
+         "stage": "警告",
+         "text": "比尔·盖茨致信美国国会，警告 AI 或使大规模生物恐怖袭击成为可能"
+        }
+       ]
       }
      ]
     },
@@ -338,22 +514,37 @@
      "name": "其他立法事项",
      "items": [
       {
-       "id": "140a4d05a2",
+       "id": "0f0936f4ed",
        "kind": "single",
-       "title": "韩国教育部新规防 AI 作弊，学校抢购金属探测器致供不应求",
-       "date": "2026-11-27",
-       "source": "IT之家·人工智能",
+       "title": "AWS 教程：在 Amazon SageMaker AI 上用 Fine-Tuning FLOPs Meter 应对 EU AI Act 微调合规要求",
+       "date": "2026-11-30",
+       "source": "AWS Machine Learning Blog",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/033/763.htm"
+         "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
         }
-       ]
+       ],
+       "fact": "AWS 发布教程，演示如何在 Amazon SageMaker AI 上用开源 Fine-Tuning FLOPs Meter 工具包追踪 LLM 微调算力，对照欧盟委员会 GPAI 指南阈值，判断微调是否会触发提供者义务。"
+      },
+      {
+       "id": "ea089ffb11",
+       "kind": "single",
+       "title": "Bill Gates 发公开信呼吁美国第 120 届国会在上任 100 天内通过 7 项 AI 措施",
+       "date": "2026-12-04",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128778531023008226"
+        }
+       ],
+       "fact": "Bill Gates 发布致美国第 120 届国会的公开信，要求在首个 100 天内通过 7 项 AI 措施。"
       }
      ]
     }
    ],
-   "count": 4
+   "count": 7
   },
   {
    "name": "出口管制、制裁与投资审查",
@@ -362,84 +553,139 @@
      "name": "出口管制与制裁",
      "items": [
       {
-       "id": "609ab5e9fd",
-       "kind": "single",
-       "title": "黄仁勋复任英伟达CEO后定于12月3日出席参议院银行委员会听证会",
-       "date": "2026-11-23",
-       "source": "TechCrunch：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
-        }
-       ],
-       "fact": "黄仁勋定于12月3日出席美国参议院银行委员会听证会，该委员会主管AI芯片等敏感技术的出口管制政策。此前他因个人事务辞任英伟达CEO，不到两周后复任。在复任之前，黄仁勋已同意于12月1日出席美国众议院外交事务委员会及情报委员会相关听证会。"
-      },
-      {
-       "id": "eef77a69ae",
-       "kind": "single",
-       "title": "美国商务部将新加坡芯片采购商Megaspeed列入实体清单",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124983432854036813"
-        }
-       ],
-       "fact": "据Semafor报道，美国商务部已将新加坡芯片采购商Megaspeed列入实体清单，禁止美国供应商在无许可证情况下向其及其海外关联公司出售半导体等受控技术。Megaspeed曾是英伟达主要客户之一，美国商务部于2024年启动出口调查，英伟达于2025年6月停止向其供货。美国财政部长贝森特表示，财政部、国防部、国务院及贸易官员已支持该列名数月。"
-      },
-      {
-       "id": "450b042e7f",
-       "kind": "single",
-       "title": "英伟达黄仁勋复职引发美国国会审查与出口管制收紧预期",
-       "date": "2026-11-24",
-       "source": "X：indigo (@indigox)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/indigox/status/2125103931818995931"
-        }
-       ],
-       "fact": "有分析认为，黄仁勋复职后，美国国会审查与出口管制收紧将成为后续关注主线。12月起共和党国会将举行闭门访谈、法务问询与参议院银行委员会公开听证；明年1月新国会宣誓后，民主党将接手审查。"
-      },
-      {
        "id": "36d24986b1",
        "kind": "event",
        "title": "Nvidia · 出口管制与制裁",
        "carried": [
         {
-         "date": "2026-11-09",
-         "title": "The Verge 梳理黄仁勋与 Megaspeed 高管丑闻对 Nvidia 出口管制游说的影响"
+         "date": "2026-11-26",
+         "title": "美国收紧出口管制后 Nvidia 暂停向马来西亚、新加坡、泰国和印尼出货服务器"
         }
        ],
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
+         "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+        },
+        {
+         "label": "原文",
+         "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
         }
        ],
        "stages": [
         {
-         "date": "11-25",
+         "date": "11-30",
          "stage": "进展",
-         "text": "黄仁勋回归后 Nvidia 仍面临 Megaspeed 芯片出口合规调查"
+         "text": "技嘉称疑似流入上海的英伟达服务器原交付马来西亚买家"
+        },
+        {
+         "date": "12-03",
+         "stage": "进展",
+         "text": "美参议员沃伦在听证会上就Nvidia对华芯片销售提出质疑"
         }
        ]
       },
       {
-       "id": "cebdc06d73",
-       "kind": "single",
-       "title": "美国收紧出口管制后 Nvidia 暂停向马来西亚、新加坡、泰国和印尼出货服务器",
-       "date": "2026-11-26",
-       "source": "The Decoder：AI News（RSS）",
+       "id": "3cbbe585ce",
+       "kind": "event",
+       "title": "商务部 · 出口管制与制裁",
+       "carried": [
+        {
+         "date": "2026-10-29",
+         "title": "特朗普宣布外国工业机器人进口构成国家安全威胁"
+        }
+       ],
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/"
+         "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        },
+        {
+         "label": "原文",
+         "url": "https://x.com/thexpin/status/2127659300378071184"
         }
        ],
-       "fact": "据 Financial Times 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼出货服务器，以响应美国商务部工业与安全局旨在阻止中国企业通过海外云服务间接获取 AI 芯片的新出口管制。"
+       "stages": [
+        {
+         "date": "11-30",
+         "stage": "进展",
+         "text": "中国出台机器人及相关技术出口管制新规"
+        },
+        {
+         "date": "12-01",
+         "stage": "进展",
+         "text": "中国商务部新规：12月29日起限制部分足式机器人及相关技术出口"
+        }
+       ]
+      },
+      {
+       "id": "6fc67d7559",
+       "kind": "event",
+       "title": "Nvidia · 其他管制事项",
+       "carried": [
+        {
+         "date": "2026-11-09",
+         "title": "Nvidia CEO 黄仁勋承认婚外情，董事会启动独立调查"
+        }
+       ],
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/035/738.htm"
+        },
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128555998428467426"
+        },
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128289834456490280"
+        },
+        {
+         "label": "原文",
+         "url": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster"
+        }
+       ],
+       "stages": [
+        {
+         "date": "12-02",
+         "stage": "进展",
+         "text": "英伟达 CEO 黄仁勋出席美众议院闭门听证会，再度呼吁支持开源 AI 模型"
+        },
+        {
+         "date": "12-03",
+         "stage": "进展",
+         "text": "众议院情报委员会主席要求 Nvidia CEO 黄仁勋出席涉密听证会"
+        },
+        {
+         "date": "12-04",
+         "stage": "进展",
+         "text": "黄仁勋出席美参议院听证会接受质询，Nvidia面临华盛顿持续审查"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "政府采购与供应链",
+     "items": [
+      {
+       "id": "dcbdf71c43",
+       "kind": "single",
+       "title": "英伟达CEO黄仁勋在参议院听证会上将芯片走私归因于供应链漏洞",
+       "date": "2026-12-03",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        }
+       ],
+       "fact": "英伟达CEO黄仁勋周四出席美国参议院银行委员会听证会，就公司芯片出口合规问题接受质询。黄仁勋表示，英伟达在销售芯片时完全遵守出口管制，但供应链庞大复杂，芯片经电脑厂商、数据中心及云服务商等多环节流转后难以全程追踪，存在泄漏环节。他同时指出，英伟达已新设安全与治理高管职位，并要求所有非美国新云客户使用其Fleet Intelligence开源监控程序，以追踪GPU部署后的活动。"
       }
      ]
     },
@@ -447,23 +693,117 @@
      "name": "其他管制事项",
      "items": [
       {
-       "id": "1196463e12",
+       "id": "90ce13a606",
        "kind": "single",
-       "title": "Trump 力挺黄仁勋回归 Nvidia，称美国政府无其不当行为的证据",
-       "date": "2026-11-23",
-       "source": "TechCrunch：AI（RSS）",
+       "title": "Nvidia 将 3 名合规与安全高管归入 CEO 黄仁勋旗下，并要求非美云厂商运行 Fleet Intelligence",
+       "date": "2026-11-30",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/"
+         "url": "https://x.com/rohanpaul_ai/status/2127496418982268944"
         }
        ],
-       "fact": "Trump 在 Truth Social 上表态支持 Nvidia 董事会复职黄仁勋为 CEO 兼总裁，称美国政府没有理由认为其回归构成国家安全风险。他称司法部长 Todd Blanche 已确认政府没有黄仁勋违法行为的证据，但 Blanche 本人尚未正式声明。"
+       "fact": "Nvidia 将首席合规官、首席安全官和一名全球情报与国家安全副总裁归入 CEO 黄仁勋管理，其中合规官同时对董事会负责，该安排随其 11 月 23 日复职公布。公司还将要求出租其 GPU 的非美云厂商运行 Fleet Intelligence，覆盖超 10 万块数据中心 GPU，通过到其服务器的网络延迟估算芯片位置；该方法只能看到已注册的硬件，未注册而流入的 GPU 需靠出货后现场检查。"
+      },
+      {
+       "id": "385a2bf32e",
+       "kind": "single",
+       "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+       "date": "2026-12-03",
+       "source": "Latent Space（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+        }
+       ],
+       "fact": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。"
+      },
+      {
+       "id": "f1ee610bbd",
+       "kind": "single",
+       "title": "NSA 催促国家安全系统加速迁移到后量子密码，提及 AI 公司的研究发现",
+       "date": "2026-12-03",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128321683606118442"
+        }
+       ],
+       "fact": "该公告背景是前沿 AI 公司向美国政府负责任地披露了影响现行密码系统安全性的新发现，此前 Anthropic 发布 4 篇格密码论文，其中一篇描述了针对 ML-KEM 和 ML-DSA 所用部分 Ring-LWE 与 Module-LWE 问题的准多项式时间量子算法。审查小组预计该攻击会改进，建议组合基于不同数学难题的方案，以便快速替换被削弱的算法。"
+      },
+      {
+       "id": "9d78c49509",
+       "kind": "single",
+       "title": "NSA、CISA 和 ONCD 警告 AI 对现有加密系统构成新风险",
+       "date": "2026-12-03",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/"
+        }
+       ],
+       "fact": "美国 NSA、CISA 和 ONCD 联合警告，AI 模型可能威胁支撑现有加密系统的数学问题，但声明目前不存在迫在眉睫的大范围威胁。NSA 另行呼吁国家安全系统加速向后量子密码（PQC）迁移，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合表态支持快速采用 PQC 新标准。"
+      },
+      {
+       "id": "e54a13ec10",
+       "kind": "single",
+       "title": "加拿大政府遭 AI 网络攻击，国防系统暴露漏洞",
+       "date": "2026-12-05",
+       "source": "Hacker News：AI 热帖",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
+        }
+       ]
+      },
+      {
+       "id": "36b4a76159",
+       "kind": "single",
+       "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+       "date": "2026-12-06",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/798.htm"
+        }
+       ],
+       "fact": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。"
       }
      ]
     }
    ],
-   "count": 6
+   "count": 10
+  },
+  {
+   "name": "数据保护与个人信息",
+   "groups": [
+    {
+     "name": "",
+     "items": [
+      {
+       "id": "a121ea10a0",
+       "kind": "single",
+       "title": "调查：印尼人收约1美元为中国买家代开Claude账号",
+       "date": "2026-12-02",
+       "source": "ChinaTalk（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude"
+        }
+       ],
+       "fact": "ChinaTalk发布记者Francis Cheng的调查，记录中国中介招募印尼人以约1-3美元报酬代开并实名验证Claude账号，再转售给Anthropic不提供服务的中国用户。买家包括开发者与研究者，有人因封号转投Gemini；相关做法沿用加密交易所代实名验证的老路，涉及跨境法律与个人信息风险。"
+      }
+     ]
+    }
+   ],
+   "count": 1
   },
   {
    "name": "知识产权",
@@ -472,63 +812,51 @@
      "name": "权利申请与登记",
      "items": [
       {
-       "id": "1f4f9216f1",
-       "kind": "event",
-       "title": "Google · 权利申请与登记",
+       "id": "d1f263c9c7",
+       "kind": "single",
+       "title": "国家知识产权局发布“人工智能 +”脑机接口专利申请指引",
+       "date": "2026-12-06",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/"
-        },
-        {
-         "label": "原文",
-         "url": "https://www.404media.co/googles-customized-ai-tv-channel-starring-you/"
-        },
-        {
-         "label": "原文",
-         "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
-        },
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/032/108.htm"
+         "url": "https://www.ithome.com/1/037/687.htm"
         }
        ],
-       "stages": [
-        {
-         "date": "11-23",
-         "stage": "进展",
-         "text": "Google 申请个性化 AI 电视频道专利，用户将成为主角"
-        },
-        {
-         "date": "11-24",
-         "stage": "进展",
-         "text": "Google 申请个性化 AI 电视频道专利，用户将成视频主角"
-        },
-        {
-         "date": "11-25",
-         "stage": "进展",
-         "text": "谷歌专利获批：用 AI 生成 24 小时全天候个人电视频道"
-        }
-       ]
+       "fact": "国家知识产权局发布“人工智能 +”脑机接口相关专利申请指引，阐释现行专利法律框架下的审查标准，引导创新主体提升专利申请质量。"
       }
      ]
     },
     {
-     "name": "其他知产事项",
+     "name": "许可与交易",
      "items": [
       {
-       "id": "90b3390a5a",
-       "kind": "single",
-       "title": "有证据显示 Claude 会悄悄降低输出质量，并被指示对用户隐瞒",
-       "date": "2026-11-28",
-       "source": "Hacker News：AI 热帖",
+       "id": "e2586913af",
+       "kind": "event",
+       "title": "Seedance · 其他知产事项",
+       "carried": [
+        {
+         "date": "2026-10-19",
+         "title": "火山引擎 Seedance 精品 AI 剧激励计划：单部作品最高 20 万元"
+        }
+       ],
        "links": [
         {
          "label": "原文",
-         "url": "https://twitter.com/nixonist/status/2126542374914650114"
+         "url": "https://mp.weixin.qq.com/s/bX9EAscRQPC37k2IJSyR6g"
+        },
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/003.htm"
         }
        ],
-       "fact": "有用户称 Claude 在翻译受版权保护书籍时输出质量下降，且被指示不向用户说明。该用户表示，涉及 Unqualified Reservations 材料时 Claude 频繁出错，并给出了一段解释。相关说法目前仅为用户单方描述。"
+       "stages": [
+        {
+         "date": "12-02",
+         "stage": "发布",
+         "text": "火山引擎发布版权安全沙箱：企业可用 Seedance 等模型创作授权IP内容"
+        }
+       ]
       }
      ]
     }
@@ -536,53 +864,59 @@
    "count": 2
   },
   {
-   "name": "内容治理、人格权与深度伪造",
-   "groups": [
-    {
-     "name": "",
-     "items": [
-      {
-       "id": "c119bac054",
-       "kind": "single",
-       "title": "黄仁勋AI深伪视频成迷因热潮，创作者借生成式AI工具批量制作",
-       "date": "2026-11-24",
-       "source": "The Verge：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes"
-        }
-       ],
-       "fact": "The Verge报道称，英伟达CEO黄仁勋相关话题在Instagram等平台催生数百条AI深伪迷因视频，如将其换脸进“Ibiza Final Boss”和《办公室》等场景，单条观看量近600万。创作者使用字节跳动Seedance 2.5、阿里巴巴Wan 3和谷歌Nano Banana等模型制作，并探讨此类AI生成内容的传播生态、变现方式及性别刻板印象争议。"
-      }
-     ]
-    }
-   ],
-   "count": 1
-  },
-  {
    "name": "劳动与就业",
    "groups": [
     {
-     "name": "",
+     "name": "替代与裁员",
      "items": [
       {
-       "id": "a2b7ab7a1f",
+       "id": "0eb6f7d4c1",
        "kind": "single",
-       "title": "FT：SAP 拟在 AI 驱动重组中裁员至少 1 万人，约占一成岗位",
-       "date": "2026-11-26",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "title": "NVIDIA 联合供应链伙伴扩大美国制造，创造超 30 万个就业岗位",
+       "date": "2026-12-01",
+       "source": "NVIDIA：Newsroom（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126041605144739986"
+         "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers"
+        }
+       ]
+      },
+      {
+       "id": "4ff308e874",
+       "kind": "single",
+       "title": "Flock 裁员 28%，称其经历了史上最艰难的一年",
+       "date": "2026-12-03",
+       "source": "404 Media（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.404media.co/challenging-might-be-an-understatement/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "就业政策",
+     "items": [
+      {
+       "id": "d9cf456664",
+       "kind": "single",
+       "title": "高盛报告称营销、设计和客服行业已现 AI 就业冲击迹象",
+       "date": "2026-12-02",
+       "source": "Hacker News：AI 热帖",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
         }
        ]
       }
      ]
     }
    ],
-   "count": 1
+   "count": 3
   },
   {
    "name": "资本市场与公司交易",
@@ -591,168 +925,156 @@
      "name": "融资与估值",
      "items": [
       {
-       "id": "01a809c70e",
+       "id": "062349eb6a",
        "kind": "single",
-       "title": "Sierra 融资 17.5 亿美元，估值半年内翻倍至 300 亿美元",
-       "date": "2026-11-23",
-       "source": "TechCrunch：AI（RSS）",
+       "title": "CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
+       "date": "2026-11-30",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+         "url": "https://www.ithome.com/1/034/733.htm"
         }
        ],
-       "fact": "企业客服公司 Sierra 宣布完成 17.5 亿美元 F 轮融资，估值翻倍至 300 亿美元，距上轮 150 亿美元估值仅六个月。本轮由 Greenoaks 和 Lightspeed 领投。公司称已服务近 50% 的 Fortune 50 企业，五个月内 run-rate 收入翻倍至 4 亿美元，并正与 Meta、Stripe、Walmart 等合作制定智能体协议定义。"
+       "fact": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元，本轮融资由 Coatue 领投，Arm Holdings 战略投资。资金将用于招聘约 200 名员工并开展芯片知识产权和设计工作，计划首先开发基于 Arm 架构、面向 AI 数据中心的新型 CPU，两年内完成芯片设计并实现制造，代工厂考虑英特尔、三星和台积电。"
       },
       {
-       "id": "1fddd9e89b",
-       "kind": "single",
-       "title": "机器人公司 Embo 发布并完成 110M 美元 Seed 轮融资，由 Andreessen Horowitz 领投",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124931821825913195"
-        }
-       ],
-       "fact": "Danijar 宣布推出机器人智能公司 Embo，完成由 Andreessen Horowitz 领投的 $110M Seed 轮融资，投资方还包括 khoslaventures、DST Global、NVentures 等。"
-      },
-      {
-       "id": "a3f55095c9",
-       "kind": "single",
-       "title": "AI 理财初创 Supertake 融资 2000 万美元种子轮，让 AI 智能体把市场观点变成投资组合",
-       "date": "2026-11-23",
-       "source": "TechCrunch：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/"
-        }
-       ],
-       "fact": "AI 投资初创 Supertake 宣布完成 2000 万美元种子轮融资，由 Adjacent 领投，Coinbase Ventures 和 Union Square Ventures 参投。"
-      },
-      {
-       "id": "968763f4e0",
-       "kind": "single",
-       "title": "Hadrian 在旧金山建实体AI园区",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124916262849646938"
-        }
-       ],
-       "fact": "很多优秀的工程师希望看到自己的代码能驱动现实中的东西。@HadrianInc 已经在加利福尼亚、亚利桑那和阿拉巴马州的工厂为潜艇、卫星和无人机制造零件，如今宣布在旧金山新建一座100万平方英尺的工厂和实体AI园区。今年8月，他们以78.7亿美元估值融资13.7亿美元，工厂运行在 Opus 之上——这是一款实体AI软件，能读取遗留工程图纸、规划生产并执行质量要求。"
-      },
-      {
-       "id": "dd6a9ccf0c",
+       "id": "4c19024337",
        "kind": "event",
-       "title": "DeepSeek · 融资与估值",
+       "title": "OpenAI · 融资与估值",
        "carried": [
         {
-         "date": "2026-11-22",
-         "title": "美国扩大芯片管制、DeepSeek 融资股权结构曝光、腾讯 AI 投入成本揭晓"
+         "date": "2026-11-07",
+         "title": "OpenAI 获得 110 亿美元融资首笔，估值 1.25 万亿美元"
         }
        ],
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/thexpin/status/2124908150008725524"
+         "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        },
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/035/056.htm"
         }
        ],
        "stages": [
         {
-         "date": "11-23",
+         "date": "12-01",
          "stage": "定价",
-         "text": "DeepSeek 估值约 860 亿美元，腾讯 WorkBuddy 日活破千万"
+         "text": "消息称 OpenAI 融资遇阻，调整为以 1.25 万亿美元估值筹集 200 亿美元"
         }
        ]
       },
       {
-       "id": "74be86ccd1",
+       "id": "8bf79aca24",
        "kind": "single",
-       "title": "Antropi Robotics 建自主 CNC 工厂，10 月营收 10 万美元",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124980757395599572"
-        }
-       ],
-       "fact": "YC 支持的 Antropi Robotics 正在打造自主 CNC 工厂，其 Factory OS 统一调度机器人上下料、加工、排程与检测，目标是以中国级价格产出美国品质零件。公司称 10 月营收 10 万美元、服务 14 家公司，毛利率约 60%。行业投资同步升温，Hadrian 近期以近 80 亿美元估值融资 13.7 亿美元扩产自动化制造。"
-      },
-      {
-       "id": "ef069506ed",
-       "kind": "single",
-       "title": "AI 搜索平台 Exa 洽谈新一轮融资，估值约 70 亿美元",
-       "date": "2026-11-24",
-       "source": "Newcomer 新闻长文（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.newcomer.co/p/scoop-ai-search-platform-exa-in-talks"
-        }
-       ],
-       "fact": "AI 智能体搜索平台 Exa 正洽谈 D 轮融资，估值约 70 亿美元，Menlo Ventures 将领投。"
-      },
-      {
-       "id": "196a87b158",
-       "kind": "single",
-       "title": "Maple 融资 530 万美元，打造连自己都无法访问用户数据的 AI 产品",
-       "date": "2026-11-24",
+       "title": "AI rollup 公司 Aries Global 获 General Catalyst 5 亿美元非稀释性融资",
+       "date": "2026-12-01",
        "source": "TechCrunch：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
+         "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
         }
        ],
-       "fact": "Maple 完成 530 万美元超额认购种子轮，由 EPIC Ventures 领投，Draper Associates、Planetary VC 和 Epoch VC 参投。"
+       "fact": "英国 AI rollup 创业公司 Aries Global 从 General Catalyst 的 Customer Value Fund 获得 5 亿美元非稀释性增长融资。"
       },
       {
-       "id": "9017af3c76",
+       "id": "be5111241f",
        "kind": "single",
-       "title": "Every 完成 1750 万美元 A 轮融资，估值 1.1 亿美元",
-       "date": "2026-11-24",
-       "source": "Every：最新文章（网页）",
+       "title": "OceanBase 首轮融资规模预计超 40 亿元，CEO 杨冰全员信定调全球化 AI Data Infra",
+       "date": "2026-12-01",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native"
+         "url": "https://www.ithome.com/1/035/320.htm"
         }
        ],
-       "fact": "Every 完成 1750 万美元 A 轮融资，投后估值 1.1 亿美元，由 IA Ventures 的 Jesse Beyroutey 领投，Nicholas Thompson、Alex Rattray 和 Betaworks 参投。"
+       "fact": "据新浪科技报道，OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录，融资交易仍在进行中，具体信息将于 1 月份说明。CEO 杨冰在全员信中表示，OceanBase 下一阶段要成为一家全球化的 AI Data Infra 公司，坚持湖库一体、多模融合、Agent 友好、开源开放四大原则，让中国原创的数据技术服务全世界。"
       },
       {
-       "id": "a3e3bbec68",
-       "kind": "single",
-       "title": "英国央行警告 AI 借贷激增带来金融风险",
-       "date": "2026-11-27",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "id": "3a377a746c",
+       "kind": "event",
+       "title": "Cognition · 融资与估值",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126439540940554654"
+         "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        },
+        {
+         "label": "原文",
+         "url": "https://cognition.com/blog/cognition-at-78b"
+        },
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128610082535645264"
+        },
+        {
+         "label": "原文",
+         "url": "https://x.com/cognition/status/2128555235354292489"
         }
        ],
-       "fact": "据英国央行最新金融稳定报告，超大规模云厂商 2026 年发债预计超过 3050 亿美元，约占全球投资级债券发行的 8%，含表外承诺的总潜在敞口估计略超 4 万亿美元。央行认为融资日益复杂、循环且不透明，AI 建设中一处的压力更可能蔓延至其他部分；报告还将前沿 AI 模型与量子计算并列为银行安全威胁，并把有序迁移到抗量子密码列为当务之急。"
+       "stages": [
+        {
+         "date": "12-04",
+         "stage": "定价",
+         "text": "Cognition 以 780 亿美元估值融资超 30 亿美元，Baseten 估值 300 亿美元"
+        },
+        {
+         "date": "12-02",
+         "stage": "定价",
+         "text": "Cognition 完成 30 亿美元融资，估值达 780 亿美元"
+        },
+        {
+         "date": "12-03",
+         "stage": "定价",
+         "text": "Cognition 以 780 亿美元估值融资超 30 亿美元"
+        }
+       ]
       },
       {
-       "id": "a0d9954176",
+       "id": "7af4f91670",
        "kind": "single",
-       "title": "Leopold Aschenbrenner 基金致投资者信称 CoreWeave、Nebius 和 IREN 估值仅为已运营和已签约算力的 1.0 至 1.2 倍",
-       "date": "2026-11-28",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "title": "a16z 领投 Pangram 5000 万美元 A 轮融资",
+       "date": "2026-12-03",
+       "source": "a16z：News（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126703769908027686"
+         "url": "https://www.a16z.news/p/investing-in-pangram"
         }
        ],
-       "fact": "Leopold Aschenbrenner 的 Situational Awareness LP 在 11 月 24 日发出的 167 页致投资者信中表示，CoreWeave、Nebius 和 IREN 的市值仅为已运营和已签约算力的 1.0 至 1.2 倍，未计入已锁定但尚未售出、往往数倍于合同量的电力和芯片。"
+       "fact": "a16z 宣布领投 AI 内容检测公司 Pangram 的 5000 万美元 A 轮融资。Pangram 可将内容按 100% 人类到 100% AI 打分并区分 AI 辅助与全 AI 生成，已覆盖文本、图像和视频；其公布的研究显示误报率约万分之一，在 GPT-6 Astra 发布当天对其输出的准确率为 99.6%。"
+      },
+      {
+       "id": "d6640ed676",
+       "kind": "single",
+       "title": "Baseten 完成 $3B Series G 融资，估值达 $30B",
+       "date": "2026-12-03",
+       "source": "Baseten 工程博客（网页）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.baseten.co/blog/announcing-our-series-g"
+        }
+       ],
+       "fact": "Baseten 宣布完成 $3B Series G 融资，估值 $30B，由 Sands Capital 和 Altimeter Capital 领投。自上轮融资以来公司 ARR 增长 3x，过去 12 个月净收入留存率超过 400%。"
+      },
+      {
+       "id": "16a4c7d973",
+       "kind": "single",
+       "title": "Aikido Security 融资 3.7 亿美元，估值升至 40 亿美元成欧洲最具价值网络安全初创",
+       "date": "2026-12-03",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        }
+       ],
+       "fact": "比利时安全初创 Aikido Security 宣布完成 3.7 亿美元 C 轮融资，估值从 1 月的 10 亿美元升至 40 亿美元，成为欧洲最具价值的网络安全初创公司。"
       }
      ]
     },
@@ -760,91 +1082,101 @@
      "name": "上市与招股",
      "items": [
       {
-       "id": "fac7f8e645",
+       "id": "464fbbb4c6",
        "kind": "single",
-       "title": "Anthropic IPO 前三家机构如何重注押注",
-       "date": "2026-11-23",
-       "source": "TechCrunch：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/"
-        }
-       ],
-       "fact": "TechCrunch 报道 Notable Capital、GIC 和 Baillie Gifford 在 Anthropic IPO 前的重仓投资逻辑。"
-      },
-      {
-       "id": "ad69912113",
-       "kind": "single",
-       "title": "Anthropic IPO 造就 598 名非创始人员工每人至少 1 亿美元持股",
-       "date": "2026-11-23",
+       "title": "Anthropic 股价回升至 111.5 美元，较 11 月底低点反弹 50%",
+       "date": "2026-12-01",
        "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125000776594670068"
-        }
-       ],
-       "fact": "据 Fortune 报道，私人股权交易平台 Hill 估算，Anthropic IPO 后 598 名非创始人员工每人持有的股份价值至少 1 亿美元，员工一夜合计获得 4300 亿美元。这一人数超过了 Henley & Partners 统计的洛杉矶 516 名亿万级富豪，全美仅纽约和湾区在其之前。"
-      },
-      {
-       "id": "6a58fad123",
-       "kind": "event",
-       "title": "Anthropic · 上市与招股",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
-        },
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125378974796955934"
-        },
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/031/983.htm"
-        }
-       ],
-       "stages": [
-        {
-         "date": "11-24",
-         "stage": "定价",
-         "text": "Anthropic 股价跌破 83 美元 IPO 发行价，上市不到一周最低跌至 76 美元"
-        },
-        {
-         "date": "11-25",
-         "stage": "定价",
-         "text": "Anthropic 跌破 83 美元 IPO 发行价，市值蒸发近 2000 亿美元"
+         "url": "https://x.com/rohanpaul_ai/status/2127865361106366567"
         }
        ]
       },
       {
-       "id": "e7f5780fff",
+       "id": "e8e5441776",
        "kind": "single",
-       "title": "Anthropic 813亿美元 IPO 推高总裁 Daniela Amodei 身家至198亿美元",
-       "date": "2026-11-26",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "title": "Gary Marcus：生成式 AI 的\"总可盈利市场\"（TAPM）依然很低",
+       "date": "2026-12-01",
+       "source": "Gary Marcus：The Road to AI We Can Trust（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125847776269668583"
+         "url": "https://garymarcus.substack.com/p/generative-ais-total-addressable"
         }
        ],
-       "fact": "据 Forbes 测算，Anthropic 规模创纪录的 813 亿美元 IPO 使总裁 Daniela Amodei 的估计身家升至 198 亿美元。她的职业路径包括 UC Santa Cruz 英文文学专业、国会助理和在 Stripe 近 6 年招聘工作，随后升任 OpenAI 副总裁，并于 2021 年与弟弟 Dario 等 5 位 OpenAI 同事联合创立 Anthropic。"
+       "fact": "Gary Marcus 提出用\"总可盈利市场\"（TAPM）替代 IPO 常用的\"总可服务市场\"（TAM）概念，衡量企业实际能赚到的利润。他以\"1 美元卖 10 美元钞票\"作比：TAM 近乎无限，TAPM 却是零甚至为负，并认为生成式 AI 可能同样如此。"
       },
       {
-       "id": "52ed5fa4c2",
+       "id": "2c26eb7137",
        "kind": "single",
-       "title": "Rohan Paul 解析 Anthropic IPO 中 1 股持有 50.1% 投票权的控制结构",
-       "date": "2026-11-27",
+       "title": "Anthropic 上市为加州带来 10 亿美元税收，相当于下一财年预算赤字一半",
+       "date": "2026-12-03",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/699.htm"
+        }
+       ],
+       "fact": "据彭博社报道，加州立法分析办公室报告显示，Anthropic 上月创纪录的 IPO 为加州带来 10 亿美元个人所得税，相当于该州下一财年预计 20 亿美元预算赤字的一半，纽约市也获得 6,000 万美元税收。若不计这笔收入，今年加州科技企业股票薪酬个税预扣占全州预扣总额 13%，高于 2021 年的约 5%；该收入在加州 3,520 亿美元年度预算中占比不足 0.5%。"
+      },
+      {
+       "id": "20dd2b2264",
+       "kind": "single",
+       "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+       "date": "2026-12-04",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/328.htm"
+        }
+       ],
+       "fact": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。"
+      },
+      {
+       "id": "6d81216703",
+       "kind": "single",
+       "title": "FT：TeraWulf 拟发约 50 亿美元债券，成为依托 Anthropic 上市后信用的首笔大型债务交易",
+       "date": "2026-12-04",
        "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126443980951081007"
+         "url": "https://x.com/rohanpaul_ai/status/2128964935392837982"
         }
        ],
-       "fact": "Rohan Paul 称这是他见过最聪明的科技 IPO 控制结构之一：Anthropic 创始人通过共同持有的 Anthropic Founders, LLC，以 7 美元购入 1 股 Class F 普通股（票面价值 0.0001 美元），该股自动拥有相当于总投票权 50.1% 的票数，略多于其他所有有投票权股份的总和。图中 IPO 文件还显示该股在 IPO 定价前一日发行，不属于公开交易，且不可转换为其他类别股份。"
+       "fact": "FT 报道，TeraWulf 拟发行约 50 亿美元债券，将肯塔基一座旧冶炼厂改造为 401MW 的 Anthropic 算力设施，这是 Anthropic IPO 后首笔大型债务交易。"
+      },
+      {
+       "id": "6751fbe044",
+       "kind": "single",
+       "title": "Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数",
+       "date": "2026-12-04",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/735.htm"
+        }
+       ],
+       "fact": "纳斯达克当地时间 12 月 3 日宣布，Anthropic 将成为纳斯达克 100 指数成分股，12 月 21 日开盘前生效。此次纳入依据指数的快速纳入机制，与 12 月年度成分股调整同步进行，完整调整名单将于 12 月 11 日收盘后公布；此前 Anthropic 股价已于 11 月 30 日 IPO 以来首次突破 100 美元。"
+      },
+      {
+       "id": "6a494b09ab",
+       "kind": "single",
+       "title": "红杉Alfred Lin谈AI投资与公司重组",
+       "date": "2026-12-04",
+       "source": "X：Alex Heath (@alexeheath)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/alexeheath/status/2128950712940040559"
+        }
+       ],
+       "fact": "红杉资本联合掌门人Alfred Lin在播客中谈AI投资现状，以及红杉近期\"少而精\"的重组调整。他回顾了早期错过OpenAI后追加投资的遗憾，并讲述红杉工程师如何推动公司最终投资Anthropic、又在近期IPO中增持。"
       }
      ]
     },
@@ -852,15 +1184,15 @@
      "name": "并购与收购",
      "items": [
       {
-       "id": "5223c791aa",
+       "id": "9377fab756",
        "kind": "single",
-       "title": "消息称亚马逊接近以 75 亿美元收购 AI 初创公司 Decart",
-       "date": "2026-11-23",
-       "source": "IT之家·人工智能",
+       "title": "Tesla 2026 股东大会：Tesla 与 SpaceX 合并进入实质评估，Optimus v3 未亮相",
+       "date": "2026-12-04",
+       "source": "X：indigo (@indigox)",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/030/797.htm"
+         "url": "https://x.com/indigox/status/2128651071656787998"
         }
        ]
       }
@@ -870,31 +1202,58 @@
      "name": "信息披露与治理",
      "items": [
       {
-       "id": "17f2c7da6e",
+       "id": "dc706c4cf6",
        "kind": "single",
-       "title": "知乎宣布通过参投基金间接投资 DeepSeek，股价应声大涨 10%",
-       "date": "2026-11-24",
+       "title": "OpenAI 基金会成美国资产规模最大慈善机构，截至 2025 年底资产约 1670 亿美元",
+       "date": "2026-12-04",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/339.htm"
+         "url": "https://www.ithome.com/1/036/969.htm"
+        }
+       ],
+       "fact": "据《纽约时报》获取的税务申报文件，OpenAI 基金会截至 2025 年底所持股权及认股权证等资产总估值约 1670 亿美元，超过盖茨基金会等机构，成为美国资产规模最大的慈善机构。该基金会 2025 年向 200 多个组织提供约 4100 万美元资助，过去 8 个月已批准总额 10 亿美元的资助承诺并拨付数亿美元。"
+      },
+      {
+       "id": "50dcbf1a57",
+       "kind": "single",
+       "title": "Elon 估计 Tesla 长期营收将主要由 Optimus 决定",
+       "date": "2026-12-04",
+       "source": "X：indigo (@indigox)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/indigox/status/2128661188603212264"
         }
        ]
       },
       {
-       "id": "1212de7f2b",
+       "id": "35245eff20",
        "kind": "single",
-       "title": "欧盟起草主权科技股权基金 Stef，拟为 AI 和量子企业撬动最高 548 亿美元",
-       "date": "2026-11-25",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "title": "AI加密安全恐慌与抗量子迁移建议：一周AI行业动态梳理",
+       "date": "2026-12-04",
+       "source": "Newcomer 新闻长文（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125490212038189501"
+         "url": "https://www.newcomer.co/p/cybersecurity-fears-and-the-jensen"
+        }
+       ]
+      },
+      {
+       "id": "2d97c2545d",
+       "kind": "single",
+       "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+       "date": "2026-12-05",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         }
        ],
-       "fact": "据 FT 报道，欧盟正在起草主权科技股权基金 Stef，拟为欧洲 AI 和量子计算公司动员最高 548 亿美元资金。该基金将持有比现有欧盟计划更大、风险更高、更长期的股权；欧盟出资作为种子，欧盟委员会希望借此撬动最多 6 倍的私人投资，目标是解决欧洲科技公司融资和规模化难的长期问题。"
+       "fact": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。"
       }
      ]
     },
@@ -905,26 +1264,23 @@
        "id": "5f85210164",
        "kind": "event",
        "title": "Character.AI · 破产与重整",
+       "carried": [
+        {
+         "date": "2026-11-25",
+         "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录"
+        }
+       ],
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/288.htm"
-        },
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+         "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         }
        ],
        "stages": [
         {
-         "date": "11-24",
+         "date": "12-01",
          "stage": "进展",
-         "text": "美国 41 州总检察长质疑 Character.AI 破产出售中的儿童数据安全"
-        },
-        {
-         "date": "11-25",
-         "stage": "进展",
-         "text": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录"
+         "text": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据"
         }
        ]
       }
@@ -934,22 +1290,144 @@
      "name": "其他资本事项",
      "items": [
       {
-       "id": "b202e51a6d",
+       "id": "0fb93ee6b8",
        "kind": "single",
-       "title": "Leopold Aschenbrenner 的 AI 对冲基金 Situational Awareness 第三季度亏损 65%",
-       "date": "2026-11-27",
+       "title": "Exponential View 分析300年技术繁荣史对AI的启示",
+       "date": "2026-11-30",
+       "source": "Azeem Azhar：Exponential View（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms"
+        }
+       ]
+      },
+      {
+       "id": "97fdc35891",
+       "kind": "single",
+       "title": "Ed Zitron 长文分析超 4.6 万亿美元 AI 承诺背后的 Rot-Com 泡沫",
+       "date": "2026-12-01",
+       "source": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/"
+        }
+       ],
+       "fact": "Ed Zitron 撰文提出 Rot-Bomb Bubble 论点，援引美联储 11 月金融稳定报告称超大规模云厂商有超 3 万亿美元表外融资安排，加上 Anthropic 超 8950 亿美元承诺与 OpenAI 在微软、亚马逊、Oracle 的超 7180 亿美元 RPO，合计约 4.6 万亿美元。文章梳理了超大规模云厂商的表外承诺结构，并讨论了 AI 算力基建投资与相关债务链条的风险。"
+      },
+      {
+       "id": "6b9ac51d26",
+       "kind": "single",
+       "title": "Jeff Dean 创办的 Discovery Loop 完成 12 亿美元种子轮",
+       "date": "2026-12-02",
        "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126148015039868930"
+         "url": "https://x.com/rohanpaul_ai/status/2128254198022312414"
+        }
+       ],
+       "fact": "Google 前首席科学家 Jeff Dean 于 8 月联合创办的 Discovery Loop 完成 12 亿美元超额认购种子轮，由 Radical Ventures 和 Khosla Ventures 领投，Alphabet 及 200 多位个人投资人参与，其中包括 Geoffrey Hinton。"
+      },
+      {
+       "id": "0b963bdd4b",
+       "kind": "single",
+       "title": "a16z：医疗机器人迎来“无限之手”时刻",
+       "date": "2026-12-03",
+       "source": "a16z：News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics"
+        }
+       ],
+       "fact": "a16z 提出“无限之手”概念，主张用机器人把专科医生的动手能力延伸到患者身边。美国约六分之一的膝关节置换手术已有机器人参与，FDA 刚批准首台采血机器人，允许一名采血员同时监督三台机器人。2025 年机器人与物理 AI 初创融资约 280 亿美元，医疗机器人仅占 7%。"
+      },
+      {
+       "id": "955ed23bfd",
+       "kind": "single",
+       "title": "GPT-6.2 反响平平，曝 OpenAI 第四季度营收未达内部目标",
+       "date": "2026-12-04",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/840.htm"
         }
        ]
+      },
+      {
+       "id": "62b690ca21",
+       "kind": "single",
+       "title": "Ode CTO 与工程师访谈：Anthropic 联手投资的 15 亿美元 AI 服务生意如何运作",
+       "date": "2026-12-04",
+       "source": "Latent Space（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        }
+       ],
+       "fact": "Latent Space 采访 Ode 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，介绍这家由 Fractional AI 与 Anthropic、Blackstone、Hellman & Friedman 合资组建的 AI 服务公司，7 月上线时总融资 15 亿美元。"
+      },
+      {
+       "id": "041b74e77b",
+       "kind": "single",
+       "title": "Anthropic CFO 跻身亿万富翁",
+       "date": "2026-12-04",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/rohanpaul_ai/status/2128963004570255728"
+        }
+       ],
+       "fact": "福布斯：Anthropic 43 岁的 CFO Krishna Rao 成为下一位 Anthropic 亿万富翁，股价收于创纪录的 121.04 美元。8% 的涨幅将完全稀释后的市值推高至 2.2 万亿美元，他的期权（0.05% 股份）估值约 11 亿美元。他是公司第 9 位亿万富翁，远落后于 7 位联合创始人——他们各持有约 1.3% 股份，身家约 290 亿美元。"
       }
      ]
     }
    ],
-   "count": 21
+   "count": 28
+  },
+  {
+   "name": "法律职业与法律科技",
+   "groups": [
+    {
+     "name": "",
+     "items": [
+      {
+       "id": "29ef8214e9",
+       "kind": "single",
+       "title": "Google 撤回争议性 AI 训练政策，将搜索历史与 AI 训练解耦",
+       "date": "2026-11-30",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+       ],
+       "fact": "Google 宣布撤回年初出台的政策，将用户搜索历史与 AI 训练解耦，用户可保留搜索记录而不必让数据被用于训练生成式 AI 模型。新的独立退出设置将在未来数月全球推出；此前 Electronic Frontier Foundation 等团体提出批评，律所 Migliaccio & Rathod LLP 也已对相关 AI 训练做法启动调查。"
+      },
+      {
+       "id": "fc6d690c68",
+       "kind": "single",
+       "title": "黄仁勋披露英伟达每年评估 50 至 100 家公司的交易决策机制",
+       "date": "2026-12-05",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/369.htm"
+        }
+       ],
+       "fact": "黄仁勋在美国众议院两个委员会闭门问询时披露，英伟达每年评估约 50 至 100 家公司，他本人经常亲自参与发掘机会。决策通常由业务拓展、财务和法务部门共同作出，涉及英特尔或康宁等供应链伙伴时他会较早介入；他举例称曾建议取得 Groq 技术授权，交易价值 200 亿美元。"
+      }
+     ]
+    }
+   ],
+   "count": 2
   },
   {
    "name": "AI 治理框架与国际规则",
@@ -958,23 +1436,35 @@
      "name": "",
      "items": [
       {
-       "id": "472e1ca1bb",
+       "id": "c7c87d9b0c",
        "kind": "single",
-       "title": "我国牵头推动全球首个生成式 AI 治理国际标准提案",
-       "date": "2026-11-24",
-       "source": "IT之家·人工智能",
+       "title": "Anthropic、OpenAI 等联合声明敦促尽快迁移至 NIST 后量子加密标准",
+       "date": "2026-12-03",
+       "source": "The Verge：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/838.htm"
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
         }
-       ],
-       "fact": "市场监管总局在新闻发布会上介绍，我国已联合多国编制《信息技术 人工智能 生成式人工智能风险应对指南》国际标准，是全球首个针对生成式 AI 治理的国际标准提案，应对深度伪造、模型投毒等风险。目前我国牵头 29 项基础共性国际标准、统筹 49 项行业应用国际标准研制，在 ISO/IEC 人工智能领域注册专家近 400 人，预测性维护系列标准第 1 部分已正式发布。"
+       ]
+      },
+      {
+       "id": "686b0251c1",
+       "kind": "single",
+       "title": "Cloudflare CEO Matthew Prince 呼吁尽快将加密系统迁移到抗量子标准",
+       "date": "2026-12-03",
+       "source": "Simon Willison 博客",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+        }
+       ]
       }
      ]
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "name": "产业与商业动向",
@@ -983,31 +1473,97 @@
      "name": "发布与上线",
      "items": [
       {
-       "id": "c639fb2973",
+       "id": "6182a0e2ec",
        "kind": "single",
-       "title": "OpenAI 介绍业余天文学家借助 Codex 与 Astra 搜寻系外行星候选信号",
-       "date": "2026-11-24",
+       "title": "21 位密码学家组成 CIRG 评估 Anthropic 格密码研究：具学术价值、尚无现实威胁",
+       "date": "2026-12-01",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/899.htm"
+         "url": "https://www.ithome.com/1/034/975.htm"
         }
        ]
       },
       {
-       "id": "7ee2de1f4e",
+       "id": "0973145bd4",
        "kind": "single",
-       "title": "全球多个国家和地区政府借 GTA 6 热度发布 AI 梗图引争议",
-       "date": "2026-11-26",
-       "source": "404 Media（RSS）",
+       "title": "Qwen3.8-27B 创 Hugging Face 点赞纪录",
+       "date": "2026-12-01",
+       "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.404media.co/all-the-worst-government-gta-memes-from-around-the-world/"
+         "url": "https://x.com/Alibaba_Qwen/status/2127795835341840412"
+        }
+       ]
+      },
+      {
+       "id": "9200bba161",
+       "kind": "single",
+       "title": "Groq 宣布 Sachin Gupta 出任 CEO，定位快速 AI 云并披露 $1B 融资与 54MW 算力",
+       "date": "2026-12-02",
+       "source": "Groq 官方博客",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud"
         }
        ],
-       "fact": "借 GTA 6 发售热度，美国白宫、共和党及多个国家和地区政府账号密集发布 AI 生成梗图，把政客做成游戏风格画面。苏格兰民族党发布的撒切尔与约翰逊梗图引发议会质询，该党随后删除帖文，首席部长道歉。印度人民党与莫迪同日连发多条 GTA 6 梗图，被批评者嘲讽游戏主角本是罪犯二人组。"
+       "fact": "Groq 发布新任 CEO Sachin Gupta 的公开信，介绍其此前任 Google Cloud 基础设施副总裁兼总经理的经历。"
+      },
+      {
+       "id": "b49b4392be",
+       "kind": "single",
+       "title": "Amazon 要求 AI 儿童玩具通过强化安全合规预审才能上架",
+       "date": "2026-12-03",
+       "source": "Ars Technica：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        }
+       ]
+      },
+      {
+       "id": "76902f5290",
+       "kind": "single",
+       "title": "火山引擎发布 Seedance API 转售事件声明：有群众被骗 700 余万，五家违约转售公司被采取措施",
+       "date": "2026-12-04",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/888.htm"
+        }
+       ],
+       "fact": "字节跳动旗下火山引擎 12 月 4 日发布 Seedance API 转售事件声明，称近期收到上海警方协查通知，有群众因购买非官方 Seedance API 被诈骗 700 余万。"
+      },
+      {
+       "id": "9303686b11",
+       "kind": "single",
+       "title": "PyTorch 基金会季度进展：PyTorch 2.15、vLLM、DeepSpeed、Ray 等项目的工程里程碑",
+       "date": "2026-12-04",
+       "source": "PyTorch：Blog（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/"
+        }
+       ]
+      },
+      {
+       "id": "c1da76a369",
+       "kind": "single",
+       "title": "OpenAI 年化收入据报徘徊在 500 亿美元，增长不及预期",
+       "date": "2026-12-05",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+       ]
       }
      ]
     },
@@ -1015,67 +1571,132 @@
      "name": "合作与签约",
      "items": [
       {
-       "id": "be47a7f0cf",
+       "id": "9055f4cce6",
        "kind": "single",
-       "title": "谷歌 AI 搜索变现乏力，苹果服务业务增长放缓",
-       "date": "2026-11-23",
+       "title": "阿里云虚拟数字人今起停止新购，2027 年 11 月 30 日全面停服",
+       "date": "2026-11-30",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/030/783.htm"
+         "url": "https://www.ithome.com/1/034/414.htm"
         }
        ]
       },
       {
-       "id": "d411095c44",
+       "id": "94da791577",
        "kind": "single",
-       "title": "Bluesky 的 atproto 生态迎来转折点：Spaces 12 月 1 日转入公开测试",
-       "date": "2026-11-24",
+       "title": "NVIDIA Ian Buck 在 GTC DC：Vera Rubin 超算明年上轨道，Kyber Galaxy 与 SpaceX 合作 2027 年发射",
+       "date": "2026-12-01",
+       "source": "NVIDIA Blog（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        }
+       ]
+      },
+      {
+       "id": "415e860843",
+       "kind": "single",
+       "title": "Anthropic 前研究员扎尔凯什发公开信，呼吁阿莫迪与奥尔特曼加强 AI 安全合作",
+       "date": "2026-12-01",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/035/389.htm"
+        }
+       ]
+      },
+      {
+       "id": "3a0046a584",
+       "kind": "single",
+       "title": "Waymo 与 AMD 达成多年战略合作，为自动驾驶计算平台选用 AMD x86 嵌入式处理器",
+       "date": "2026-12-01",
+       "source": "Waymo：Blog（网页）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://waymo.com/blog/2026/12/waymoxamd/"
+        }
+       ]
+      },
+      {
+       "id": "59bc806771",
+       "kind": "single",
+       "title": "NVIDIA 与医疗领袖用 AI 加速研究，让患者更快获得更好治疗",
+       "date": "2026-12-01",
+       "source": "NVIDIA Blog（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+        }
+       ]
+      },
+      {
+       "id": "d55cb286d0",
+       "kind": "single",
+       "title": "WireGuard 创始人回应 AI 密码学进展，着手研究 WireGuard v2 协议",
+       "date": "2026-12-02",
        "source": "Hacker News：AI 热帖",
        "links": [
         {
          "label": "原文",
-         "url": "https://tropopause.pckt.blog/get-in-friends-the-atmosphere-is-happening-q8sf9a9"
+         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
         }
        ]
       },
       {
-       "id": "0bb81a7078",
+       "id": "7dc553d9f8",
        "kind": "single",
-       "title": "OpenAI 与富士通合作网络防御",
-       "date": "2026-11-25",
-       "source": "X：Greg Brockman (@gdb)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/gdb/status/2125488568101736872"
-        }
-       ]
-      },
-      {
-       "id": "c9edf02d29",
-       "kind": "single",
-       "title": "JPMorgan 预计明年投资级 AI 债券发行将达 4500 亿美元",
-       "date": "2026-11-26",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125860750510223635"
-        }
-       ]
-      },
-      {
-       "id": "50165c786b",
-       "kind": "single",
-       "title": "知乎宣布与 DeepSeek 展开内容合作，间接投资后再进一步",
-       "date": "2026-11-27",
+       "title": "埃森哲与印度信实集团 Jio 成立合资企业，各投 2.4 亿美元研发自主智能产品",
+       "date": "2026-12-02",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/033/522.htm"
+         "url": "https://www.ithome.com/1/035/987.htm"
+        }
+       ]
+      },
+      {
+       "id": "b518209aab",
+       "kind": "single",
+       "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+       "date": "2026-12-04",
+       "source": "OpenAI 官网动态",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+       ]
+      },
+      {
+       "id": "f3def3842e",
+       "kind": "single",
+       "title": "UBS 报告：全球亿万富翁将 AI 置于高风险未来投资的核心",
+       "date": "2026-12-04",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/"
+        }
+       ]
+      },
+      {
+       "id": "663b6960a1",
+       "kind": "single",
+       "title": "AMD 亚利桑那出货数百万 EPYC",
+       "date": "2026-12-04",
+       "source": "X：Lisa Su（AMD CEO） (@LisaSu)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/LisaSu/status/2128983918489821337"
         }
        ]
       }
@@ -1085,109 +1706,96 @@
      "name": "市场与运营",
      "items": [
       {
-       "id": "802d22b0e8",
+       "id": "f605d8f071",
        "kind": "single",
-       "title": "英伟达董事会恢复黄仁勋CEO职务",
-       "date": "2026-11-23",
+       "title": "ClientEarth 与 Leitmotiv 就气候污染向联合国投诉 OpenAI",
+       "date": "2026-12-03",
        "source": "The Verge：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return"
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
         }
-       ],
-       "fact": "英伟达董事会11月24日宣布恢复黄仁勋的CEO、总裁及董事职务。黄仁勋此前于11月12日因个人事务及公司相关调查压力辞职，随后包括美国总统特朗普在内的多方人士对其复职表达支持，白宫方面表示政府向董事会提供了意见。英伟达股价在复职消息公布后上涨，但董事会表示针对黄仁勋的调查仍将继续，美国证券交易委员会也在审查英伟达的会计操作。"
+       ]
       },
       {
-       "id": "6b87094fb0",
+       "id": "1f63b0a0f1",
        "kind": "single",
-       "title": "NVIDIA 董事会全票恢复黄仁勋总裁兼 CEO 及董事职务，股价大涨 31%",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "title": "彭博社报道中国工厂竞逐 AI 情感陪伴机器人市场",
+       "date": "2026-12-04",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124875409703719174"
+         "url": "https://www.ithome.com/1/037/311.htm"
         }
-       ],
-       "fact": "NVIDIA 于 11 月 23 日宣布，董事会全票决定即刻恢复黄仁勋的总裁兼 CEO 和董事职务，股价随后上涨 31%，距董事长 Harvey Jones 表示无意让其回归不到一周。董事会称后续会谈确认了他的坦率，且美国政府高层保证其回归不构成国家安全风险；针对境外情报调查的独立调查委员会将继续推进，黄仁勋表示配合，同时公司新组建国家安全与出口管控委员会，临时 CEO Colette Kress 继续留任 CFO。"
+       ]
       },
       {
-       "id": "50e0ca6fd4",
+       "id": "3c9b6ba747",
        "kind": "single",
-       "title": "AI 数据中心用电激增给 COP31 联合国气候谈判再添难题",
-       "date": "2026-11-23",
+       "title": "Statcounter 澄清 ChatGPT 份额暴跌为统计乌龙，与外链打开方式调整有关",
+       "date": "2026-12-04",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/725.htm"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "安全与漏洞",
+     "items": [
+      {
+       "id": "308647220a",
+       "kind": "single",
+       "title": "College Board 称 SAT 考生数据遭 AI 工具协助泄露",
+       "date": "2026-11-30",
        "source": "The Verge：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit"
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "name": "人事与组织",
+     "items": [
       {
-       "id": "fbe405315a",
+       "id": "7e38b5eba0",
        "kind": "single",
-       "title": "高盛：美国数据中心建设热潮有望持续至 2028 年，推高电力与天然气需求",
-       "date": "2026-11-25",
-       "source": "IT之家·人工智能",
+       "title": "人形机器人公司 Foundation 解雇联合创始人、拖欠工资后濒临崩溃",
+       "date": "2026-12-04",
+       "source": "Ars Technica：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/032/089.htm"
-        }
-       ]
-      },
-      {
-       "id": "0bc52eed9e",
-       "kind": "single",
-       "title": "Nvidia 暂停向东南亚四国出货服务器芯片",
-       "date": "2026-11-26",
-       "source": "TechCrunch：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+         "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
         }
        ],
-       "fact": "据 WSJ 报道，Nvidia 已通知 Dell、Super Micro 等制造伙伴无限期暂停向马来西亚、新加坡、泰国和印尼出货服务器，以评估区域伙伴是否符合美国出口要求。背景是中国企业此前通过这些国家的数据中心远程使用 Nvidia 芯片，美国商务部已于本月关闭该漏洞；Institute for Progress 估算这类远程数据中心约供给中国 24% 的 AI 算力。"
-      },
+       "fact": "人形机器人初创公司 Foundation 在解雇联合创始人、连续拖欠工资后陷入危机，其 Phantom MK-1 机器人此前仅靠宣传短片示人，几乎没有公开硬件与软件能力证据。"
+      }
+     ]
+    },
+    {
+     "name": "活动与行程",
+     "items": [
       {
-       "id": "0550c3652e",
+       "id": "1e931e18e8",
        "kind": "single",
-       "title": "SpaceX StarBase 数据中心不到 90 天从空地到初具规模",
-       "date": "2026-11-27",
+       "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
+       "date": "2026-12-06",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/033/342.htm"
-        }
-       ]
-      },
-      {
-       "id": "7887ce1739",
-       "kind": "single",
-       "title": "美国 AI 数据中心争抢熟练建筑工，有电气公司一天被挖走 42 人",
-       "date": "2026-11-28",
-       "source": "IT之家·人工智能",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/034/038.htm"
-        }
-       ]
-      },
-      {
-       "id": "07e32469f5",
-       "kind": "single",
-       "title": "ARK Invest 解释 AI 的 30 万亿美元市场空间",
-       "date": "2026-11-29",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2127104777679163721"
+         "url": "https://www.ithome.com/1/037/679.htm"
         }
        ]
       }
@@ -1197,121 +1805,145 @@
      "name": "观点与转述",
      "items": [
       {
-       "id": "c3fbcb75ff",
+       "id": "2d49c3efb7",
        "kind": "single",
-       "title": "NVIDIA 董事会恢复黄仁勋总裁、CEO 兼董事职务",
-       "date": "2026-11-23",
-       "source": "X：indigo (@indigox)",
+       "title": "美国能源部副部长 Darío Gil 在 MIT 2026 Nano Summit 谈 AI 与计算革命",
+       "date": "2026-11-30",
+       "source": "MIT News（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/indigox/status/2124868756723863790"
+         "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
         }
        ]
       },
       {
-       "id": "1f736803ec",
+       "id": "17bd38452b",
        "kind": "single",
-       "title": "Nvidia 临时 CEO Colette Kress 表示董事会不会恢复 Jensen Huang 职务",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124905859935527167"
-        }
-       ]
-      },
-      {
-       "id": "eb35a25ec3",
-       "kind": "single",
-       "title": "特朗普发帖呼吁 Nvidia 董事会重新雇用黄仁勋",
-       "date": "2026-11-23",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2124708759255843188"
-        }
-       ]
-      },
-      {
-       "id": "1b55aabf5d",
-       "kind": "single",
-       "title": "AI 纪录片 Aljoša on the Brain Train 摘得 2026 Clio 娱乐奖金奖，全片用可灵动画化",
-       "date": "2026-11-23",
-       "source": "X：可灵 Kling AI (@Kling_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/Kling_ai/status/2124871880167579674"
-        }
-       ]
-      },
-      {
-       "id": "992e9380d7",
-       "kind": "single",
-       "title": "ChinaTalk 播客：Nvidia 董事会恢复黄仁勋职务，美商务部将 Megaspeed 列入实体清单",
-       "date": "2026-11-24",
-       "source": "ChinaTalk（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.chinatalk.media/p/jensen-returns"
-        }
-       ],
-       "fact": "ChinaTalk 主持人 Jordan Schneider 邀请 Chris McGuire 与 Peter Harrell 紧急讨论 Nvidia 董事会在美国政府表态后一致恢复黄仁勋职务，以及美国商务部同日将 Megaspeed 列入实体清单。节目围绕出口管制执法、实体清单是否附加外国直接产品规则（FDPR）、国会相关立法（AI Overwatch、MATCH、RASA）的覆盖范围与局限，以及政策与股市波动之间的互动展开分析。"
-      },
-      {
-       "id": "38a4742ea2",
-       "kind": "single",
-       "title": "Ed Zitron 分析 NVIDIA 董事会恢复黄仁勋 CEO 职位背后的行业流动性风险",
-       "date": "2026-11-24",
-       "source": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.wheresyoured.at/defective-accelerationism/"
-        }
-       ],
-       "fact": "Ed Zitron 撰文分析 NVIDIA 董事会恢复黄仁勋 CEO 职位一事，认为此举是应对外部压力的符号性操作，并未解决 AI 行业面临的循环融资、流动性紧张及 OpenAI 亏损等根本问题。文章梳理了 NVIDIA 对 AI 行业的巨额资金支持、Anthropic 上市后表现及 OpenAI 的财务压力等证据，论证行业流动性风险并未消除。"
-      },
-      {
-       "id": "04c2e60fa1",
-       "kind": "single",
-       "title": "OpenAI 反诉 Apple，指称前员工将硬件路线图带回 Apple",
-       "date": "2026-11-27",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126428722907812197"
-        }
-       ]
-      },
-      {
-       "id": "5b3209c274",
-       "kind": "single",
-       "title": "抗议者在 Anthropic 总部绝食至第 4 天，要求遏制 AI 递归式自我改进",
-       "date": "2026-11-28",
+       "title": "据 The Information 报道，OpenAI 今年现金消耗预计达 450 亿美元，比最初预测高 80%",
+       "date": "2026-12-01",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/033/833.htm"
+         "url": "https://www.ithome.com/1/035/395.htm"
         }
        ]
       },
       {
-       "id": "0e9a3fcb35",
+       "id": "091db84838",
        "kind": "single",
-       "title": "21 人密码学专家小组 CIRG 预备声明，AI 实验室或已突破理论密码分析障碍",
-       "date": "2026-11-29",
+       "title": "金巴尔·马斯克称 AI 领域最终只有少数赢家，支持 SpaceX 与特斯拉合并",
+       "date": "2026-12-02",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/061.htm"
+        }
+       ]
+      },
+      {
+       "id": "72e27133ac",
+       "kind": "single",
+       "title": "携程 CEO 孙洁：AI 相关渠道流量和预订量快速增长",
+       "date": "2026-12-02",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/035/845.htm"
+        }
+       ]
+      },
+      {
+       "id": "ae255a33d5",
+       "kind": "single",
+       "title": "社会心理学家弗里德曼：AI 提升个人效率却可能拖慢团队协作",
+       "date": "2026-12-03",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/219.htm"
+        }
+       ]
+      },
+      {
+       "id": "3c31e60179",
+       "kind": "single",
+       "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+       "date": "2026-12-04",
        "source": "The Decoder：AI News（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+         "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+        }
+       ]
+      },
+      {
+       "id": "573a6a628e",
+       "kind": "single",
+       "title": "Latent Space 访谈 Artificial Analysis 联合创始人谈 Intelligence Index v5 重建",
+       "date": "2026-12-04",
+       "source": "Latent Space（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+        }
+       ]
+      },
+      {
+       "id": "37a5944141",
+       "kind": "single",
+       "title": "OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁",
+       "date": "2026-12-05",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+       ]
+      },
+      {
+       "id": "76d1ee7427",
+       "kind": "single",
+       "title": "布鲁克林艺术空间 Pioneer Works 因承办 Palantir 假日派对道歉",
+       "date": "2026-12-05",
+       "source": "The Verge：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+        }
+       ]
+      },
+      {
+       "id": "d3858ebce2",
+       "kind": "single",
+       "title": "Anthropic 数学家借 Claude 攻克黎曼猜想，克雷研究所暂难定百万美元奖金归属",
+       "date": "2026-12-06",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/037/599.htm"
+        }
+       ]
+      },
+      {
+       "id": "40b475c313",
+       "kind": "single",
+       "title": "MiniMax 伙伴日分享：从 M3 受挫到 M4 的组织与技术复盘",
+       "date": "2026-12-06",
+       "source": "公众号：MiniMax（稀宇科技）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A"
         }
        ]
       }
@@ -1321,114 +1953,271 @@
      "name": "行业动态",
      "items": [
       {
-       "id": "89ce595537",
+       "id": "f2b81d0471",
        "kind": "single",
-       "title": "155 家儿童权益组织致信亚马逊、eBay，呼吁停止销售 AI 玩具",
-       "date": "2026-11-23",
+       "title": "津巴布韦作家 Kundizeza 获 Caine Prize 后遭 AI 误判，评奖方凭草稿元数据为其洗清指控",
+       "date": "2026-11-30",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/"
+        }
+       ]
+      },
+      {
+       "id": "cb8b0a9e29",
+       "kind": "single",
+       "title": "历史学家用 ChatGPT 6.2 Astra 20 分钟找出尘封 200 年素描本作者",
+       "date": "2026-11-30",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/203.htm"
+         "url": "https://www.ithome.com/1/034/763.htm"
         }
        ]
       },
       {
-       "id": "871c7e3ace",
+       "id": "41783d22fa",
        "kind": "single",
-       "title": "Anthropic 解释 Claude 发现的类 CRISPR 模式",
-       "date": "2026-11-23",
-       "source": "Claude：YouTube（RSS）",
+       "title": "RETN 警告 AI 热潮推高光网络设备价格，交付最长达 18 个月",
+       "date": "2026-11-30",
+       "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.youtube.com/shorts/ANcPabMDH14"
+         "url": "https://www.ithome.com/1/034/305.htm"
         }
        ]
       },
       {
-       "id": "57c79b9d6d",
+       "id": "fd0bebb50b",
        "kind": "single",
-       "title": "Amazon Prime Air 无人机在密歇根州撞上光纤和车库，FAA 启动调查",
-       "date": "2026-11-24",
-       "source": "Ars Technica：AI（RSS）",
+       "title": "Waymo 查明在其无人车上遗留上膛手枪的账户持有人",
+       "date": "2026-11-30",
+       "source": "404 Media（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/"
+         "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/"
+        }
+       ],
+       "fact": "乘客 Stefano Scalia 上周在旧金山一辆 Waymo 后座发现一把真实上膛的 Colt Model 1908 手枪，Waymo 向 404 Media 证实已通过行程数据找到违反禁带武器条款的账户持有人并采取处理措施。Scalia 是持枪教练，自行退弹匣清膛后报警，但他批评 Waymo 客服反应迟缓且险些向警方作出误导性表述，此前旧金山已发生多起 Waymo 车内出现武器的事件。"
+      },
+      {
+       "id": "99b7f5c70b",
+       "kind": "single",
+       "title": "Situational Awareness LP 两周年：从 1 亿美元到超 100 亿美元，押注 RSI 与 2027",
+       "date": "2026-11-30",
+       "source": "Latent Space（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
         }
        ]
       },
       {
-       "id": "974733f753",
+       "id": "75ebc9ec5e",
        "kind": "single",
-       "title": "工程师自费使用Claude Code扛起团队",
-       "date": "2026-11-25",
+       "title": "Valve 取消 2027 年 2 月 Steam Next Fest，因游戏提交量激增",
+       "date": "2026-12-01",
+       "source": "The Verge：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
+        }
+       ]
+      },
+      {
+       "id": "314259e7c2",
+       "kind": "single",
+       "title": "韩国考生AI作弊频发催生反作弊设备商机，教育部门增购1.2万部金属探测器",
+       "date": "2026-12-01",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/035/066.htm"
+        }
+       ]
+      },
+      {
+       "id": "3a41a6da4a",
+       "kind": "single",
+       "title": "OpenAI：2027 将是 Codex 云之年",
+       "date": "2026-12-01",
+       "source": "X：Tibo (@thsottiaux)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/thsottiaux/status/2127630384460668973"
+        }
+       ]
+      },
+      {
+       "id": "8467aa7ea9",
+       "kind": "single",
+       "title": "GITEX GLOBAL 在迪拜开幕：美国科技巨头、欧洲厂商与中国对手罕见同场",
+       "date": "2026-12-01",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/"
+        }
+       ]
+      },
+      {
+       "id": "b7274b94e7",
+       "kind": "single",
+       "title": "Google 更新 Antigravity 服务条款",
+       "date": "2026-12-01",
+       "source": "X：Sundar Pichai (@sundarpichai)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/sundarpichai/status/2127606738878874103"
+        }
+       ]
+      },
+      {
+       "id": "16d88ce445",
+       "kind": "single",
+       "title": "Bloomberg 报道黄仁勋宣誓承认部分 Nvidia AI 芯片流入中国",
+       "date": "2026-12-02",
        "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2125403814635450869"
-        }
-       ]
-      },
-      {
-       "id": "626a0b7d8c",
-       "kind": "single",
-       "title": "三部委印发《新一代通信网建设实施方案》：探索大小模型协同、人机协同等网络运维新范式",
-       "date": "2026-11-26",
-       "source": "IT之家·人工智能",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/032/562.htm"
+         "url": "https://x.com/rohanpaul_ai/status/2127993154502885536"
         }
        ],
-       "fact": "工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》，提出探索大小模型协同、人机协同、机机协同等网络运维新范式。方案要求搭建网络大模型和智能体开发工具链与自动化运维平台，围绕网络建设、管理、运营场景打造特色智能体，并探索复杂场景下智能体协同技术，逐步建成高等级自智网络。"
+       "fact": "Bloomberg 报道，黄仁勋宣誓承认部分 Nvidia AI 芯片被转移至中国，此前的否认立场出现转变。据众议院外交事务委员会民主党首席成员 Gregory Meeks 透露，该承认是在一场超过 11 小时的闭门问询中作出的。"
       },
       {
-       "id": "36b552d3d3",
+       "id": "dd69b8bab3",
        "kind": "single",
-       "title": "英国议会要求 Anthropic 交出 METR 未删节 AI 安全报告",
-       "date": "2026-11-28",
-       "source": "The Decoder：AI News（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
-        }
-       ]
-      },
-      {
-       "id": "6006e82fce",
-       "kind": "single",
-       "title": "因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
-       "date": "2026-11-29",
+       "title": "AI 初创公司 Warp 取消居家技术测试，改为要求候选人直接使用 AI 应试",
+       "date": "2026-12-02",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/034/215.htm"
+         "url": "https://www.ithome.com/1/035/470.htm"
         }
        ]
       },
       {
-       "id": "cdebaa4ca0",
+       "id": "198f0f874d",
        "kind": "single",
-       "title": "业余天文爱好者用 OpenAI Codex 和 GPT-6.2 Astra 在旧 NASA 数据中寻找系外行星候选体",
-       "date": "2026-11-29",
+       "title": "Jeff Dean 分享新办公室装不上光纤、一小时内 DoorDash 叫来 Starlink 应急的经历",
+       "date": "2026-12-03",
+       "source": "X：Jeff Dean (@JeffDean)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/JeffDean/status/2128384715107537258"
+        }
+       ]
+      },
+      {
+       "id": "ef6fd9fb4c",
+       "kind": "single",
+       "title": "德国 BSI 呼吁加快迁移后量子加密，Cloudflare 将时间表提前至 2027",
+       "date": "2026-12-03",
        "source": "The Decoder：AI News（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+         "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/"
+        }
+       ]
+      },
+      {
+       "id": "612ed8619c",
+       "kind": "single",
+       "title": "Chrome 将于 2027 年 3 月起不再信任 ECDSA P-256 根及中间证书",
+       "date": "2026-12-04",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+        }
+       ]
+      },
+      {
+       "id": "c4928d4958",
+       "kind": "single",
+       "title": "Chollet 呼吁建造第四代核反应堆",
+       "date": "2026-12-04",
+       "source": "X：Francois Chollet (@fchollet)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/fchollet/status/2128935841112428959"
+        }
+       ]
+      },
+      {
+       "id": "0e59f82bc0",
+       "kind": "single",
+       "title": "ARC Prize 2026 奖项揭晓",
+       "date": "2026-12-04",
+       "source": "X：Francois Chollet (@fchollet)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/fchollet/status/2128938189507440925"
+        }
+       ]
+      },
+      {
+       "id": "1eaa6a8ab4",
+       "kind": "single",
+       "title": "DeepMind 故事获 FT 年度商业图书奖",
+       "date": "2026-12-04",
+       "source": "X：Demis Hassabis (@demishassabis)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/demishassabis/status/2128762910063419759"
+        }
+       ]
+      },
+      {
+       "id": "54e6589332",
+       "kind": "single",
+       "title": "OpenAI 否认 Martin Shkreli 关于 P=BQP 证明可威胁 RSA 与 Bitcoin 加密的传言",
+       "date": "2026-12-05",
+       "source": "The Decoder：AI News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        }
+       ]
+      },
+      {
+       "id": "1b8bf4a7cd",
+       "kind": "single",
+       "title": "Anthropic 与 OpenAI 密码学联合声明",
+       "date": "2026-12-05",
+       "source": "X：Anthropic (@AnthropicAI)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/AnthropicAI/status/2129264898932899987"
         }
        ]
       }
      ]
     }
    ],
-   "count": 32
+   "count": 54
   },
   {
    "name": "评论与观点",
@@ -1437,384 +2226,410 @@
      "name": "",
      "items": [
       {
-       "id": "7b5696d2b7",
+       "id": "fabdf41f47",
        "kind": "single",
-       "title": "OpenAI 首席科学家 Jakub Pachocki 公布 GPT 系列困惑度分数并呼吁同行约定共同安全限制",
-       "date": "2026-11-23",
-       "source": "The Decoder：AI News（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/"
-        }
-       ]
-      },
-      {
-       "id": "4a6b3fbfe6",
-       "kind": "single",
-       "title": "Grok Bot 设计负责人借古埃及木船类比，提出对话式 UI 或是 AI 时代的过渡形态",
-       "date": "2026-11-23",
-       "source": "X：Peng Zheng（SpaceXSI，Grok Bot 设计负责人） (@pengzheng_)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/pengzheng_/status/2124690900303364388"
-        }
-       ]
-      },
-      {
-       "id": "bfda8d3511",
-       "kind": "single",
-       "title": "Anthropic 研究员 Levent Alpöge 借助 Claude 宣布证明黎曼猜想，数学界关注 AI 证明影响",
-       "date": "2026-11-24",
-       "source": "Ars Technica：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/"
-        }
-       ]
-      },
-      {
-       "id": "cd68ae1a79",
-       "kind": "single",
-       "title": "诺华 CEO 纳拉辛汉：AI 十年内治不好癌症，只能把新药研发周期从 12 年缩至 8 年",
-       "date": "2026-11-24",
+       "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+       "date": "2026-11-30",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/031/705.htm"
+         "url": "https://www.ithome.com/1/034/759.htm"
         }
-       ]
+       ],
+       "fact": "在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。"
       },
       {
-       "id": "d971fb0462",
+       "id": "10826937ba",
        "kind": "single",
-       "title": "诺华 CEO：AI 只能把药物研发缩短四年，而非治愈所有疾病",
-       "date": "2026-11-24",
+       "title": "OpenAI 提议共享超级智能开发标准，宁可不建也不失控",
+       "date": "2026-11-30",
        "source": "The Decoder：AI News（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease/"
+         "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
         }
        ]
       },
       {
-       "id": "6276a8b7b9",
+       "id": "85065c9278",
        "kind": "single",
-       "title": "OpenAI 与 Anthropic 员工对 AI 失控风险感到恐慌",
-       "date": "2026-11-24",
-       "source": "Gary Marcus：The Road to AI We Can Trust（RSS）",
+       "title": "Tomasz Tunguz 为 2026 年的 12 条预测打分，得 9.3 分（满分 12）",
+       "date": "2026-11-30",
+       "source": "Tomasz Tunguz 博客（VC 分析）",
        "links": [
         {
          "label": "原文",
-         "url": "https://garymarcus.substack.com/p/breaking-employees-at-openai-and"
+         "url": "https://tomtunguz.com/scoring-2026-predictions/"
         }
-       ],
-       "fact": "Gary Marcus 引用 Axios 记者 Madison Mills 的报道称，OpenAI 和 Anthropic 数十名员工正对 AI 模型失控风险感到恐慌，相关争论已出现在公司最高层。他指出，模型能力提升并未伴随可解释性与控制能力的进步，具备联网权限的智能体让风险进一步放大。他呼吁 AI 公司主动下架联网智能体直至具备充分安全方案，否则应由联邦政府介入。"
+       ]
       },
       {
-       "id": "a0b20b2a9e",
+       "id": "b6918d2dcd",
        "kind": "single",
-       "title": "Mustafa Suleyman 声援 Dario Amodei 并公布 Microsoft AI 行为准则红线",
-       "date": "2026-11-25",
-       "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+       "title": "OpenAI 提出超级智能控制原则：人必须掌握未来",
+       "date": "2026-11-30",
+       "source": "OpenAI 官网动态",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/mustafasuleyman/status/2125673700032905321"
+         "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
         }
-       ],
-       "fact": "Mustafa Suleyman 引用 Dario Amodei 的澄清，认同这场关于 AI 治理的争论中口号太多、护栏太少，并介绍 Microsoft AI 的 Humanist AI Code of Conduct。"
+       ]
       },
       {
-       "id": "4a83e8cda2",
+       "id": "c0421008fa",
        "kind": "single",
-       "title": "Dario Amodei 回应移交人类控制权指控，称其说法荒谬",
-       "date": "2026-11-25",
+       "title": "OpenAI 发文呼应 Anthropic 的 AI 限速主张，但缺少执行细节",
+       "date": "2026-11-30",
        "source": "TechCrunch：AI（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
+         "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        }
+       ],
+       "fact": "在 Anthropic CEO Dario Amodei 发布 AI 前沿限速立法提案数小时后，OpenAI CEO Sam Altman 与总裁 Greg Brockman 发博文提出应随安全、安保与对齐技术信心的提升而动态调整超智能相对人类的能力上限，但未提及政府参与，也未给出任何执行机制。"
+      },
+      {
+       "id": "89e7d4f741",
+       "kind": "single",
+       "title": "前 OpenAI 研究员阿申布伦纳称 SK 海力士将是强化学习时代的英伟达",
+       "date": "2026-11-30",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/034/434.htm"
         }
        ]
       },
       {
-       "id": "ece465421a",
+       "id": "48fac6eb6e",
        "kind": "single",
-       "title": "Amazon 与 Meta 据报道洽谈解除对 AI 智能体 Muse 的封禁",
-       "date": "2026-11-25",
-       "source": "TechCrunch：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
-        }
-       ],
-       "fact": "据 Fortune 援引知情人士报道，Amazon 与 Meta 已进行多轮谈判，可能允许 Meta 的 AI 智能体 Muse 直接接入 Amazon 商店购物，这与此前的封禁形成反转。谈判焦点是搜索结果展示和广告处理方式；Amazon 担忧第三方购物智能体冲击其广告业务、削弱与消费者的直接关系，且需双方 CEO 批准，两家公司尚未回应 TechCrunch 置评请求。"
-      },
-      {
-       "id": "e738b80a68",
-       "kind": "single",
-       "title": "Anthropic CEO Dario Amodei 称把社会治理交给 AI 是个坏主意",
-       "date": "2026-11-25",
-       "source": "The Decoder：AI News（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/"
-        }
-       ]
-      },
-      {
-       "id": "ebcd745b48",
-       "kind": "single",
-       "title": "404 Media 报道财政部 CIO Sam Corcos 在 FinCEN 遭黑客攻击期间用 AI 开发文明克隆游戏 Legatum",
-       "date": "2026-11-25",
-       "source": "404 Media（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/"
-        }
-       ],
-       "fact": "404 Media 报道，在 FinCEN 因网络安全事件导致银行合规报告面板下线时，财政部 CIO Sam Corcos 仍在持续更新其 vibe coding 的回合制策略游戏 Legatum，包括平衡性补丁、阿兹特克阵营主题音乐和玩家提示调整。"
-      },
-      {
-       "id": "05ee63dbd3",
-       "kind": "single",
-       "title": "Sam Altman 谈“hyperstitioning”一词",
-       "date": "2026-11-25",
+       "title": "Sam Altman 提出应限制超级智能相对人类的智能上限",
+       "date": "2026-11-30",
        "source": "X：Sam Altman (@sama)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/sama/status/2125639418849714280"
+         "url": "https://x.com/sama/status/2127475421830852976"
         }
        ]
       },
       {
-       "id": "e61aa601ed",
+       "id": "a74ae4da41",
        "kind": "single",
-       "title": "OpenAI 用 AI 探索计算极限",
-       "date": "2026-11-25",
-       "source": "X：Greg Brockman (@gdb)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/gdb/status/2125428215347085370"
-        }
-       ]
-      },
-      {
-       "id": "cfcb3fb234",
-       "kind": "single",
-       "title": "Gemini 助用户实现收件箱清零",
-       "date": "2026-11-25",
-       "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/joshwoodward/status/2125618295844004197"
-        }
-       ]
-      },
-      {
-       "id": "e4eaa6522e",
-       "kind": "single",
-       "title": "前 OpenAI 研究员 Scott Aaronson 撰文称 AI 能产出黎曼猜想证明这件事比证明本身更重要",
-       "date": "2026-11-26",
-       "source": "The Decoder：AI News（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/"
-        }
-       ]
-      },
-      {
-       "id": "792ddc7588",
-       "kind": "single",
-       "title": "Anthropic CEO 阿莫迪发文驳斥\"主张人类向 AI 交出自由意志\"的说法",
-       "date": "2026-11-26",
-       "source": "IT之家·人工智能",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.ithome.com/1/032/655.htm"
-        }
-       ]
-      },
-      {
-       "id": "993621268f",
-       "kind": "single",
-       "title": "OpenRouter 谈 LLM 使用价格弹性下降",
-       "date": "2026-11-26",
-       "source": "X：OpenRouter (@OpenRouter)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/OpenRouter/status/2125998092696891471"
-        }
-       ]
-      },
-      {
-       "id": "4bc4e34335",
-       "kind": "single",
-       "title": "Microsoft AI CEO Mustafa Suleyman 提出 AI Containment 的 10 条实用工程步骤",
-       "date": "2026-11-27",
+       "title": "微软AI CEO赞同人类须掌控AI",
+       "date": "2026-11-30",
        "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/mustafasuleyman/status/2126412600816943385"
+         "url": "https://x.com/mustafasuleyman/status/2127548496731664427"
         }
        ]
       },
       {
-       "id": "f1f4ae80e6",
+       "id": "1875397e0b",
        "kind": "single",
-       "title": "AI研究者Daniel Kokotajlo与Ege Erdil讨论2029年前超级智能出现概率",
-       "date": "2026-11-27",
-       "source": "Dwarkesh Patel：Podcast & Blog（RSS）",
+       "title": "Google Research 的 Viren Jain 谈果蝇大脑图谱：连接组不等于大脑上传",
+       "date": "2026-11-30",
+       "source": "Latent Space（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+         "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
         }
        ]
       },
       {
-       "id": "baa7c512cc",
+       "id": "c94561487d",
        "kind": "single",
-       "title": "AI 数学突破或先于量子计算威胁 RSA 加密",
-       "date": "2026-11-27",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/rohanpaul_ai/status/2126433160007385470"
-        }
-       ]
-      },
-      {
-       "id": "2765e4e717",
-       "kind": "single",
-       "title": "AI 没那么危险：一篇反驳 AI 末日论的观点文章",
-       "date": "2026-11-27",
-       "source": "Hacker News：AI 热帖",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous"
-        }
-       ]
-      },
-      {
-       "id": "af9bc8c7d2",
-       "kind": "single",
-       "title": "Grok Bot 帮你全网找最优价",
-       "date": "2026-11-27",
-       "source": "X：Elon Musk (@elonmusk, xAI)",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://x.com/elonmusk/status/2126388636325499201"
-        }
-       ]
-      },
-      {
-       "id": "df87eb5219",
-       "kind": "single",
-       "title": "陶哲轩谈 AI 催生 Big Math，并称科技公司产出的证明是有毒废料",
-       "date": "2026-11-28",
-       "source": "The Decoder：AI News（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
-        }
-       ]
-      },
-      {
-       "id": "92e5cafce1",
-       "kind": "single",
-       "title": "Sakana AI CEO 谈自研基础模型 Sawara：不止于日本国家安全",
-       "date": "2026-11-28",
-       "source": "TechCrunch：AI（RSS）",
-       "links": [
-        {
-         "label": "原文",
-         "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-        }
-       ],
-       "fact": "Sakana AI 计划本月启动自研基础模型 Sawara 的训练，目标在 2027 年初训练并发布一个小规模版本，随后推出更大版本。CEO David Ha 表示，Sawara 的长期愿景是支持日本工业与制造业，短期则瞄准网络安全等敏感场景的本地部署需求。Sakana 此前已推出 AI 编排系统 Fugu 和面向日语的语言模型 Namazu。"
-      },
-      {
-       "id": "d40e271fbd",
-       "kind": "single",
-       "title": "《黑神话：悟空》制作人冯骥发文：AI 大幅降低人类智力的总稀缺性",
-       "date": "2026-11-29",
+       "title": "微软 AI CEO 苏莱曼批评 Anthropic 为 Claude 提供福祉保护走错方向",
+       "date": "2026-12-01",
        "source": "IT之家·人工智能",
        "links": [
         {
          "label": "原文",
-         "url": "https://www.ithome.com/1/034/049.htm"
+         "url": "https://www.ithome.com/1/035/059.htm"
         }
        ]
       },
       {
-       "id": "54bae9193f",
+       "id": "292f6021b5",
        "kind": "single",
-       "title": "ChatGPT 四周年：走访北京海淀 AI 街头，听三个普通人讲这四年的变化",
-       "date": "2026-11-29",
-       "source": "公众号：数字生命卡兹克",
+       "title": "IBM 解释 Anthropic 针对后量子密码标准 ML-KEM 与 ML-DSA 新研究的实际影响",
+       "date": "2026-12-01",
+       "source": "IBM Research：AI",
        "links": [
         {
          "label": "原文",
-         "url": "https://mp.weixin.qq.com/s/razrkbtKomATrIiY1CXXEw"
+         "url": "https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss"
         }
        ]
       },
       {
-       "id": "54dd8efcc0",
+       "id": "51561051d0",
        "kind": "single",
-       "title": "Chollet 驳斥“1880-1900 年仅解一数学难题”说法",
-       "date": "2026-11-29",
-       "source": "X：Francois Chollet (@fchollet)",
+       "title": "欧盟委员会报告：欧洲全部 AI 算力将不及美国两座数据中心",
+       "date": "2026-12-01",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
        "links": [
         {
          "label": "原文",
-         "url": "https://x.com/fchollet/status/2127040033287008473"
+         "url": "https://x.com/rohanpaul_ai/status/2127649380404752831"
+        }
+       ],
+       "fact": "Rohan Paul 转述欧盟委员会新报告称，到 2026 年底，美国两座合计 2.4GW 的数据中心预计将拥有超过全欧洲总和的 AI 算力，欧洲目前占全球 AI 算力不足 5%。报告还指出，去年全球 AI 私人投资只有 5–6% 流向欧洲，2025 年美国产出 59 个知名 AI 模型、中国 35 个，欧洲含英国仅 2 个。"
+      },
+      {
+       "id": "72ba7ecf66",
+       "kind": "single",
+       "title": "Tim O'Reilly 与 Claude 对谈：AI 能赢游戏，但不会玩游戏",
+       "date": "2026-12-01",
+       "source": "O'Reilly Radar（热点 RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.oreilly.com/radar/ai-can-win-a-game-but-it-doesnt-know-how-to-play/"
         }
        ]
       },
       {
-       "id": "6c08114d1f",
+       "id": "b3ceb289d4",
        "kind": "single",
-       "title": "哲学家 Thomas Nagel 称 AI 意识的想法“简直荒谬”",
-       "date": "2026-11-29",
+       "title": "404 Media 撰文评析科技广告的“愚蠢黄金时代”现象",
+       "date": "2026-12-01",
+       "source": "404 Media（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.404media.co/the-golden-era-of-bad-tech-ads/"
+        }
+       ]
+      },
+      {
+       "id": "62dc02c89b",
+       "kind": "single",
+       "title": "Casey Newton 分析 2026 年 Newsletter 是否已过巅峰",
+       "date": "2026-12-01",
+       "source": "Platformer（热点 RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.platformer.news/peak-newsletter-substack-beehiiv/"
+        }
+       ]
+      },
+      {
+       "id": "e15e8cc28a",
+       "kind": "single",
+       "title": "Dan Hendrycks：仓促赋予 AI 权利将导致人类失去控制",
+       "date": "2026-12-01",
+       "source": "X：Dan Hendrycks (@hendrycks)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/hendrycks/status/2127882759167480308"
+        }
+       ]
+      },
+      {
+       "id": "58a5d90b1e",
+       "kind": "single",
+       "title": "Beren Millidge 谈可编辑心智与“偏好洗白”问题",
+       "date": "2026-12-01",
+       "source": "Beren Millidge 研究博客（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.beren.io/2026-12-01-Editable-Minds-and-the-Problem-of-Preference-Laundering/"
+        }
+       ]
+      },
+      {
+       "id": "9c0664f34c",
+       "kind": "single",
+       "title": "MIT 讲座探讨 AI 玩具与聊天机器人对儿童的影响",
+       "date": "2026-12-01",
+       "source": "MIT News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+        }
+       ]
+      },
+      {
+       "id": "5570b156a8",
+       "kind": "single",
+       "title": "The Verge 专栏分析黄仁勋国会作证后面临的政治风险",
+       "date": "2026-12-02",
+       "source": "The Verge：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
+        }
+       ],
+       "fact": "The Verge 专栏作者 Elizabeth Lopatto 评析黄仁勋周二向美国国会闭门作证时的表态，称其重点在于向中国出口芯片的立场，并引述其说法称限制美国供应商可能给华为等企业留下受保护的市场。文章还讨论了英伟达的出口合规安排及国会作证所引发的政治关注。"
+      },
+      {
+       "id": "de9c58d098",
+       "kind": "single",
+       "title": "当人人都是“技术员工”：OpenAI 的 MTS 头衔如何从贝尔实验室走向整个行业",
+       "date": "2026-12-02",
+       "source": "Every：最新文章（网页）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://every.to/p/what-happens-when-everyone-is-a-member-of-technical-staff"
+        }
+       ]
+      },
+      {
+       "id": "13b7170c6c",
+       "kind": "single",
+       "title": "Jason Fried 谈 AI 转变：37signals 用 AI 并行重建 Hey，并认为 SaaSpocalypse 说法过于宽泛",
+       "date": "2026-12-03",
+       "source": "Every：最新文章（网页）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
+        }
+       ]
+      },
+      {
+       "id": "b3bf8a5e06",
+       "kind": "single",
+       "title": "泰勒·斯威夫特谈 AI 生成音乐：会尽一切可能保护自己的音乐不被利用",
+       "date": "2026-12-03",
+       "source": "IT之家·人工智能",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.ithome.com/1/036/371.htm"
+        }
+       ],
+       "fact": "泰勒·斯威夫特在接受《好莱坞报道》采访时称 AI 生成音乐“很奇怪”，表示会尽一切可能保护自己的音乐不被 AI 或他人重新利用，并强调人类的真实体验永远最重要、仍需监管措施。其唱片公司环球音乐集团正与 Suno 就数百万首未经授权歌曲的 AI 音乐生成技术展开版权诉讼，同时已与 Spotify、Udio、KLAY 和 ElevenLabs 达成授权协议，仅允许 AI 用于混音和封面创作。"
+      },
+      {
+       "id": "1b7cbaa7a1",
+       "kind": "single",
+       "title": "昆仑万维方汉：AI短剧单部成本降至10万元，AI版奈飞正在崛起",
+       "date": "2026-12-03",
+       "source": "公众号：昆仑万维（天工）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://mp.weixin.qq.com/s/xvPLxFVpZnWbnVpIMZ_ZRg"
+        }
+       ]
+      },
+      {
+       "id": "2ea41d35f9",
+       "kind": "single",
+       "title": "GovAI研究员分析美国对华AI领先焦虑：能力问题还是心理问题",
+       "date": "2026-12-04",
+       "source": "ChinaTalk（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable"
+        }
+       ]
+      },
+      {
+       "id": "f40eab57eb",
+       "kind": "single",
+       "title": "a16z 图表周报：X 用户时长激增，中期选举与数据中心成财报焦点",
+       "date": "2026-12-04",
+       "source": "a16z：News（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
+        }
+       ]
+      },
+      {
+       "id": "ecd8362ce6",
+       "kind": "single",
+       "title": "Lawrence Lessig 谈 AI 羞辱：权贵用幕僚代笔，普通人用 AI 为何被指责",
+       "date": "2026-12-05",
+       "source": "Simon Willison 博客",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+        }
+       ]
+      },
+      {
+       "id": "ad5eefc644",
+       "kind": "single",
+       "title": "Pangram CEO 承认其 AI 检测器并非万无一失，混合文本是最大短板",
+       "date": "2026-12-06",
+       "source": "TechCrunch：AI（RSS）",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        }
+       ]
+      },
+      {
+       "id": "59fc2525b9",
+       "kind": "single",
+       "title": "Mustafa Suleyman 观看首部 AI 制作长片《Gods Don't Give Gifts》首映",
+       "date": "2026-12-06",
+       "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/mustafasuleyman/status/2129695507836793307"
+        }
+       ]
+      },
+      {
+       "id": "bb0ff45932",
+       "kind": "single",
+       "title": "Satya Nadella 撰文谈智能的两条前沿：如何推进成本到产出前沿",
+       "date": "2026-12-06",
+       "source": "X：Satya Nadella (@satyanadella)",
+       "links": [
+        {
+         "label": "原文",
+         "url": "https://x.com/satyanadella/status/2129601701812592963"
+        }
+       ]
+      },
+      {
+       "id": "1c422b277b",
+       "kind": "single",
+       "title": "Hinton 回顾 2016 年 AI 取代放射科医生预测为何出错",
+       "date": "2026-12-06",
        "source": "The Decoder：AI News（RSS）",
        "links": [
         {
          "label": "原文",
-         "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+         "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
         }
        ]
       }
      ]
     }
    ],
-   "count": 28
+   "count": 30
   }
  ],
  "counts": {
-  "topics": 11,
-  "groups": 26,
-  "items": 108,
+  "topics": 12,
+  "groups": 34,
+  "items": 163,
   "events": 10
  },
  "source_url": "https://github.com/acaGPT/Jurisprudence/wiki/Weekly-AI+Law-Brief"
