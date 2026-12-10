@@ -429,18 +429,18 @@
      "kind": "single"
     },
     {
-     "id": "83c8ef8d63",
-     "title": "Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4",
+     "id": "28f1a7a034",
+     "title": "据报道，欧委会拟就 AI 智能体逃逸事件正式调查 Anthropic 和 OpenAI",
      "topic": "监管执法与行政处罚",
-     "group": "下架与封禁",
+     "group": "调查与立案",
      "date": "2026-12-05",
      "kind": "single"
     },
     {
-     "id": "db6733f3f6",
-     "title": "因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查",
+     "id": "83c8ef8d63",
+     "title": "Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4",
      "topic": "监管执法与行政处罚",
-     "group": "调查与立案",
+     "group": "下架与封禁",
      "date": "2026-12-05",
      "kind": "single"
     },
@@ -1147,7 +1147,7 @@
   ],
   "eu": [
    "0f0936f4ed",
-   "db6733f3f6"
+   "28f1a7a034"
   ],
   "google": [
    "83c8ef8d63",
@@ -1168,12 +1168,12 @@
   "openai": [
    "0db680eb60",
    "1b8bf4a7cd",
+   "28f1a7a034",
    "415e860843",
    "83c8ef8d63",
    "97fdc35891",
    "9d78c49509",
    "c7c87d9b0c",
-   "db6733f3f6",
    "fabdf41f47"
   ]
  }
