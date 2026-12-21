@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14 10:49 +0000",
+ "generated_at": "2026-12-21 02:15 +0000",
  "source_repo": "https://github.com/acaGPT/Jurisprudence.wiki",
- "source_commit": "c78a763",
+ "source_commit": "47f4358",
  "source_page": "Weekly-AI+Law-Brief",
  "source_url": "https://github.com/acaGPT/Jurisprudence/wiki/Weekly-AI+Law-Brief",
- "week": "2026-W50",
+ "week": "2026-W51",
  "stats": {
-  "topics": 12,
+  "topics": 11,
   "groups": 31,
-  "items": 150,
-  "events": 10
+  "items": 173,
+  "events": 4
  }
 }

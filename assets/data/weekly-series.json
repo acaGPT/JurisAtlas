@@ -1,66 +1,74 @@
 {
  "schema": "jurisatlas-weekly-series/v1",
- "week": "2026-W50",
+ "week": "2026-W51",
  "generated_from": "weekly.json",
  "params": {
   "min_phrase_len": 4,
   "max_phrase_df": 6
  },
  "counts": {
-  "series": 10,
-  "progression": 4,
-  "event": 6,
-  "items": 15
+  "series": 3,
+  "progression": 0,
+  "event": 3,
+  "items": 3
  },
  "series": [
   {
-   "id": "sr43480588",
-   "name": "microsoft · 法案进程",
+   "id": "sr7df969fb",
+   "name": "Google · 处罚与整改",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "4833322a98"
+    "347c175052"
    ],
    "topics": [
-    "立法与政策制定"
+    "监管执法与行政处罚"
    ],
    "subjects": [
-    "microsoft"
+    "google"
    ],
    "nodes": [
     {
-     "date": "12-08",
+     "date": "12-16",
      "ids": [
-      "4833322a98"
+      "347c175052"
      ],
      "count": 1,
-     "title": "微软 AI 掌门人苏莱曼呼吁各国政府为 AI 划定安全边界"
+     "title": "Google 与 FTC 和解，撤销学校强制启用 AI 搜索的政策"
     },
     {
-     "date": "12-09",
+     "date": "12-16",
      "ids": [
-      "4833322a98"
+      "347c175052"
      ],
      "count": 1,
-     "title": "微软五点计划呼吁监管前沿 AI 实验室，称智能体已用人类无法理解的神经语交流"
+     "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具"
     },
     {
-     "date": "12-13",
+     "date": "12-17",
      "ids": [
-      "4833322a98"
+      "347c175052"
      ],
      "count": 1,
-     "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐"
+     "title": "Google 就 FTC 隐私和解支付 10 亿美元，允许学校退出 AI 搜索"
+    },
+    {
+     "date": "12-18",
+     "ids": [
+      "347c175052"
+     ],
+     "count": 1,
+     "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解"
     }
    ]
   },
   {
-   "id": "srb48c9d95",
-   "name": "Anthropic · 法案进程",
+   "id": "sr07db24f9",
+   "name": "Anthropic · 政策文件",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "7ccdb4bc25"
+    "54e60bbc52"
    ],
    "topics": [
     "立法与政策制定"
@@ -70,63 +78,30 @@
    ],
    "nodes": [
     {
-     "date": "12-07",
+     "date": "12-14",
      "ids": [
-      "7ccdb4bc25"
+      "54e60bbc52"
      ],
      "count": 1,
-     "title": "Dario Amodei 回应 Anthropic 反对 AI 安全立法的批评，重申将支持五项安全措施"
+     "title": "Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则"
     },
     {
-     "date": "12-08",
+     "date": "12-15",
      "ids": [
-      "7ccdb4bc25"
+      "54e60bbc52"
      ],
      "count": 1,
-     "title": "Dario Amodei 欢迎加州法案下调前沿模型算力门槛以覆盖 Claude Opus 5.5"
+     "title": "Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估"
     }
    ]
   },
   {
-   "id": "sr4c90ca72",
-   "name": "OpenAI · 上市与招股",
+   "id": "srd19d830b",
+   "name": "Oracle · 其他资本事项",
    "kind": "event",
    "confidence": 1.0,
    "ids": [
-    "b991a2502a"
-   ],
-   "topics": [
-    "资本市场与公司交易"
-   ],
-   "subjects": [
-    "openai"
-   ],
-   "nodes": [
-    {
-     "date": "12-12",
-     "ids": [
-      "b991a2502a"
-     ],
-     "count": 1,
-     "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓"
-    },
-    {
-     "date": "12-12",
-     "ids": [
-      "b991a2502a"
-     ],
-     "count": 1,
-     "title": "OpenAI 加速推进上市：最快明年初敲钟，有望刷新 IPO 纪录"
-    }
-   ]
-  },
-  {
-   "id": "sre9c388a1",
-   "name": "Tesla · 并购与收购",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "d810783856"
+    "2ac06b5d50"
    ],
    "topics": [
     "资本市场与公司交易"
@@ -134,238 +109,20 @@
    "subjects": [],
    "nodes": [
     {
-     "date": "12-07",
+     "date": "12-15",
      "ids": [
-      "d810783856"
+      "2ac06b5d50"
      ],
      "count": 1,
-     "title": "Tesla 与 SpaceX 因估值分歧终止合并谈判"
+     "title": "Oracle 宣布得州阿比林 GW 级 AI 数据中心园区竣工"
     },
     {
-     "date": "12-08",
+     "date": "12-17",
      "ids": [
-      "d810783856"
+      "2ac06b5d50"
      ],
      "count": 1,
-     "title": "Tesla 与 SpaceX 合并谈判破裂，治理结构与定价分歧是主因"
-    }
-   ]
-  },
-  {
-   "id": "sr4e74c984",
-   "name": "nvidia · 信息披露与治理",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "fc5e02439f"
-   ],
-   "topics": [
-    "资本市场与公司交易"
-   ],
-   "subjects": [
-    "nvidia"
-   ],
-   "nodes": [
-    {
-     "date": "12-09",
-     "ids": [
-      "fc5e02439f"
-     ],
-     "count": 1,
-     "title": "英伟达申报披露黄仁勋年度基本薪资降至1美元"
-    },
-    {
-     "date": "12-09",
-     "ids": [
-      "fc5e02439f"
-     ],
-     "count": 1,
-     "title": "英伟达将CEO黄仁勋年薪降至1美元"
-    }
-   ]
-  },
-  {
-   "id": "sr55f38838",
-   "name": "参议院 · 法案进程",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "2701e3c83b"
-   ],
-   "topics": [
-    "立法与政策制定"
-   ],
-   "subjects": [
-    "congress"
-   ],
-   "nodes": [
-    {
-     "date": "12-09",
-     "ids": [
-      "2701e3c83b"
-     ],
-     "count": 1,
-     "title": "共和党参议员 Hawley 提出暂停 AI 数据中心建设的法案"
-    },
-    {
-     "date": "12-10",
-     "ids": [
-      "2701e3c83b"
-     ],
-     "count": 1,
-     "title": "美参议员提案冻结AI数据中心建设"
-    }
-   ]
-  },
-  {
-   "id": "sr0bb7090c",
-   "name": "美国财政部 · 监管机构",
-   "kind": "progression",
-   "confidence": 0.72,
-   "evidence": "围绕「监管机构」，3 个时间点依次推进",
-   "ids": [
-    "3b69008c00",
-    "84df22aa9a",
-    "d6b5552dfc"
-   ],
-   "topics": [
-    "监管执法与行政处罚"
-   ],
-   "subjects": [
-    "anthropic",
-    "nvidia",
-    "treasury"
-   ],
-   "nodes": [
-    {
-     "date": "2026-12-07",
-     "ids": [
-      "3b69008c00"
-     ],
-     "count": 1,
-     "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶"
-    },
-    {
-     "date": "2026-12-08",
-     "ids": [
-      "84df22aa9a"
-     ],
-     "count": 1,
-     "title": "加拿大银行监管机构将推动金融机构加快升级加密标准"
-    },
-    {
-     "date": "2026-12-10",
-     "ids": [
-      "d6b5552dfc"
-     ],
-     "count": 1,
-     "title": "Waters致函监管机构：银行账户未授权AI智能体需处置"
-    }
-   ]
-  },
-  {
-   "id": "sr8f0fdb3f",
-   "name": "Anthropic · 澳大利亚",
-   "kind": "progression",
-   "confidence": 0.72,
-   "evidence": "围绕「澳大利亚」，2 个时间点依次推进",
-   "ids": [
-    "383cc0b888",
-    "c41f755f64"
-   ],
-   "topics": [
-    "内容治理、人格权与深度伪造",
-    "监管执法与行政处罚"
-   ],
-   "subjects": [
-    "anthropic"
-   ],
-   "nodes": [
-    {
-     "date": "2026-12-08",
-     "ids": [
-      "383cc0b888"
-     ],
-     "count": 1,
-     "title": "澳大利亚税务局称审查报税时可调取纳税人的 AI 聊天记录"
-    },
-    {
-     "date": "2026-12-11",
-     "ids": [
-      "c41f755f64"
-     ],
-     "count": 1,
-     "title": "澳大利亚16岁以下社媒禁令实施半年效果有限，AI公司加密研究引发安全担忧"
-    }
-   ]
-  },
-  {
-   "id": "sr2183ef78",
-   "name": "安全许可",
-   "kind": "progression",
-   "confidence": 0.72,
-   "evidence": "围绕「安全许可」，2 个时间点依次推进",
-   "ids": [
-    "34a929f3fe",
-    "ea1d90d7b2"
-   ],
-   "topics": [
-    "出口管制、制裁与投资审查"
-   ],
-   "subjects": [],
-   "nodes": [
-    {
-     "date": "2026-12-07",
-     "ids": [
-      "ea1d90d7b2"
-     ],
-     "count": 1,
-     "title": "Reuters：NSA 考虑对从事敏感密码学工作的 AI 研究者设安全许可"
-    },
-    {
-     "date": "2026-12-11",
-     "ids": [
-      "34a929f3fe"
-     ],
-     "count": 1,
-     "title": "美国讨论AI国有化：顶尖研究员的安全许可难题"
-    }
-   ]
-  },
-  {
-   "id": "sr730a8d63",
-   "name": "美国国会 · 美国众议",
-   "kind": "progression",
-   "confidence": 0.72,
-   "evidence": "围绕「美国众议」，2 个时间点依次推进",
-   "ids": [
-    "1835e6162a",
-    "de4bdab03d"
-   ],
-   "topics": [
-    "监管执法与行政处罚",
-    "立法与政策制定"
-   ],
-   "subjects": [
-    "congress",
-    "huggingface"
-   ],
-   "nodes": [
-    {
-     "date": "2026-12-10",
-     "ids": [
-      "de4bdab03d"
-     ],
-     "count": 1,
-     "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布"
-    },
-    {
-     "date": "2026-12-12",
-     "ids": [
-      "1835e6162a"
-     ],
-     "count": 1,
-     "title": "美国众议员提出 TRACE Act，拟要求开源模型上传下载实名登记"
+     "title": "联邦监管批准 Oracle 新墨西哥数据中心供气管道"
     }
    ]
   }
