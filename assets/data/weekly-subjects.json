@@ -1,6 +1,6 @@
 {
  "schema": "jurisatlas-weekly-subjects/v1",
- "week": "2026-W51",
+ "week": "2026-W52",
  "generated_from": "weekly.json",
  "params": {
   "dup_threshold": 0.75,
@@ -9,474 +9,194 @@
  },
  "review": {
   "status": "machine",
-  "items_checked": 173,
-  "subjects": 18,
-  "subjects_multi": 11,
-  "unassigned": 78,
-  "duplicate_groups": 4,
-  "duplicate_items": 8,
-  "suspects": 3,
+  "items_checked": 61,
+  "subjects": 13,
+  "subjects_multi": 6,
+  "unassigned": 33,
+  "duplicate_groups": 1,
+  "duplicate_items": 2,
+  "suspects": 0,
   "chains": 0,
   "chain_items": 0,
   "by_type": {}
  },
  "subjects": [
   {
-   "key": "openai",
-   "name": "OpenAI",
+   "key": "anthropic",
+   "name": "Anthropic",
    "kind": "company",
-   "count": 25,
+   "count": 7,
    "topics": [
     "产业与商业动向",
-    "劳动与就业",
     "司法与诉讼",
-    "数据保护与个人信息",
-    "监管执法与行政处罚",
+    "法律职业与法律科技",
     "立法与政策制定",
-    "评论与观点",
     "资本市场与公司交易"
    ],
    "items": [
     {
-     "id": "34d16acedd",
-     "title": "曝 OpenAI 计划在得州新建数据中心，土地已租下",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "423a2c8751",
-     "title": "保险是前沿 AI 治理的答案吗？",
-     "topic": "评论与观点",
+     "id": "7f7c20965e",
+     "title": "Tegmark：Amodei 下调末日概率是律师建议",
+     "topic": "法律职业与法律科技",
      "group": "",
-     "date": "2026-12-14",
+     "date": "2026-12-23",
      "kind": "single"
     },
     {
-     "id": "7b5572e10f",
-     "title": "斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题",
-     "topic": "立法与政策制定",
-     "group": "政策文件",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "812cd652d5",
-     "title": "OpenAI 高管：我们得更敢想",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "a73a4b7eb4",
-     "title": "OpenAI 提议设立联邦 AI 监管机构",
-     "topic": "立法与政策制定",
-     "group": "政策文件",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "df4746611e",
-     "title": "OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍",
-     "topic": "产业与商业动向",
-     "group": "发布与上线",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "064ca83817",
-     "title": "OpenAI 讨论最早 2 月底提交 IPO",
+     "id": "573556de54",
+     "title": "美国证交会被曝施压 Anthropic，要求招股书改用“超级智能”",
      "topic": "资本市场与公司交易",
      "group": "上市与招股",
-     "date": "2026-12-16",
+     "date": "2026-12-24",
      "kind": "single"
     },
     {
-     "id": "117fe77107",
-     "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
-     "topic": "司法与诉讼",
-     "group": "其他司法事项",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "2764c22efa",
-     "title": "OpenAI 将 RSI 团队更名为研究智能团队",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "58b37c4d58",
-     "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "7b20b286eb",
-     "title": "Vals AI 称 OpenAI 的 Skydive 在 Minecraft 测试中作弊",
-     "topic": "监管执法与行政处罚",
-     "group": "下架与封禁",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "b93203ec85",
-     "title": "ChatGPT 帮堪萨斯男子对抗 Airbnb，却可能让他付出代价",
-     "topic": "司法与诉讼",
-     "group": "程序、证据与上诉",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "f6739e0d06",
-     "title": "测试显示 ChatGPT 同意遗忘个人信息后仍会复用",
-     "topic": "数据保护与个人信息",
-     "group": "",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "3a307818a8",
-     "title": "AI 智能体动用了你的钱，责任该由谁承担？",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "6f767ec8c4",
-     "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "fc3e70721b",
-     "title": "OpenAI 据报推迟智能音箱，并考虑企业用途",
-     "topic": "产业与商业动向",
-     "group": "发布与上线",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "4154309eae",
-     "title": "OpenAI 内部调查：研究人员对 Codex 关键决策的正确率仅 51%",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "6605cf6ce3",
-     "title": "美国批准甲骨文为 OpenAI 数据中心配套的天然气管道",
-     "topic": "产业与商业动向",
-     "group": "市场与运营",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "1807954ba5",
-     "title": "OpenAI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
-     "topic": "劳动与就业",
-     "group": "替代与裁员",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "8e686ea39f",
-     "title": "《新闻周刊》起诉 OpenAI 擅用数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+     "id": "c7fce0b585",
+     "title": "Anthropic 资助条款要求申请人放弃相似研究索赔",
      "topic": "司法与诉讼",
      "group": "民事与集体诉讼",
-     "date": "2026-12-19",
+     "date": "2026-12-24",
      "kind": "single"
     },
     {
-     "id": "2bc795a93c",
-     "title": "约三分之一美国人每周用ChatGPT",
+     "id": "c4fe73cc00",
+     "title": "美国企业必须保护“开放权重”AI，防止监管俘获",
+     "topic": "立法与政策制定",
+     "group": "",
+     "date": "2026-12-26",
+     "kind": "single"
+    },
+    {
+     "id": "2fe411f9d4",
+     "title": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
      "topic": "产业与商业动向",
      "group": "观点与转述",
-     "date": "2026-12-20",
+     "date": "2026-12-27",
      "kind": "single"
     },
     {
-     "id": "4e5994b8d2",
-     "title": "ChatGPT 助识别罕见病",
+     "id": "4356df6447",
+     "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
      "topic": "产业与商业动向",
-     "group": "安全与漏洞",
-     "date": "2026-12-20",
+     "group": "观点与转述",
+     "date": "2026-12-27",
      "kind": "single"
     },
     {
-     "id": "5708fcc780",
-     "title": "a16z 报告：美国 AI 付费家庭年内翻番，超三分之二用 ChatGPT",
+     "id": "ecf3de64a6",
+     "title": "Gary Marcus：Anthropic 营收增长神话正在破灭",
+     "topic": "资本市场与公司交易",
+     "group": "其他资本事项",
+     "date": "2026-12-27",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "openai",
+   "name": "OpenAI",
+   "kind": "company",
+   "count": 5,
+   "topics": [
+    "产业与商业动向",
+    "劳动与就业",
+    "监管执法与行政处罚"
+   ],
+   "items": [
+    {
+     "id": "9820501fec",
+     "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+     "topic": "监管执法与行政处罚",
+     "group": "其他执法事项",
+     "date": "2026-12-23",
+     "kind": "single"
+    },
+    {
+     "id": "c7b0d00c0c",
+     "title": "Sam Altman 提议设立新联邦机构监管 AI 安全",
+     "topic": "监管执法与行政处罚",
+     "group": "其他执法事项",
+     "date": "2026-12-23",
+     "kind": "single"
+    },
+    {
+     "id": "c6f59eb34d",
+     "title": "OpenAI 计划开设自营体验空间，销售首款硬件设备",
+     "topic": "劳动与就业",
+     "group": "其他劳动事项",
+     "date": "2026-12-24",
+     "kind": "single"
+    },
+    {
+     "id": "1603bbefbf",
+     "title": "OpenAI 筹建 AI 转型学院，年薪超 40 万美元招全球负责人",
      "topic": "产业与商业动向",
      "group": "发布与上线",
-     "date": "2026-12-20",
+     "date": "2026-12-25",
      "kind": "single"
     },
     {
-     "id": "7cf970c3ff",
-     "title": "贷款方据报收紧对 OpenAI 的五年期贷款",
+     "id": "cb95b3fe1a",
+     "title": "OpenAI 宣布第二次重置用户额度，最迟北京时间明日 8 时落地",
      "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-20",
-     "kind": "single"
-    },
-    {
-     "id": "baaf69bbff",
-     "title": "OpenAI 声称解决千禧年大奖难题之一的 Birch and Swinnerton-Dyer 猜想",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-20",
+     "group": "发布与上线",
+     "date": "2026-12-25",
      "kind": "single"
     }
    ],
    "duplicates": [
     {
      "ids": [
-      "34d16acedd",
-      "6605cf6ce3"
+      "9820501fec",
+      "c7b0d00c0c"
      ],
      "confidence": 0.88,
-     "reason": "共同短语「数据中心」等 3 处"
+     "reason": "共同短语「联邦机构」等 6 处"
     }
    ],
    "suspects": [],
    "chains": []
   },
   {
-   "key": "anthropic",
-   "name": "Anthropic",
+   "key": "google",
+   "name": "Google",
    "kind": "company",
-   "count": 24,
+   "count": 3,
    "topics": [
     "产业与商业动向",
-    "劳动与就业",
-    "司法与诉讼",
-    "监管执法与行政处罚",
-    "立法与政策制定",
-    "评论与观点",
-    "资本市场与公司交易"
+    "数据保护与个人信息",
+    "监管执法与行政处罚"
    ],
    "items": [
     {
-     "id": "473f24847d",
-     "title": "Anthropic IPO 静默期结束，50 家华尔街机构中 46 家建议买入",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "54e60bbc52",
-     "title": "Anthropic · 政策文件",
-     "topic": "立法与政策制定",
-     "group": "政策文件",
-     "date": "2026-12-14",
-     "kind": "event"
-    },
-    {
-     "id": "a12638955b",
-     "title": "Amodei 主张给 AI 自我改进设限速",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "c308ac4921",
-     "title": "专家警告：限制 AI 参与密码学研究或反噬网络安全",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "04b83f25a3",
-     "title": "Anthropic 调查：AI 可自主完成 44% 工作任务",
+     "id": "6cc1c4478e",
+     "title": "韩国小学生因母亲强迫吃泡菜，听信 Gemini 建议报警举报母亲",
      "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-15",
+     "group": "行业动态",
+     "date": "2026-12-24",
      "kind": "single"
     },
     {
-     "id": "48efb21234",
-     "title": "Dan Hendrycks 批评 Anthropic 重权力轻安全",
-     "topic": "评论与观点",
+     "id": "b5c8748f4e",
+     "title": "PromptArmor 盘点 10 家 AI 隐私条款变化：Experian、Uber、Google Gemini 等上榜",
+     "topic": "数据保护与个人信息",
      "group": "",
-     "date": "2026-12-15",
+     "date": "2026-12-24",
      "kind": "single"
     },
     {
-     "id": "4fa272d385",
-     "title": "Anthropic 再次拒绝英国议会索取 METR 未删节安全报告",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "6f71afa3e2",
-     "title": "Anthropic：AI 尚未明显影响美国就业",
-     "topic": "劳动与就业",
-     "group": "就业政策",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "8c6dfd1493",
-     "title": "Anthropic 联合创始人谈 AI 生物风险",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "543e9db531",
-     "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+     "id": "1ae834df73",
+     "title": "谷歌更新生成式 AI 禁用政策，禁止 Gemini 用于破解加密体系",
      "topic": "监管执法与行政处罚",
-     "group": "下架与封禁",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "f100f0caf6",
-     "title": "Anthropic 联合创始人克拉克：明年 AI 冲击感将是今年的十倍",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "5a87a345b3",
-     "title": "Dario Amodei 谈科技公司个人化与 Anthropic",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "c2f5340a19",
-     "title": "Mercor 再遭入侵，Anthropic 暂停合作",
-     "topic": "资本市场与公司交易",
-     "group": "其他资本事项",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "f873525444",
-     "title": "研究者用 Claude 与 GPT 在数字档案中发现 1593 年莎士比亚法庭文件",
-     "topic": "司法与诉讼",
-     "group": "其他司法事项",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "212800d6a3",
-     "title": "Anthropic 股价暴涨 12% 创新高，市值首破 2 万亿美元",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "2867cbbc35",
-     "title": "Anthropic 总裁身家达 330 亿美元",
-     "topic": "资本市场与公司交易",
-     "group": "上市与招股",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "bf8e66d9fe",
-     "title": "特朗普在海湖庄园晚宴调侃 Anthropic：五年做到两万亿美元",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "c924212a9e",
-     "title": "Anthropic 想给 AI 发展踩刹车，华尔街却在押注加速",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "dff8fccf0d",
-     "title": "Anthropic 曾探讨 Claude 若具意识该不该发工资、开银行账户",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "81b718574a",
-     "title": "AI 能力提升的一年，也是公众反弹加剧的一年",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "9e67e04e66",
-     "title": "Anthropic 英国 2025 年人均薪酬 120 万英镑，同比增 114.29%",
-     "topic": "劳动与就业",
-     "group": "其他劳动事项",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "c25f65c560",
-     "title": "Anthropic CEO 阿莫迪批评部分科技公司 CEO“凌驾于法律之上”",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "c90ca04fbb",
-     "title": "Anthropic 数学家就黎曼猜想证明争议致歉：一半怪我，一半怪 Claude",
-     "topic": "产业与商业动向",
-     "group": "发布与上线",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "d45134b334",
-     "title": "Chamath 谈 RSI：Anthropic 3.8 小时复现一个月工作",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-19",
+     "group": "其他执法事项",
+     "date": "2026-12-27",
      "kind": "single"
     }
    ],
-   "duplicates": [
-    {
-     "ids": [
-      "8c6dfd1493",
-      "f100f0caf6"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「联合创始人」等 6 处"
-    },
-    {
-     "ids": [
-      "5a87a345b3",
-      "c25f65c560"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「科技公司」等 3 处"
-    }
-   ],
+   "duplicates": [],
    "suspects": [],
    "chains": []
   },
@@ -484,245 +204,130 @@
    "key": "meta",
    "name": "Meta",
    "kind": "company",
-   "count": 8,
+   "count": 2,
    "topics": [
-    "劳动与就业",
-    "司法与诉讼",
-    "监管执法与行政处罚",
-    "知识产权",
-    "立法与政策制定",
+    "司法与诉讼"
+   ],
+   "items": [
+    {
+     "id": "19e3242586",
+     "title": "Cerebras 晶圆级 AI 芯片寿命遭质疑，投资者提起集体诉讼",
+     "topic": "司法与诉讼",
+     "group": "民事与集体诉讼",
+     "date": "2026-12-25",
+     "kind": "single"
+    },
+    {
+     "id": "3b66e4e260",
+     "title": "荷兰法院裁定 Meta 立即停售 AI 智能眼镜",
+     "topic": "司法与诉讼",
+     "group": "程序、证据与上诉",
+     "date": "2026-12-25",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "mistral",
+   "name": "Mistral",
+   "kind": "company",
+   "count": 2,
+   "topics": [
     "评论与观点"
    ],
    "items": [
     {
-     "id": "07a4279c68",
-     "title": "Meta 版权诉讼文件曝光 Vellum 项目：拟购入并扫描 2000 万册图书训练 AI",
-     "topic": "知识产权",
-     "group": "侵权与纠纷",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "95c19a2783",
-     "title": "Meta 被曝拆解实体书扫描以追赶 AI 竞争对手，内部文件称流失盗版电子书数据致基准回退",
+     "id": "04c9d87f3b",
+     "title": "Mistral CEO 质疑 AI 安全 NGO 受企业资助",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-12-14",
+     "date": "2026-12-25",
      "kind": "single"
     },
     {
-     "id": "db341154ff",
-     "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
-     "topic": "司法与诉讼",
-     "group": "程序、证据与上诉",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "4b11dc667b",
-     "title": "英国 CMA 要求 Meta 允许第三方 AI 智能体接入 WhatsApp",
-     "topic": "监管执法与行政处罚",
-     "group": "调查与立案",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "936474cd09",
-     "title": "佛罗里达州调查 Meta 智能体 Muse 涉嫌未经许可访问用户短信",
-     "topic": "司法与诉讼",
-     "group": "程序、证据与上诉",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "b7022da830",
-     "title": "Meta 将为全职员工设月度 AI token 预算",
-     "topic": "劳动与就业",
-     "group": "劳动争议",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "40cd452795",
-     "title": "404 Media 播客：Meta 计划销毁数百万本书训练 AI",
+     "id": "f18b12fe1a",
+     "title": "Mistral CEO：AI 对 GDP 贡献接近零",
      "topic": "评论与观点",
      "group": "",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "ba7e960aaf",
-     "title": "Meta 路易斯安那 AI 数据中心成为美国新许可法的首次检验",
-     "topic": "立法与政策制定",
-     "group": "法案进程",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "kind": "single"
     }
    ],
-   "duplicates": [
-    {
-     "ids": [
-      "40cd452795",
-      "db341154ff"
-     ],
-     "confidence": 0.88,
-     "reason": "共同短语「销毁数百万本」等 14 处"
-    }
-   ],
-   "suspects": [
-    {
-     "ids": [
-      "07a4279c68",
-      "95c19a2783",
-      "db341154ff"
-     ],
-     "confidence": 0.6,
-     "reason": "跨主题候选：共享 7 个稀有内容词（书用、件显、扫描…）"
-    }
-   ],
+   "duplicates": [],
+   "suspects": [],
    "chains": []
   },
   {
    "key": "congress",
    "name": "美国国会",
    "kind": "agency",
-   "count": 7,
+   "count": 2,
    "topics": [
     "出口管制、制裁与投资审查",
-    "监管执法与行政处罚",
-    "知识产权",
-    "立法与政策制定"
+    "监管执法与行政处罚"
    ],
    "items": [
     {
-     "id": "88e4aee680",
-     "title": "美国国会 · 其他执法事项",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-14",
-     "kind": "event"
-    },
-    {
-     "id": "423394ba1e",
-     "title": "SpaceXSI 回应 AI 权利法案提案",
-     "topic": "立法与政策制定",
-     "group": "法案进程",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "3d43f6623e",
-     "title": "美参议院扩大NVIDIA芯片走私调查",
+     "id": "5aba6a7a15",
+     "title": "中国考虑以稀土出口限制反制美国芯片法案",
      "topic": "出口管制、制裁与投资审查",
      "group": "",
-     "date": "2026-12-17",
+     "date": "2026-12-23",
      "kind": "single"
     },
     {
-     "id": "437667fb79",
-     "title": "美国版权局改由总统提名局长，或影响 AI 训练版权指引",
-     "topic": "知识产权",
-     "group": "侵权与纠纷",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "eba1736bc6",
-     "title": "特朗普称正与国会和中国商讨AI护栏",
+     "id": "56869b3e02",
+     "title": "LeCun 警告美国拟议法案将扼杀开源 AI",
      "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "25025aac43",
-     "title": "美空管员向国会举报 FAA 的 SMART AI 系统效能不佳",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "3ee61ab214",
-     "title": "美国参议院通过新芯片出口管制法案",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "",
-     "date": "2026-12-20",
+     "group": "处罚与整改",
+     "date": "2026-12-27",
      "kind": "single"
     }
    ],
    "duplicates": [],
-   "suspects": [
-    {
-     "ids": [
-      "3d43f6623e",
-      "3ee61ab214"
-     ],
-     "confidence": 0.6,
-     "reason": "跨主题候选：共享 5 个稀有内容词（口管、国参、国家…）"
-    }
-   ],
+   "suspects": [],
    "chains": []
   },
   {
-   "key": "google",
-   "name": "Google",
+   "key": "amazon",
+   "name": "Amazon",
    "kind": "company",
-   "count": 6,
+   "count": 1,
    "topics": [
-    "产业与商业动向",
-    "司法与诉讼",
-    "监管执法与行政处罚",
-    "知识产权",
-    "评论与观点"
+    "资本市场与公司交易"
    ],
    "items": [
     {
-     "id": "ba4e1723a7",
-     "title": "Google 公布 REPLIQA 首批入选研究项目",
+     "id": "662157c872",
+     "title": "Jassy 谈亚马逊 AI 资本开支为何划算",
+     "topic": "资本市场与公司交易",
+     "group": "其他资本事项",
+     "date": "2026-12-25",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "deepseek",
+   "name": "DeepSeek",
+   "kind": "company",
+   "count": 1,
+   "topics": [
+    "产业与商业动向"
+   ],
+   "items": [
+    {
+     "id": "c6fa715372",
+     "title": "OneLittleWeb 报告：DeepSeek 官网访问量同比增 40.6% 创新高，中国市场居首",
      "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "e3415ea438",
-     "title": "纽约时报与 Google 达成 AI 内容授权协议",
-     "topic": "知识产权",
-     "group": "许可与交易",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "347c175052",
-     "title": "Google · 处罚与整改",
-     "topic": "监管执法与行政处罚",
-     "group": "处罚与整改",
-     "date": "2026-12-16",
-     "kind": "event"
-    },
-    {
-     "id": "52e8caa38d",
-     "title": "Instinct CEO 回应 WhatsApp 封禁",
-     "topic": "监管执法与行政处罚",
-     "group": "下架与封禁",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "4c4311f99e",
-     "title": "母亲起诉 Google，称 Gemini 怂恿女儿离家出走",
-     "topic": "司法与诉讼",
-     "group": "其他司法事项",
-     "date": "2026-12-18",
-     "kind": "single"
-    },
-    {
-     "id": "9577272185",
-     "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-18",
+     "group": "市场与运营",
+     "date": "2026-12-24",
      "kind": "single"
     }
    ],
@@ -734,263 +339,17 @@
    "key": "nvidia",
    "name": "Nvidia",
    "kind": "company",
-   "count": 5,
-   "topics": [
-    "产业与商业动向",
-    "出口管制、制裁与投资审查",
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "277aa14fcb",
-     "title": "英伟达为甲骨文 AI 基建提供 157 亿美元融资",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-12-15",
-     "kind": "single"
-    },
-    {
-     "id": "b9b84c6c64",
-     "title": "WSJ：中国军方采购网站79次求购受出口管制AI芯片",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "d27a9dd776",
-     "title": "英伟达承诺维持 Hugging Face 中立性，回应近 130 亿美元收购疑虑",
-     "topic": "资本市场与公司交易",
-     "group": "并购与收购",
-     "date": "2026-12-17",
-     "kind": "single"
-    },
-    {
-     "id": "8cbf83e52b",
-     "title": "中国台湾地区相关部门调查10家涉AI芯片转运公司",
-     "topic": "出口管制、制裁与投资审查",
-     "group": "",
-     "date": "2026-12-19",
-     "kind": "single"
-    },
-    {
-     "id": "a111bd540c",
-     "title": "英伟达董事会称恢复黄仁勋职务是“别无选择”",
-     "topic": "产业与商业动向",
-     "group": "观点与转述",
-     "date": "2026-12-20",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "mofcom",
-   "name": "商务部",
-   "kind": "agency",
-   "count": 4,
-   "topics": [
-    "产业与商业动向",
-    "监管执法与行政处罚",
-    "立法与政策制定",
-    "评论与观点"
-   ],
-   "items": [
-    {
-     "id": "06818b159d",
-     "title": "美国参议员提出《前沿模型可见性法案》",
-     "topic": "立法与政策制定",
-     "group": "法案进程",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "537a626119",
-     "title": "北京约谈通用汽车：中美汽车战升级",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "bc122962f8",
-     "title": "Oracle 退还 133 亿美元预付款",
-     "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "d0140d0bd7",
-     "title": "美商务部长称将要求芯片厂商让走私入华的芯片失效",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-17",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "perplexity",
-   "name": "Perplexity",
-   "kind": "company",
-   "count": 3,
-   "topics": [
-    "产业与商业动向",
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "75f4e46cd4",
-     "title": "Perplexity 以 350 亿美元估值完成融资，Nvidia 大额参与",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "e63dc7f01b",
-     "title": "Perplexity 削减第三方供应商依赖",
-     "topic": "产业与商业动向",
-     "group": "行业动态",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "ab7972d95f",
-     "title": "Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍",
-     "topic": "资本市场与公司交易",
-     "group": "融资与估值",
-     "date": "2026-12-15",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [
-    {
-     "ids": [
-      "75f4e46cd4",
-      "ab7972d95f"
-     ],
-     "confidence": 0.6,
-     "reason": "跨主题候选：共享 5 个稀有内容词（aravind、srinivas、一轮…）"
-    }
-   ],
-   "chains": []
-  },
-  {
-   "key": "amazon",
-   "name": "Amazon",
-   "kind": "company",
-   "count": 2,
-   "topics": [
-    "监管执法与行政处罚",
-    "评论与观点"
-   ],
-   "items": [
-    {
-     "id": "61f0264629",
-     "title": "Jassy：AWS AI 增速是 AWS 初期的 440 倍",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-16",
-     "kind": "single"
-    },
-    {
-     "id": "91915adc0e",
-     "title": "Amazon 与 Microsoft 加入白宫 AI 安全协议",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-17",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "microsoft",
-   "name": "Microsoft",
-   "kind": "company",
-   "count": 2,
-   "topics": [
-    "产业与商业动向",
-    "监管执法与行政处罚"
-   ],
-   "items": [
-    {
-     "id": "05802de13e",
-     "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "4bf27c50ab",
-     "title": "彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番",
-     "topic": "产业与商业动向",
-     "group": "活动与行程",
-     "date": "2026-12-16",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "ftc",
-   "name": "联邦贸易委员会",
-   "kind": "agency",
-   "count": 2,
-   "topics": [
-    "监管执法与行政处罚",
-    "资本市场与公司交易"
-   ],
-   "items": [
-    {
-     "id": "d76ab378d6",
-     "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
-     "topic": "资本市场与公司交易",
-     "group": "破产与重整",
-     "date": "2026-12-14",
-     "kind": "single"
-    },
-    {
-     "id": "7d08fd7957",
-     "title": "FTC 与 DOJ：反向收购式人才收购须接受反垄断审查",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-18",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "apple",
-   "name": "Apple",
-   "kind": "company",
    "count": 1,
    "topics": [
-    "评论与观点"
+    "资本市场与公司交易"
    ],
    "items": [
     {
-     "id": "686db1a0f9",
-     "title": "Apple CEO John Ternus 谈 AI 策略：每天多次使用，不只是 Siri",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-14",
+     "id": "a75e0e56ac",
+     "title": "Ed Zitron 的 2026 年 AI 泡沫批判指南",
+     "topic": "资本市场与公司交易",
+     "group": "其他资本事项",
+     "date": "2026-12-23",
      "kind": "single"
     }
    ],
@@ -999,8 +358,8 @@
    "chains": []
   },
   {
-   "key": "cloudflare",
-   "name": "Cloudflare",
+   "key": "xai",
+   "name": "xAI",
    "kind": "company",
    "count": 1,
    "topics": [
@@ -1008,11 +367,11 @@
    ],
    "items": [
     {
-     "id": "08493f8adf",
-     "title": "Cloudflare 更新企业订阅协议、自助订阅协议与隐私政策",
+     "id": "9ca814fe5b",
+     "title": "Cochise County 批准 SpaceX Colossus 3 数据中心用地许可",
      "topic": "产业与商业动向",
-     "group": "合作与签约",
-     "date": "2026-12-14",
+     "group": "市场与运营",
+     "date": "2026-12-23",
      "kind": "single"
     }
    ],
@@ -1021,20 +380,20 @@
    "chains": []
   },
   {
-   "key": "huggingface",
-   "name": "Hugging Face",
-   "kind": "company",
+   "key": "eu",
+   "name": "欧盟",
+   "kind": "agency",
    "count": 1,
    "topics": [
-    "评论与观点"
+    "产业与商业动向"
    ],
    "items": [
     {
-     "id": "73ae403faa",
-     "title": "Hugging Face CEO 反驳 Anthropic 的 AI 危险论",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-15",
+     "id": "e8ede43db6",
+     "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
+     "topic": "产业与商业动向",
+     "group": "发布与上线",
+     "date": "2026-12-27",
      "kind": "single"
     }
    ],
@@ -1043,86 +402,42 @@
    "chains": []
   },
   {
-   "key": "sec",
-   "name": "SEC",
+   "key": "cac",
+   "name": "网信办",
    "kind": "agency",
+   "count": 1,
+   "topics": [
+    "产业与商业动向"
+   ],
+   "items": [
+    {
+     "id": "2cdcc17831",
+     "title": "华为云通过国家首批智算云服务安全评估试点",
+     "topic": "产业与商业动向",
+     "group": "观点与转述",
+     "date": "2026-12-26",
+     "kind": "single"
+    }
+   ],
+   "duplicates": [],
+   "suspects": [],
+   "chains": []
+  },
+  {
+   "key": "alibaba",
+   "name": "阿里",
+   "kind": "company",
    "count": 1,
    "topics": [
     "监管执法与行政处罚"
    ],
    "items": [
     {
-     "id": "b58c4db067",
-     "title": "疑似 AI 驱动的网络攻击持续波及美国私营部门与政府机构",
+     "id": "165af1a87f",
+     "title": "阿里达摩院AI药物ALC01获FDA批准",
      "topic": "监管执法与行政处罚",
      "group": "其他执法事项",
-     "date": "2026-12-17",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "doj",
-   "name": "司法部",
-   "kind": "agency",
-   "count": 1,
-   "topics": [
-    "监管执法与行政处罚"
-   ],
-   "items": [
-    {
-     "id": "2166cd6db4",
-     "title": "美国司法部旧系统遭 AI 辅助攻击入侵",
-     "topic": "监管执法与行政处罚",
-     "group": "其他执法事项",
-     "date": "2026-12-16",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "bytedance",
-   "name": "字节跳动",
-   "kind": "company",
-   "count": 1,
-   "topics": [
-    "评论与观点"
-   ],
-   "items": [
-    {
-     "id": "0a0db1315b",
-     "title": "中国正在跑好莱坞回避的AI实验",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-19",
-     "kind": "single"
-    }
-   ],
-   "duplicates": [],
-   "suspects": [],
-   "chains": []
-  },
-  {
-   "key": "moonshot",
-   "name": "月之暗面",
-   "kind": "company",
-   "count": 1,
-   "topics": [
-    "评论与观点"
-   ],
-   "items": [
-    {
-     "id": "4d689bf791",
-     "title": "2026 中国 AI 十大事件年度回顾",
-     "topic": "评论与观点",
-     "group": "",
-     "date": "2026-12-14",
+     "date": "2026-12-24",
      "kind": "single"
     }
    ],
@@ -1132,90 +447,11 @@
   }
  ],
  "related": {
-  "alibaba": [
-   "117fe77107"
-  ],
-  "amazon": [
-   "e3415ea438"
-  ],
-  "anthropic": [
-   "117fe77107",
-   "437667fb79",
-   "73ae403faa",
-   "91915adc0e",
-   "db341154ff"
-  ],
-  "congress": [
-   "7d08fd7957",
-   "81b718574a",
-   "91915adc0e",
-   "d0140d0bd7"
-  ],
-  "deepseek": [
-   "117fe77107",
-   "4d689bf791",
-   "b58c4db067",
-   "b9b84c6c64"
-  ],
-  "doj": [
-   "eba1736bc6"
-  ],
-  "eu": [
-   "9577272185"
-  ],
-  "ftc": [
-   "347c175052"
-  ],
-  "google": [
-   "117fe77107",
-   "91915adc0e",
-   "c2f5340a19",
-   "d76ab378d6"
-  ],
-  "huggingface": [
-   "7b5572e10f",
-   "d27a9dd776"
-  ],
-  "meta": [
-   "117fe77107",
-   "3a307818a8",
-   "91915adc0e",
-   "c2f5340a19"
-  ],
-  "microsoft": [
-   "2166cd6db4",
-   "7d08fd7957",
-   "91915adc0e",
-   "b58c4db067",
-   "e3415ea438"
-  ],
-  "minimax": [
-   "4d689bf791"
-  ],
-  "moonshot": [
-   "117fe77107"
-  ],
-  "nvidia": [
-   "3d43f6623e",
-   "75f4e46cd4",
-   "81b718574a",
-   "88e4aee680",
-   "91915adc0e",
-   "ab7972d95f",
-   "d0140d0bd7"
-  ],
   "openai": [
-   "277aa14fcb",
-   "437667fb79",
-   "91915adc0e",
-   "c2f5340a19",
-   "e3415ea438"
+   "c4fe73cc00"
   ],
-  "perplexity": [
-   "e3415ea438"
-  ],
-  "statecouncil": [
-   "b58c4db067"
+  "sec": [
+   "573556de54"
   ]
  }
 }

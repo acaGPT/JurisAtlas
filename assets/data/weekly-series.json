@@ -1,130 +1,16 @@
 {
  "schema": "jurisatlas-weekly-series/v1",
- "week": "2026-W51",
+ "week": "2026-W52",
  "generated_from": "weekly.json",
  "params": {
   "min_phrase_len": 4,
   "max_phrase_df": 6
  },
  "counts": {
-  "series": 3,
+  "series": 0,
   "progression": 0,
-  "event": 3,
-  "items": 3
+  "event": 0,
+  "items": 0
  },
- "series": [
-  {
-   "id": "sr7df969fb",
-   "name": "Google · 处罚与整改",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "347c175052"
-   ],
-   "topics": [
-    "监管执法与行政处罚"
-   ],
-   "subjects": [
-    "google"
-   ],
-   "nodes": [
-    {
-     "date": "12-16",
-     "ids": [
-      "347c175052"
-     ],
-     "count": 1,
-     "title": "Google 与 FTC 和解，撤销学校强制启用 AI 搜索的政策"
-    },
-    {
-     "date": "12-16",
-     "ids": [
-      "347c175052"
-     ],
-     "count": 1,
-     "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具"
-    },
-    {
-     "date": "12-17",
-     "ids": [
-      "347c175052"
-     ],
-     "count": 1,
-     "title": "Google 就 FTC 隐私和解支付 10 亿美元，允许学校退出 AI 搜索"
-    },
-    {
-     "date": "12-18",
-     "ids": [
-      "347c175052"
-     ],
-     "count": 1,
-     "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解"
-    }
-   ]
-  },
-  {
-   "id": "sr07db24f9",
-   "name": "Anthropic · 政策文件",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "54e60bbc52"
-   ],
-   "topics": [
-    "立法与政策制定"
-   ],
-   "subjects": [
-    "anthropic"
-   ],
-   "nodes": [
-    {
-     "date": "12-14",
-     "ids": [
-      "54e60bbc52"
-     ],
-     "count": 1,
-     "title": "Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则"
-    },
-    {
-     "date": "12-15",
-     "ids": [
-      "54e60bbc52"
-     ],
-     "count": 1,
-     "title": "Anthropic 公布七项原则，呼吁各国明年立法强制 AI 安全评估"
-    }
-   ]
-  },
-  {
-   "id": "srd19d830b",
-   "name": "Oracle · 其他资本事项",
-   "kind": "event",
-   "confidence": 1.0,
-   "ids": [
-    "2ac06b5d50"
-   ],
-   "topics": [
-    "资本市场与公司交易"
-   ],
-   "subjects": [],
-   "nodes": [
-    {
-     "date": "12-15",
-     "ids": [
-      "2ac06b5d50"
-     ],
-     "count": 1,
-     "title": "Oracle 宣布得州阿比林 GW 级 AI 数据中心园区竣工"
-    },
-    {
-     "date": "12-17",
-     "ids": [
-      "2ac06b5d50"
-     ],
-     "count": 1,
-     "title": "联邦监管批准 Oracle 新墨西哥数据中心供气管道"
-    }
-   ]
-  }
- ]
+ "series": []
 }
